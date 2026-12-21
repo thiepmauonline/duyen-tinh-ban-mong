@@ -1,0 +1,6 @@
+# Điều kiện phát hành
+Web cần kiểm duyệt văn hóa, bản quyền, nội dung, độ tuổi, chính sách dữ liệu, HTTPS và thử trên thiết bị thật. Dữ liệu hiện nằm trong localStorage với tiền tố may. Nút xóa chỉ xóa khóa của game. Analytics mặc định no-op. Trước tích hợp dịch vụ ngoài phải xác định dữ liệu tối thiểu, mục đích, thời hạn lưu, quyền từ chối và xóa. Không gửi tên người chơi.
+## Android và iOS
+capacitor.config.json là cấu hình dự kiến. Chọn appId thuộc nhà phát hành. Sau khi kiểm tra phiên bản tương thích và môi trường, cài @capacitor/core, @capacitor/android, @capacitor/ios và @capacitor/cli. Chạy pnpm build, pnpm exec cap add android hoặc pnpm exec cap add ios một lần rồi pnpm exec cap sync. Mở bằng pnpm exec cap open android để ký AAB trong Android Studio. Với macOS chạy pnpm exec cap open ios, cấu hình signing và Archive trong Xcode. Kiểm thử nội bộ trước khi gửi CH Play hoặc App Store. Chưa xác minh quy trình trên SDK thật.
+## Facebook
+FacebookPlatform dùng fallback WebPlatform. Cần xác nhận quyền truy cập chương trình và đọc tài liệu Meta hiện hành trước tích hợp. Khi đủ điều kiện mới nối SDK, vòng đời và lưu trữ, kiểm tra trên môi trường thử rồi gửi duyệt. Không có cam kết phê duyệt.

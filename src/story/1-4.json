@@ -1,0 +1,362 @@
+[
+  {
+    "bg": 0,
+    "who": "N",
+    "text": "Sang tháng Ba, mưa phùn bám lên tóc trắng như bụi. Bố muốn mời {focus} sang ăn cơm. Trước bữa ấy tôi ghé thăm nhà {first}, mang trả cái nồi mẹ mượn từ Tết.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "15",
+    "when": "first&date",
+    "text": "Cô Hoa gọi tôi vào bằng tên, thay vì gọi “con bé nhà bên” như mọi khi. A Sùng đứng sau tấm rèm, gật đầu cổ vũ. Tôi thấy cả hai tay anh đang nắm chặt.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "15",
+    "text": "Mẹ A Sùng đang chia rau thành bó. Cô hỏi tôi biết giữ tiền không.",
+    "speech": "Thằng Sùng cứ có đồng nào là mua gỗ đồng ấy.",
+    "choices": [
+      {
+        "label": "Hỏi giá một chiếc tủ",
+        "effects": [
+          "approval+8"
+        ],
+        "result": "Cô tính cả công, lần đầu thấy con mình có lãi."
+      },
+      {
+        "label": "Nói mỗi người cần quỹ riêng",
+        "effects": [
+          "respect+6"
+        ],
+        "result": "Cô buộc dây lạt. “Cô cũng có một quỹ.”"
+      }
+    ]
+  },
+  {
+    "bg": 0,
+    "who": "10",
+    "when": "sincere",
+    "text": "Lù cầm máy chạy theo tôi. Em muốn phỏng vấn một người lớn xem từng có chuyện gì phải giấu bố mẹ không. Tôi bảo em chọn đúng người mà sai giờ rồi.",
+    "speech": "Có một lần thôi cũng được. Em hứa cho xem trước khi dựng.",
+    "choices": [
+      {
+        "label": "Kể lần đầu lĩnh lương mình đã tiêu hết",
+        "effects": [
+          "firstpay",
+          "family+6"
+        ],
+        "result": "Nửa tiền mua quà cho nhà, nửa còn lại để trả tiền xe. Lù cười suốt vì hồi ấy nó tưởng tôi giàu lắm."
+      },
+      {
+        "label": "Thú nhận có lúc mình muốn chuyển nghề",
+        "effects": [
+          "changejob",
+          "skill+5"
+        ],
+        "result": "Tôi nói xong mới nhận ra bố đứng bên kia hàng rào. Ông hỏi tôi thích nghề gì, giọng chẳng hề giận."
+      }
+    ]
+  },
+  {
+    "bg": 13,
+    "who": "13",
+    "when": "driven",
+    "text": "Chị Thu đưa tôi xem ba căn nhà cho thuê, dặn đừng vội hỏi giá. “Đứng ngoài này một tiếng xem có bao nhiêu người đi qua đã.”",
+    "speech": "Theo em, chỗ nào đáng thuê nhất?",
+    "choices": [
+      {
+        "label": "Căn ngay chỗ xe dừng",
+        "effects": [
+          "footfall",
+          "skill+7"
+        ],
+        "result": "Chị cho tôi đứng thử bán ô giữa cơn mưa. Khách cần nhất lúc xuống xe lại là người chỉ đường."
+      },
+      {
+        "label": "Căn khuất có chỗ cho khách ngồi lâu",
+        "effects": [
+          "workroom",
+          "rep+6"
+        ],
+        "result": "Chúng tôi kê thử một cái bàn. Có bác hàng xóm ghé vào xin chơi cờ, thế là có vị khách đầu."
+      }
+    ]
+  },
+  {
+    "bg": 20,
+    "who": "10",
+    "when": "romantic",
+    "text": "Lù tìm thấy cánh hoa tôi ép trong giấy gói bánh. Em bảo hoa khô rồi mà vẫn còn màu, không biết cho lên phim có đẹp không.",
+    "speech": "Cho em mượn làm cảnh chuyển mùa nhé?",
+    "choices": [
+      {
+        "label": "Quay cả bàn tay mở gói giấy",
+        "effects": [
+          "petal",
+          "rep+6"
+        ],
+        "result": "Tôi phải mở đến mười lần. Cánh hoa nát mất một góc, nhưng đoạn phim chỉ dài bốn giây nhìn rất dịu dàng."
+      },
+      {
+        "label": "Giữ lại trong cuốn sổ riêng",
+        "effects": [
+          "diary",
+          "mood+7"
+        ],
+        "result": "Tôi ghi thêm bên dưới đúng một dòng về ngày hôm ấy. Bao nhiêu chuyện sau này tôi quên, riêng ánh nắng hôm đó thì nhớ."
+      }
+    ]
+  },
+  {
+    "bg": 1,
+    "who": "11",
+    "when": "bold",
+    "text": "Dì Súa gọi với theo tôi giữa chợ, hỏi bao giờ mới có chuyện vui. Mấy người quanh đó chợt ngừng tay. Ngày thường tôi hay giả vờ không nghe thấy.",
+    "speech": "Dì chỉ hỏi để còn dành phần quà thôi mà.",
+    "choices": [
+      {
+        "label": "Đề nghị dì đừng hỏi chuyện riêng giữa chợ",
+        "effects": [
+          "boundary",
+          "respect+7"
+        ],
+        "result": "Dì phẩy tay. Nhưng bữa sau có người hỏi thế, chính dì bảo người ta ra mua rau đi cho đỡ rảnh."
+      },
+      {
+        "label": "Hỏi lại dì có muốn đi chơi xa cùng mẹ không",
+        "effects": [
+          "trip",
+          "family+6"
+        ],
+        "result": "Dì quay ngoắt sang mẹ. “Chị nói gì với nó rồi?” Hóa ra hai bà đã bàn chuyện đi chơi từ năm ngoái."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "when": "homely",
+    "text": "Mẹ mở cái hộp thiếc đựng nút áo, lấy ra một chiếc nhẫn đồng nhỏ. Bố tự uốn cho mẹ trước ngày hai người cưới. Bây giờ không ngón nào còn đeo vừa.",
+    "speech": "Mẹ định đem nấu lại cho thành đôi khuyên tai. Con thấy sao?",
+    "choices": [
+      {
+        "label": "Xin giữ lại hình dáng cũ trên một mặt dây",
+        "effects": [
+          "pendant",
+          "family+7"
+        ],
+        "result": "Bố tìm ngay sợi dây da. Vậy là buổi hẹn của hai người tối đó diễn ra ở tiệm sửa giày."
+      },
+      {
+        "label": "Tặng thêm mẹ một đôi khuyên để mẹ tự chọn",
+        "effects": [
+          "earrings",
+          "money-1",
+          "family+9"
+        ],
+        "result": "Mẹ đem cả hai thứ ra thử đi thử lại. Bố ngồi chờ, lần này không bỏ đi trước nữa."
+      }
+    ]
+  },
+  {
+    "bg": 0,
+    "who": "4",
+    "text": "A Sùng chỉ cho tôi khoảng nền sau nhà.",
+    "speech": "Ai cũng nghĩ anh đóng tủ để dành tiền cưới. Anh muốn có xưởng trước.",
+    "choices": [
+      {
+        "label": "Giúp đo nền",
+        "effects": [
+          "skill+6"
+        ],
+        "result": "Chúng tôi cãi nhau xem nắng chiếu từ đâu rồi cùng quay mặt về phía tây."
+      },
+      {
+        "label": "Giới thiệu khách hàng",
+        "effects": [
+          "rep+6"
+        ],
+        "result": "Đơn đầu tiên là cái giá sách rất thấp cho lớp mẫu giáo."
+      }
+    ]
+  },
+  {
+    "bg": 16,
+    "who": "5",
+    "when": "second",
+    "text": "Bố A Vàng dành cho chúng tôi đúng một vòng xe từ bến tới cây xăng. Ông hỏi tôi có chấp nhận được người cứ Tết là vắng nhà không.",
+    "speech": "Em cứ trả lời thật. Anh cũng muốn biết.",
+    "choices": [
+      {
+        "label": "Em muốn có một ngày Tết của riêng mình, muộn cũng được",
+        "effects": [
+          "backing",
+          "approval+9"
+        ],
+        "result": "Ông dừng xe. “Ngày mồng Sáu thì sao?” A Vàng nhìn bố như thể chưa từng gặp ông."
+      },
+      {
+        "label": "Em chưa biết. Cho em thử cùng anh đi một chuyến",
+        "effects": [
+          "ride",
+          "respect+8"
+        ],
+        "result": "Ba giờ sáng hôm sau tôi hiểu vì sao nhà anh luôn để sẵn cơm nguội trong nồi."
+      }
+    ]
+  },
+  {
+    "bg": 10,
+    "who": "6",
+    "when": "third",
+    "text": "Bố Tủa gọi tôi xuống tiệm. Cạnh đống lốp cũ là máy chiếu bị tháo tung. Tủa cười méo xệch, hai tay dính dầu.",
+    "speech": "Bố bảo bán máy đi mua đồ nghề. Tớ nghĩ ông nói thế vì chưa từng xem phim của tớ.",
+    "choices": [
+      {
+        "label": "Chiếu riêng cho bác một suất ở tiệm",
+        "effects": [
+          "backing",
+          "approval+9"
+        ],
+        "result": "Đang xem bác bỗng chỉ lên màn. “Cái xe kia bố sửa đấy.” Ông kéo ghế ngồi gần hơn."
+      },
+      {
+        "label": "Cùng tính tiền sửa máy và trả dần",
+        "effects": [
+          "skill+6"
+        ],
+        "result": "Cuối trang giấy bố cậu ghi thêm một dòng. Công thợ của bố, miễn phí."
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "X",
+    "when": "ex",
+    "text": "Gia đình {ex} chỉ muốn biết vì sao hai đứa lại tìm nhau sau từng ấy năm. Tôi định trả lời ngay, nhưng người ngồi cạnh đã nhẹ nhàng đặt tay lên bàn.",
+    "speech": "Để tôi kể phần mình sai trước nhé?",
+    "choices": [
+      {
+        "label": "Kể cả phần của mình",
+        "effects": [
+          "backing",
+          "approval+9"
+        ],
+        "result": "Bữa ấy chúng tôi chẳng phải bênh vực nhau câu nào. Người lớn chỉ nhắc lần sau nhớ lưu cả số điện thoại nhà."
+      },
+      {
+        "label": "Xin phép giữ chuyện riêng của hai người",
+        "effects": [
+          "respect+7"
+        ],
+        "result": "“Được, miễn hai đứa đã nói hết với nhau.” Câu ấy theo tôi cả đường về."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "when": "!date",
+    "text": "Tôi nhắc bố rằng bữa cơm này chỉ là bữa cơm giữa những người quen. Bố bảo biết rồi, nhưng vẫn thay chiếc áo sơ mi mới trước khi ra mở cửa.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "9",
+    "text": "Bố đặt thêm bát bên bếp cho {focus}. Bữa cơm đầu tiên đông đủ bỗng giống buổi phỏng vấn.",
+    "speech": "Hai đứa tính sống bằng gì? Bố hỏi vì bố từng phải bán cả trâu để trả nợ.",
+    "choices": [
+      {
+        "label": "Trình bày kế hoạch làm nghề",
+        "effects": [
+          "family+8",
+          "approval+8"
+        ],
+        "result": "Bố hỏi thêm hai câu rồi lấy bút giúp tôi sửa phần tiền thuê."
+      },
+      {
+        "label": "Xin thêm thời gian",
+        "effects": [
+          "respect+5"
+        ],
+        "result": "“Được. Ăn đi, cơm nguội.” Bố xới cho khách bát đầy nhất."
+      },
+      {
+        "label": "Xin phép ra ngoài",
+        "effects": [
+          "approval-6",
+          "mood+4"
+        ],
+        "result": "Ngoài hiên, tôi mới thở được một hơi dài."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "when": "seed",
+    "text": "Mẹ mang bát rau đầu vụ lên. Hạt giống hai mẹ con mua hôm Tết đã thành cả một luống xanh. Bố gắp cho khách, khoe lấy được mối bỏ rau ở chợ huyện.",
+    "speech": "Mẹ đang cần người đứng ra nhận đơn mỗi tuần. Con muốn thử không?",
+    "choices": [
+      {
+        "label": "Nhận phần ghi sổ",
+        "effects": [
+          "garden",
+          "money+2",
+          "skill+4"
+        ],
+        "result": "Tối đầu tiên tôi ghi sai cân thành bó. Mẹ sửa xong còn giao luôn chìa khóa kho."
+      },
+      {
+        "label": "Để mẹ làm chủ, con chở hàng khi rảnh",
+        "effects": [
+          "family+7"
+        ],
+        "result": "Mẹ nhờ Lù viết tên mình lên bảng. Bảng nhỏ quá, em phải xuống dòng đến hai lần."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "text": "Cuối bữa, bác Lý mang sang hộp ảnh cũ để Lù chọn tư liệu làm phim. Tấm trên cùng chụp một nhóm người đứng dưới mái chợ. Bác chợt bảo tôi gọi {focus} lại.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "12",
+    "text": "Bác Lý chỉ vào một dòng trong cuốn sổ của bà.",
+    "speech": "Bà chép tên ông ngoại cháu cạnh tên một người bên ngoại của bạn cháu. Lại ghi “hai anh em”. Để bác hỏi bà xem.",
+    "choices": [
+      {
+        "label": "Chụp trang sổ có phép",
+        "effects": [
+          "clue",
+          "rep+4"
+        ],
+        "result": "Bác giữ trang giấy phẳng cho tôi chụp."
+      },
+      {
+        "label": "Mời mẹ cùng nghe",
+        "effects": [
+          "family+5"
+        ],
+        "result": "Mẹ nhận ra nét chữ người từng dạy mình học."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "“Họ bên bố của hai đứa thì bác biết rõ, khác dòng họ. Còn bên mẹ, bác phải hỏi lại.” Tôi lật tấm ảnh. Hai chữ “anh em” viết sát nhau, chữ sau đã nhòe mất nửa. Trước khi về, bác dặn đừng để một câu hỏi thành chuyện đồn khắp chợ.",
+    "speech": "",
+    "choices": []
+  }
+]

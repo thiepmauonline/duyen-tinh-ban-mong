@@ -1,0 +1,3 @@
+# Quảng cáo
+AdService mặc định NoopAdProvider. DevelopmentAdProvider chỉ mô phỏng kết quả trong kiểm thử. Không tạo impression, không có phần thưởng trong luồng chơi chính. Giới hạn ba lượt mỗi phiên dịch vụ và cách nhau 60 giây. Chỉ verified được coi là đủ điều kiện thưởng.
+Khi có SDK được duyệt, triển khai AdProvider, kiểm tra đồng ý trước initialize và preload. Bắt sự kiện đóng, lỗi, mất kết nối và xác minh giao dịch một lần ở dịch vụ tin cậy. Chỉ đề xuất quảng cáo vào lúc nghỉ. Cần thêm kiểm soát tần suất qua lần tải lại và xử lý hoàn tiền trước khi bán trang phục. PurchaseProvider mới là giao diện.

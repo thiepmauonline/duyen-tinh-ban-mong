@@ -1,0 +1,386 @@
+[
+  {
+    "bg": 20,
+    "who": "N",
+    "text": "Mùa mận năm tôi hai mươi lăm tuổi, bưu tá đến nhà hai lần trong một tuần. Lần đầu đem thiệp cưới của Minh. Lần sau đem một chiếc hộp nhỏ chính tôi đã gửi cho mình.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 20,
+    "who": "N",
+    "when": "date",
+    "text": "Bên trong là hai bức ảnh chụp cùng một góc sân ở hai thời điểm khác nhau. Có lần chúng tôi đứng cạnh nhau. Có lần giữa hai đứa là cả một hàng người. Tôi đang định hỏi {focus} về năm năm tới.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 20,
+    "who": "N",
+    "when": "!date",
+    "text": "Trong hộp là những mẩu giấy ghi điều tôi muốn làm trước tuổi ba mươi. Ngay đầu trang là chữ “cưới”, nét bút đậm đến thủng giấy. Tôi lật sang trang sau. Phía ấy còn rất rộng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 20,
+    "who": "6",
+    "text": "Tủa lấy sợi cỏ uốn thành nhẫn, ướm vào ngón út.",
+    "speech": "Tập nói lời cầu hôn với tớ đi. Tớ sẽ từ chối thật nhẹ nhàng.",
+    "choices": [
+      {
+        "label": "Thử một lần",
+        "effects": [
+          "respect+5"
+        ],
+        "result": "“Xin lỗi, tớ bận vá xe đến già.” Tôi cười sặc."
+      },
+      {
+        "label": "Hỏi sao cậu chưa cưới",
+        "effects": [
+          "buddy",
+          "mood+5"
+        ],
+        "result": "“Vì người ta cũng bận vá xe.” Cậu chỉ sang tiệm bên."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "camera",
+    "text": "Cầm chiếc máy quá lâu mới thấy cổ tay em trai tôi đã phải chịu đựng những gì. Tôi hạ máy xuống, phát hiện bố đứng trước mặt từ lúc nào, trên tay cầm cái giá ba chân đóng bằng gỗ.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "circle",
+    "text": "Lọ đựng thẻ nhớ dần đầy. Một thẻ chỉ có bảy giây trời mưa trên mái hiên. Một thẻ dài hai tiếng quay bữa cơm từ góc nhìn của cái nồi. Đố ai nhìn mà đoán được người quay.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "letters",
+    "text": "Thư thứ sáu của Lù chỉ vỏn vẹn một dòng. “Ở đây ai cũng giỏi, em muốn về.” Tôi bỏ lá thư trả lời đầu tiên vào bếp lửa vì nó có quá nhiều lời khuyên. Lá thứ hai tôi chỉ hỏi mấy giờ xe đến.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 11,
+    "who": "0",
+    "text": "My mở hộp đựng cúc áo của mẹ.",
+    "speech": "Người ta hay đặt đồ đôi. Em luôn chừa đường may để sau còn nới.",
+    "choices": [
+      {
+        "label": "Hỏi vì sao",
+        "effects": [
+          "trust+4"
+        ],
+        "result": "“Ai mà chẳng thay đổi, kể cả người mình yêu.”"
+      },
+      {
+        "label": "Học cách đơm cúc",
+        "effects": [
+          "skill+4"
+        ],
+        "result": "Tôi đâm kim vào tay ngay mũi đầu."
+      }
+    ]
+  },
+  {
+    "bg": 11,
+    "who": "0",
+    "when": "date&first",
+    "text": "My dẫn tôi tới căn phòng có mấy cuộn vải còn bọc giấy. Em đã đặt cọc thuê chỗ dạy cả năm. Lần này em không hỏi tôi có thấy đáng tiền không.",
+    "speech": "Nếu sau này có con, anh có chịu nghỉ một buổi dạy thay em không?",
+    "choices": [
+      {
+        "label": "Chịu, nhưng em phải dạy anh may cho thẳng",
+        "effects": [
+          "equal",
+          "trust+8"
+        ],
+        "result": "My nắm tay tôi đặt lên bánh đà. “Bắt đầu từ hôm nay đi.”"
+      },
+      {
+        "label": "Anh cần học cách chia thời gian đã",
+        "effects": [
+          "respect+5"
+        ],
+        "result": "Em mở cuốn lịch của hai người. Chúng tôi ngồi cộng thử xem mỗi tuần còn mấy buổi thực sự rảnh."
+      }
+    ]
+  },
+  {
+    "bg": 13,
+    "who": "1",
+    "when": "date&second",
+    "text": "Paj đặt bản kê tài sản riêng lên bàn. Tôi còn đang đọc thì cô đặt thêm danh sách những thứ không muốn mất, trong đó có những ngày đi một mình.",
+    "speech": "Nếu yêu nhau lâu dài, anh nghĩ có nhất thiết phải làm chung không?",
+    "choices": [
+      {
+        "label": "Mỗi người một việc, có quỹ chung",
+        "effects": [
+          "equal",
+          "trust+8"
+        ],
+        "result": "Paj xếp giấy tờ vào bìa. “Thế là chủ nhật mình có chuyện kể cho nhau rồi.”"
+      },
+      {
+        "label": "Chỉ hợp tác khi có thỏa thuận rõ ràng",
+        "effects": [
+          "partner",
+          "respect+6"
+        ],
+        "result": "Bản thỏa thuận đầu tiên quy định không ai được đem sổ sách lên bàn ăn."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "2",
+    "when": "date&third",
+    "text": "Sua sắp ký hợp đồng đi thu âm nửa năm. Tôi biết cô đã chờ cơ hội ấy từ lâu. Chỉ đến khi nhìn chiếc vali cạnh cửa, tôi mới hiểu sáu tháng dài nhường nào.",
+    "speech": "Nếu em đi, mình còn có thể tính chuyện tương lai được không?",
+    "choices": [
+      {
+        "label": "Anh muốn được nghe những bản thu đầu tiên",
+        "effects": [
+          "tour",
+          "trust+9"
+        ],
+        "result": "Sua đưa tôi chiếc tai nghe còn lại. Bài mở đầu là tiếng hai đứa đi bộ trên sỏi."
+      },
+      {
+        "label": "Mình hẹn ngày gặp ở nửa đường nhé",
+        "effects": [
+          "halfway",
+          "affection+7"
+        ],
+        "result": "Chúng tôi mở bản đồ. Điểm giữa là một thị trấn chẳng ai từng nghe tên."
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "X",
+    "when": "date&ex",
+    "text": "Ở quán cũ, chúng tôi cùng đến sớm nửa tiếng. Ai cũng sợ người còn lại phải chờ. Tôi chợt thấy nếu cứ sống như vậy mãi, cả hai sẽ mệt lắm.",
+    "speech": "Cậu còn sợ một sáng tỉnh dậy tôi lại biến mất không?",
+    "choices": [
+      {
+        "label": "Có, mình cần thời gian và những cuộc hẹn nhỏ",
+        "effects": [
+          "steady",
+          "trust+8"
+        ],
+        "result": "Chúng tôi hẹn nhau đi mua rau sáng hôm sau. Đúng bảy giờ, hai người cùng bước vào chợ."
+      },
+      {
+        "label": "Lần này mình tin nhau đủ để ngủ thêm nửa giờ rồi",
+        "effects": [
+          "equal",
+          "affection+8"
+        ],
+        "result": "Người ấy bật cười, đặt báo thức muộn đi ngay trước mặt tôi."
+      }
+    ]
+  },
+  {
+    "bg": 17,
+    "who": "10",
+    "when": "!date",
+    "text": "Lù chìa tôi bản tuyển sinh khóa mới. Từ hôm có thiệp cưới em đã nghe ba người hỏi đến lượt tôi chưa. Em muốn chuẩn bị sẵn một câu trả lời thật kêu.",
+    "speech": "Nếu được dành trọn một năm cho mình, hai đứa mình sẽ làm gì?",
+    "choices": [
+      {
+        "label": "Làm một bộ phim dài về những người ở lại",
+        "effects": [
+          "film",
+          "skill+9"
+        ],
+        "result": "Lù gấp thiệp cưới thành khung ngắm. Qua đó tôi thấy mẹ đang xếp những chiếc bát cuối cùng lên giá."
+      },
+      {
+        "label": "Đi đến nơi mình chưa từng tới",
+        "effects": [
+          "soloaway",
+          "mood+9"
+        ],
+        "result": "Tôi lấy đại một tấm vé trong hộp của bố. Điểm đến là một ga tàu sát biển."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "!date",
+    "text": "Tôi mang hộp giấy lên đồi đào, tính ngồi đọc một mình. {focus} ghé qua chào rồi rút từ trong túi ra mảnh thư viết dở. Cả hai đã có những điều định gửi đi mà cuối cùng lại cất lại.",
+    "speech": "Cậu có muốn biết lúc ấy tôi định viết gì không?",
+    "choices": [
+      {
+        "label": "Đọc cùng nhau rồi cất chuyện cũ ở đây",
+        "effects": [
+          "independent",
+          "mood+6"
+        ],
+        "result": "Trong thư có cả tên một đứa trẻ tưởng tượng. Tôi thấy lòng dịu xuống khi biết mình đã từng được nghĩ đến nhiều như thế."
+      },
+      {
+        "label": "Giữ cho nhau chút riêng tư",
+        "effects": [
+          "respect+8"
+        ],
+        "result": "Tôi nhường chỗ ngồi khô. Chúng tôi bóc quýt và kể nhau nghe chuyện xin việc, bình thản như hai người bạn."
+      },
+      {
+        "label": "Hỏi {ex} xem còn muốn bắt đầu lần nữa không",
+        "effects": [
+          "focus3",
+          "date",
+          "reunion",
+          "afterletter"
+        ],
+        "when": "clear&!cheat&!ex",
+        "result": "Tôi chờ đến khi cả hai có thể gặp mặt rồi mới hỏi. Qua một mùa gặt, sau khi cùng về hỏi rõ chuyện họ hàng ở cả hai nhà, chúng tôi mới cùng nói ra chữ yêu."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "date&!afterletter",
+    "text": "{status} Dưới gốc cây cũ, tôi mang theo câu hỏi đã tập cả tháng.",
+    "speech": "Năm năm nữa, cậu muốn sáng dậy nhìn thấy gì?",
+    "choices": [
+      {
+        "label": "Ngỏ lời kết hôn",
+        "effects": [
+          "propose"
+        ],
+        "when": "date&clear",
+        "result": "Tôi hỏi một lần rồi ngồi chờ. Lần đầu tiên tôi không đoán trước câu trả lời."
+      },
+      {
+        "label": "Xin thêm thời gian",
+        "effects": [
+          "wait",
+          "respect+5"
+        ],
+        "result": "“Cứ để mùa đào này chỉ là mùa đào thôi.”"
+      },
+      {
+        "label": "Chọn con đường riêng",
+        "effects": [
+          "single",
+          "independent"
+        ],
+        "result": "Tôi nói hết, dù giọng mình run đến câu cuối."
+      },
+      {
+        "label": "Xin bắt đầu lại với {ex}",
+        "effects": [
+          "single",
+          "focus3",
+          "date",
+          "reunion"
+        ],
+        "when": "clear&!cheat&!ex",
+        "result": "Tôi khép lại chuyện hiện tại trước khi ngỏ lời. Suốt mùa hạ, hai đứa về gặp cả hai gia đình, hỏi kỹ chuyện họ hàng rồi mới tính chuyện quay lại."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "engaged",
+    "text": "Gió thổi những bông hoa mắc vào tóc cả hai. Tôi đã nghĩ sẽ có người khóc. Thế mà chúng tôi chỉ cười, rồi cùng ngồi thụp xuống vì chân mỏi.",
+    "speech": "Bây giờ báo tin cho ai trước đây?",
+    "choices": [
+      {
+        "label": "Gọi về cho hai nhà cùng lúc",
+        "effects": [
+          "announce",
+          "family+9"
+        ],
+        "result": "Hai bên đều hỏi có bật nhầm loa không. Đến khi nghe rõ, mẹ tôi là người đầu tiên khóc."
+      },
+      {
+        "label": "Giữ riêng một buổi chiều cho hai đứa",
+        "effects": [
+          "secretday",
+          "affection+8"
+        ],
+        "result": "Chúng tôi ăn bánh ngô bên đường. Không ai quanh đó biết vì sao một cái bánh nguội lại ngon đến vậy."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "F",
+    "when": "propose&!engaged",
+    "text": "Đường về trơn. {focus} vẫn đợi tôi qua đoạn đá dốc. Tôi không biết mình có quyền hỏi thêm gì nữa không.",
+    "speech": "Từ chối lời cầu hôn không có nghĩa là tôi chưa từng yêu cậu.",
+    "choices": [
+      {
+        "label": "Cảm ơn vì đã trả lời thật, để nhau có thời gian",
+        "effects": [
+          "respect+9"
+        ],
+        "result": "Chúng tôi cùng cất chiếc hộp đi. Tối ấy, thay vì tính ngày cưới, chúng tôi nói về nỗi sợ của từng người."
+      },
+      {
+        "label": "Mình muốn dừng lại ở đây",
+        "effects": [
+          "single",
+          "apart",
+          "mood-5"
+        ],
+        "result": "Người ấy gật đầu. Hai đứa đứng dưới mái hiên chờ mưa tạnh rồi mới chào nhau."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "9",
+    "text": "{answer} Bố ngồi ngoài thềm, tay vẫn cầm chiếc đèn pin đã hết điện.",
+    "speech": "Bố không hỏi đâu. Con muốn ngồi đây hay đi một vòng?",
+    "choices": [
+      {
+        "label": "Ngồi tựa vai bố",
+        "effects": [
+          "family+8"
+        ],
+        "result": "Ông dịch sang bên, chừa đúng chỗ tôi vẫn ngồi hồi bé."
+      },
+      {
+        "label": "Đi một vòng",
+        "effects": [
+          "health+6"
+        ],
+        "result": "Tôi thuộc lòng từng khúc quanh, kể cả trong tối."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "engaged",
+    "text": "Chúng tôi thống nhất chờ thêm một mùa gặt. Chừng ấy thời gian đủ để dành dụm, sắp xếp công việc và thử sống với những thói quen người kia vẫn giấu rất khéo trong buổi hẹn.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "!engaged",
+    "text": "Ngày cưới ghi trên thiệp của Minh đến gần. Tôi lục tủ tìm áo đẹp. Ở túi áo ngực vẫn còn một cánh hoa ép khô.",
+    "speech": "",
+    "choices": []
+  }
+]

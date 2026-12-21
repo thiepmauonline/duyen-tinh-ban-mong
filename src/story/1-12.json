@@ -1,0 +1,292 @@
+[
+  {
+    "bg": 8,
+    "who": "N",
+    "text": "Buổi sáng dựng rạp, cả bản mất điện. Mấy người bê loa đứng nhìn nhau. Từ sau bếp, ai đó bắt đầu hát, lạc giọng ngay từ câu thứ hai. Chẳng mấy chốc cả sân hát theo.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "when": "engaged",
+    "text": "Mẹ dúi vào tay tôi một chiếc khăn tay rồi đi ra đi vào không biết bao nhiêu lần. Đến lần thứ tư bà mới chịu ngồi cạnh tôi.",
+    "speech": "Mẹ hỏi lúc này chắc hơi muộn. Con có điều gì vẫn còn lo không?",
+    "choices": [
+      {
+        "label": "Con sợ mình không biết làm một người bạn đời tốt",
+        "effects": [
+          "vulnerable",
+          "family+8"
+        ],
+        "result": "“Mẹ mất mấy năm mới học được cách xin lỗi bố con. Con cứ học từ hôm nay.”"
+      },
+      {
+        "label": "Con sợ sau này nhà mình vắng",
+        "effects": [
+          "family+6"
+        ],
+        "result": "Mẹ chỉ sang Lù đang gõ nồi gọi người. “Nhà này ấy à? Mẹ chỉ ước được vắng nửa ngày.”"
+      }
+    ]
+  },
+  {
+    "bg": 8,
+    "who": "14",
+    "when": "!engaged",
+    "text": "Minh kéo tôi vào sau rạp, chỉ cho xem đường may vừa bục trên tay áo. Cậu đã quên cả lời định nói với người sắp thành vợ mình.",
+    "speech": "Cậu bảo tớ nên nói câu gì đầu tiên?",
+    "choices": [
+      {
+        "label": "Kể chuyện bát mì hai đứa từng ăn",
+        "effects": [
+          "toast",
+          "buddy"
+        ],
+        "when": "room",
+        "result": "“Ờ, tớ đã tập chia quả trứng làm đôi từ hồi đó.” Minh cười, bàn tay hết run."
+      },
+      {
+        "label": "Bắt đầu bằng tên người cậu yêu",
+        "effects": [
+          "kind",
+          "rep+5"
+        ],
+        "result": "Minh thử gọi. Từ sau rèm có tiếng đáp. Cậu lập tức quên luôn những câu còn lại."
+      },
+      {
+        "label": "Đôi khi cứ nắm tay nhau là đủ",
+        "effects": [
+          "mood+6"
+        ],
+        "result": "Minh giơ hai bàn tay ướt mồ hôi. Tôi đưa cậu chiếc khăn tay của mình."
+      }
+    ]
+  },
+  {
+    "bg": 8,
+    "who": "10",
+    "text": "Lù kiểm tra thẻ nhớ lần thứ tư. {wedding}",
+    "speech": "Chị ơi, em quay cả lúc mọi người khóc được không?",
+    "choices": [
+      {
+        "label": "Hỏi từng người trước nhé",
+        "effects": [
+          "photo",
+          "respect+6"
+        ],
+        "result": "Em hạ máy khi mẹ lắc đầu, rồi chạy tới ôm mẹ."
+      },
+      {
+        "label": "Chỉ quay bàn tay thôi",
+        "effects": [
+          "rep+5"
+        ],
+        "result": "Đoạn phim toàn tay người chuyền bát lại làm tôi khóc."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "11",
+    "text": "Dì Súa tháo giày ngồi xoa chân.",
+    "speech": "Cháu biết ai phản đối dì làm mai đầu tiên không? Chồng dì.",
+    "choices": [
+      {
+        "label": "Nghe dì kể tiếp",
+        "effects": [
+          "respect+5"
+        ],
+        "result": "“Vì ngày ấy dì định giới thiệu ông cho bạn dì.”"
+      },
+      {
+        "label": "Đổi dép cho dì",
+        "effects": [
+          "family+3"
+        ],
+        "result": "Dì bước thử, bảo trẻ lại được hai tuổi."
+      }
+    ]
+  },
+  {
+    "bg": 8,
+    "who": "F",
+    "when": "engaged&lie",
+    "text": "Từ lâu tôi vẫn nghĩ chuyện cũ đã được tha thứ. Đến khi nghe {focus} hỏi lại ngày tháng, tôi mới hiểu có những chỗ mình kể thiếu, người kia phải đoán suốt mấy năm.",
+    "speech": "Lần này cậu có thể kể hết, kể cả điều khiến tôi muốn dừng lễ hôm nay không?",
+    "choices": [
+      {
+        "label": "Kể lại cả điều khó nói nhất",
+        "effects": [
+          "lasttruth",
+          "trust+6"
+        ],
+        "result": "“Cho tôi mười phút.” Tôi đi ra đầu ngõ. Lần này tôi thật sự chờ đủ mười phút."
+      },
+      {
+        "label": "Thừa nhận mình chưa thể nói hết",
+        "effects": [
+          "unsafe",
+          "trust-20"
+        ],
+        "result": "“Thế thì mình chưa thể làm lễ.” Tôi gật đầu. Chúng tôi gọi hai nhà vào nói chuyện."
+      }
+    ]
+  },
+  {
+    "bg": 8,
+    "who": "N",
+    "when": "!engaged&!date",
+    "text": "Tôi bắt gặp {focus} đang xếp ghế cạnh rạp. Chúng tôi cùng nhấc một chiếc bàn dài mà không cần hỏi nhau phải đi lối nào. Có những việc cơ thể vẫn nhớ rất rõ.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 8,
+    "who": "14",
+    "when": "!engaged",
+    "text": "Minh đứng dưới cổng hoa, môi mấp máy câu mở đầu. Cô dâu ghé sát tai người bạn đời, nói gì đó khiến cậu cười sặc. Tôi chưa bao giờ thấy Minh thoải mái thế trước chừng ấy người.",
+    "speech": "Chụp cho bọn tớ tấm ảnh với cả nhóm nhé. Cậu định về luôn à?",
+    "choices": [
+      {
+        "label": "Ở lại đến điệu múa cuối",
+        "effects": [
+          "guest",
+          "mood+5"
+        ],
+        "result": "Cô dâu kéo tôi vào vòng múa. Minh nhảy sai nhịp, nhưng tấm ảnh chụp đúng lúc cậu sửa chân trông lại đẹp nhất."
+      },
+      {
+        "label": "Chụp xong thì về thăm bố",
+        "effects": [
+          "earlyhome",
+          "family+6"
+        ],
+        "result": "Tôi mang phần bánh về cho bố. Hai bố con kịp xem trọn một trận bóng rồi mới đi ngủ."
+      }
+    ]
+  },
+  {
+    "bg": 8,
+    "who": "F",
+    "when": "engaged",
+    "text": "{secret} Tiếng nhạc ngoài sân bỗng nhỏ đi. {focus} kéo tôi ra chỗ vắng.",
+    "speech": "Trước khi bước qua cánh cửa kia, mình còn muốn đổi ý không?",
+    "choices": [
+      {
+        "label": "Cùng bước vào lễ cưới",
+        "effects": [
+          "married"
+        ],
+        "when": "engaged&!unsafe",
+        "result": "Hai tiếng đồng ý vang lên riêng rẽ, cách nhau một nhịp tim."
+      },
+      {
+        "label": "Hoãn lễ để suy nghĩ",
+        "effects": [
+          "cancel",
+          "single"
+        ],
+        "when": "engaged",
+        "result": "Chúng tôi cùng ra xin lỗi khách. Mẹ lặng lẽ cất hoa vào nước."
+      }
+    ]
+  },
+  {
+    "bg": 8,
+    "who": "F",
+    "when": "married",
+    "text": "Trong lễ cưới, khi tiếng vỗ tay lắng xuống, {focus} lấy trong túi ra hai mẩu giấy. Mỗi đứa được viết một điều muốn giữ trong căn nhà sắp tới.",
+    "speech": "Đừng viết điều gì quá lớn nhé. Để ngày mai mình làm được ngay.",
+    "choices": [
+      {
+        "label": "Một bữa cơm không điện thoại",
+        "effects": [
+          "table",
+          "trust+8"
+        ],
+        "result": "Tôi lật tờ bên kia lên. “Đừng để một người ăn cơm một mình.” Chữ cuối nhòe vì dính nước."
+      },
+      {
+        "label": "Một buổi mỗi tuần dành riêng cho mình",
+        "effects": [
+          "ownnight",
+          "respect+8"
+        ],
+        "result": "Hai mẩu giấy được dán lên tủ bếp. Chúng tôi mất một tuần để thống nhất hôm nào ai rửa bát."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "when": "cancel",
+    "text": "Khách đã về quá nửa. Mẹ thay áo rồi ngồi xuống đếm bát. Tôi định xin lỗi vì tiền cỗ. Mẹ dúi vào tay tôi một cái muôi.",
+    "speech": "Có đói không con? Từ sáng giờ mẹ chưa thấy con ăn gì.",
+    "choices": [
+      {
+        "label": "Ăn cùng mẹ ở bậc cửa",
+        "effects": [
+          "family+10"
+        ],
+        "result": "Mẹ chan cho tôi một bát canh nóng. Lúc ấy tôi mới khóc được."
+      },
+      {
+        "label": "Chia thức ăn còn lại cho hàng xóm",
+        "effects": [
+          "rep+8"
+        ],
+        "result": "Chẳng ai hỏi tại sao. Nhà cuối ngõ còn gửi lại cho tôi một túi quýt ngọt."
+      }
+    ]
+  },
+  {
+    "bg": 23,
+    "who": "2",
+    "when": "!cancel",
+    "text": "Sua kéo micro xuống ngang vai tôi.",
+    "speech": "Bài cuối rồi. Hát cùng tớ hay để tớ hát một mình cho sai đều?",
+    "choices": [
+      {
+        "label": "Hát bè",
+        "effects": [
+          "album",
+          "mood+5"
+        ],
+        "result": "Hai đứa sai hai kiểu. Khách vỗ tay to nhất đêm."
+      },
+      {
+        "label": "Đứng dưới cổ vũ",
+        "effects": [
+          "health+4"
+        ],
+        "result": "Tôi vỗ đỏ cả tay. Sua cúi chào riêng tôi."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "married",
+    "text": "Đêm tân hôn, tôi mất gần một tiếng tìm chiếc chìa khóa trong đống quà. Người ấy đã ngủ gục bên cửa. Tôi ngồi xuống cạnh, bỗng thấy từ nay mình có người cùng chịu những chuyện ngớ ngẩn như thế.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "!married&!cancel",
+    "text": "Tôi về qua đoạn đường căng đèn từ hôm trước. Từng bóng một tắt dần sau lưng. Đến nhà thì Lù gọi, nhờ sáng mai cùng đi trả ghế. Đời thường bao giờ cũng trở lại sớm hơn mình tưởng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "cancel",
+    "text": "Khuya, tôi vặn nhỏ điện thoại. Người ấy nhắn đã về đến nhà. Tôi gõ “Ngủ ngon”, không thêm biểu tượng trái tim vẫn thường dùng. Đêm dài, nhưng cuối cùng cũng tới sáng.",
+    "speech": "",
+    "choices": []
+  }
+]

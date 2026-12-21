@@ -1,0 +1,282 @@
+[
+  {
+    "bg": 22,
+    "who": "N",
+    "text": "Suốt tuần sau tôi mang theo một cuốn sổ nhỏ, kẻ hai cột. Bên trái là những điều có người tận mắt chứng kiến. Bên phải là những chuyện nghe kể lại. Cột thứ hai dài hơn nhiều.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "12",
+    "when": "clue",
+    "text": "Nhờ có bản chụp, tôi để ý thấy con dấu của một hiệu ảnh nằm ở góc giấy. Bác Lý nhớ người từng làm ở đó hiện sống gần trường cũ.",
+    "speech": "Cháu có muốn đi cùng bác không? Đường lên đó giờ toàn đá.",
+    "choices": [
+      {
+        "label": "Đi ngay khi trời tạnh",
+        "effects": [
+          "archive",
+          "verified",
+          "health-3"
+        ],
+        "result": "Bác thợ ảnh vẫn giữ sổ giao hàng. Cùng một tên có hai lần ký nhận, nét chữ khác nhau. Chúng tôi chép lại để đối chiếu."
+      },
+      {
+        "label": "Xin phép gửi bản chụp để bác xem trước",
+        "effects": [
+          "respect+4"
+        ],
+        "result": "Bác thợ hẹn gọi lại sau khi hỏi người trong ảnh có đồng ý cho biết tên hay không."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "6",
+    "text": "Tủa dựng xe bên bờ suối. Cậu mang theo cuộn phim cưới cũ.",
+    "speech": "Đây là phim nhà tớ. Cậu muốn xem cùng bà không?",
+    "choices": [
+      {
+        "label": "Cùng xem và ghi tên",
+        "effects": [
+          "verified",
+          "rep+5"
+        ],
+        "result": "Bà nhận ra người đứng cuối là bạn học của ông."
+      },
+      {
+        "label": "Chỉ nhờ chuyển lời",
+        "effects": [
+          "mood-3"
+        ],
+        "result": "Bà nhắn lại phải hỏi người còn giữ sổ."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "when": "empty",
+    "text": "Lúc bác Lý hỏi về ảnh họ hàng, tôi đã hiểu vì sao mẹ muốn ghi tên đằng sau mỗi tấm. Có những chuyện mình nhớ bằng tay, bằng mắt, đến lúc người khác hỏi thì chỉ nhớ được một nửa.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "when": "library",
+    "text": "Trong lúc đợi bác tìm cuốn sổ, tôi đóng dấu những cuốn sách vừa gom. Tôi để cạnh mỗi tên người mượn một dòng cho họ viết điều muốn nhắn đến người đọc sau.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "lastbus",
+    "text": "Lù gọi từ bến. Em đã xin phép được quay một vòng xe. Tôi nhắc em đừng để mải tìm nhân vật trong phim mà quên hỏi người ta có muốn xuất hiện hay không.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 10,
+    "who": "N",
+    "when": "tape",
+    "text": "Từ hôm nghe chuyện thư ghi âm, tôi hay để ý khoảng trống sau mỗi lời nói. Có những cái tên khó đọc thành tiếng. Người kể phải dừng lại một lúc mới có thể kể tiếp.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "text": "Mẹ lục đáy hòm. Một lá thư rơi ra cùng đôi tất trẻ con.",
+    "speech": "Ông viết về những ngày cùng mấy người bạn dựng lại chợ. Người nhận thư chắc còn nhớ ai đứng cạnh ông.",
+    "choices": [
+      {
+        "label": "Tìm người viết thư",
+        "effects": [
+          "verified",
+          "family+5"
+        ],
+        "result": "Chúng tôi đặt được cuộc gọi với người gửi."
+      },
+      {
+        "label": "Dừng lại nghỉ một đêm",
+        "effects": [
+          "health+4"
+        ],
+        "result": "Mẹ trải chăn ngay bên bếp, như hồi tôi còn nhỏ."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "F",
+    "when": "date",
+    "text": "Tôi định giấu {focus} những gì mình chưa kiểm chứng được. Đến đầu cầu, tôi thấy người ấy đang cầm một cuốn sổ kẻ hai cột giống hệt của mình.",
+    "speech": "Mấy hôm nay cậu có ngủ được không?",
+    "choices": [
+      {
+        "label": "Không. Có lúc mình chỉ muốn trốn đi",
+        "effects": [
+          "vulnerable",
+          "trust+8"
+        ],
+        "result": "“Tôi cũng thế.” Chúng tôi ngồi trên bờ đá, mỗi đứa thú nhận một điều mà ở nhà không dám nói."
+      },
+      {
+        "label": "Mình muốn nghe cậu kể trước",
+        "effects": [
+          "listen",
+          "respect+6"
+        ],
+        "result": "Người ấy mở sổ. Trang đầu tiên chẳng có tên ai, chỉ có một hàng chữ. Phải hỏi xem người kia có ổn không."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "N",
+    "when": "!date",
+    "text": "Tôi đã nghĩ chuyện này chẳng ảnh hưởng gì vì chúng tôi có phải người yêu đâu. Vậy mà khi nghe dì Súa kể lại một phiên bản hoàn toàn khác, tôi cũng phải xin dì dừng lại.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "!date",
+    "text": "Bác Lý nhờ hai đứa ngồi lại ghi tên vào những bức ảnh gia đình. Tấm cuối là hai đứa đứng cạnh nhau ở sân hội. {focus} lấy bút, định ghi rồi dừng lại.",
+    "speech": "Ở dòng quan hệ giữa hai người trong ảnh, ghi “bạn” có đúng không?",
+    "choices": [
+      {
+        "label": "Bạn. Mình muốn giữ tình bạn này lâu dài",
+        "effects": [
+          "friend",
+          "clear",
+          "respect+7"
+        ],
+        "when": "verified",
+        "result": "Các ông bà hai nhà vừa kể lại chuyện dựng chợ. Hai ông trong ảnh là bạn thân, một người trùng tên với người bên ngoại nhà bạn tôi. Dưới tấm ảnh, người ấy viết thêm hai chữ “rất thân”."
+      },
+      {
+        "label": "Để trống đến khi đối chiếu xong",
+        "effects": [
+          "hold",
+          "trust+4"
+        ],
+        "result": "Tôi lấy bút chì khoanh ngày chụp, nhắc cả hai còn một cuộc hẹn với bác Lý."
+      },
+      {
+        "label": "Mình muốn hiểu cậu hơn khi chuyện hai nhà đã rõ",
+        "effects": [
+          "clear",
+          "wait",
+          "hope"
+        ],
+        "when": "verified",
+        "result": "Các ông bà hai nhà lần lại từng nhánh họ. Người trùng tên là bạn cùng dựng chợ với ông ngoại. Lần đầu tôi hẹn người ấy đi chơi mà không rủ cả nhóm."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "date",
+    "text": "Dưới gốc đào, {focus} trải hết giấy tờ lên áo khoác. {proof}",
+    "speech": "Nếu chưa rõ, mình không thể cứ nhắm mắt tính chuyện cưới.",
+    "choices": [
+      {
+        "label": "Cùng kiểm tra, chỉ đi tiếp khi rõ",
+        "effects": [
+          "clear",
+          "trust+8"
+        ],
+        "when": "verified",
+        "result": "Hai nhà lần lại từng nhánh họ với các ông bà. Người trong ảnh là bạn dựng chợ cùng ông, trùng tên với người nhà bên kia. Bà cười. “Hai ông ấy thân nhau như ruột thịt.”"
+      },
+      {
+        "label": "Dừng chuyện tình cảm tại đây",
+        "effects": [
+          "single",
+          "kin",
+          "mood-8"
+        ],
+        "result": "Chúng tôi chia nhau hai nửa đường về. Lần đầu con dốc dài đến thế."
+      },
+      {
+        "label": "Tạm làm bạn, chưa tính chuyện cưới",
+        "effects": [
+          "single",
+          "hold",
+          "respect+6"
+        ],
+        "result": "Không ai ép ai phải đợi. Giấy tờ được gửi lại bác Lý."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "10",
+    "text": "Lù xóa đoạn phim quay lén lúc cả nhà tranh luận.",
+    "speech": "Em định làm phim về chị. Giờ em thấy khó quá.",
+    "choices": [
+      {
+        "label": "Kể lại bằng giọng mình",
+        "effects": [
+          "family+9"
+        ],
+        "result": "Chúng tôi thu tới khi pin đỏ."
+      },
+      {
+        "label": "Dạy em quay phong cảnh",
+        "effects": [
+          "skill+5"
+        ],
+        "result": "Cảnh đầu tiên là bóng hai chị em trên suối."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 22,
+    "who": "N",
+    "when": "kin",
+    "text": "Tối đó tôi xóa lời nhắc sinh nhật rồi lại đặt lại. Việc thôi mong đợi một người không có nghĩa là quên được ngày họ chào đời. Ngoài sân, chuyến xe đêm nhấn còi hai tiếng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "F",
+    "when": "hold",
+    "text": "Một tháng sau, bác Lý vẫn chưa gặp được người đứng cạnh ông. {focus} nhờ tôi trả lại chiếc ô đã mượn từ hồi đầu xuân.",
+    "speech": "Nếu tới lúc mọi chuyện rõ ràng mà một trong hai đã có người mới thì sao?",
+    "choices": [
+      {
+        "label": "Mình sẽ mừng cho nhau",
+        "effects": [
+          "release",
+          "respect+8"
+        ],
+        "result": "Chúng tôi hứa không hỏi người kia đã gặp ai, trừ khi họ tự muốn kể."
+      },
+      {
+        "label": "Mình vẫn muốn biết kết quả, dù thế nào",
+        "effects": [
+          "archive",
+          "skill+4"
+        ],
+        "result": "Chúng tôi gửi địa chỉ liên lạc mới cho bác. Bác bọc cuốn sổ lại cẩn thận."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "clear",
+    "text": "Bác Lý mang trả ảnh. Lần này sau mỗi tấm có ghi đủ họ tên và nơi chụp. Tôi thở phào rồi chợt thấy sợ. Từ giờ nếu không đi cùng nhau nữa, chúng tôi sẽ phải tự nói ra lý do.",
+    "speech": "",
+    "choices": []
+  }
+]

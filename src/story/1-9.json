@@ -1,0 +1,377 @@
+[
+  {
+    "bg": 24,
+    "who": "N",
+    "text": "Đầu ngõ giờ có một mái che cho trẻ đợi xe đi học. Chỗ vũng nước tôi từng đánh rơi dép đã được lát đá. Tôi rẽ nhầm vào một lối mới rồi đứng ngây ra trước nhà mình.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 23,
+    "who": "10",
+    "when": "walk",
+    "text": "Trong phim, bóng lưng tôi nhỏ dần trên cầu. Lù đã quay thêm một cảnh từ phía bên kia. Bây giờ tôi mới biết lúc tôi đi, mẹ đứng sau gốc mận nhìn theo.",
+    "speech": "Có muốn em cắt chỗ mẹ khóc không?",
+    "choices": [
+      {
+        "label": "Hỏi ý mẹ trước khi chiếu",
+        "effects": [
+          "consent",
+          "family+8"
+        ],
+        "result": "Mẹ xem xong, chỉ xin giữ thêm mấy giây bà cười vì thấy tôi đi nhầm đường."
+      },
+      {
+        "label": "Cất làm bản phim gia đình",
+        "effects": [
+          "familycut",
+          "mood+6"
+        ],
+        "result": "Lù chép ra một bản riêng. Có những khán giả chỉ cần đếm trên đầu ngón tay."
+      }
+    ]
+  },
+  {
+    "bg": 23,
+    "who": "10",
+    "when": "wave",
+    "text": "Lù ghép cảnh tôi vẫy tay trên cầu với cảnh cả nhà vẫy lại ở sân. Giữa hai cảnh là hai mùa mưa. Người xem chẳng ai nhận ra, trừ mẹ. Bà chỉ mái tóc mình, bảo cảnh sau bạc hơn nhiều.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 23,
+    "who": "6",
+    "when": "door",
+    "text": "Cả sân tối đi. Tiếng ô cửa mở ra từ đôi loa, sau đó là bóng tôi trên màn hình. Người ngồi ghế sau hỏi nhau cảnh này quay ở đâu. Tôi thấy mình mỉm cười trước cả khi Tủa kịp trả lời.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 0,
+    "who": "4",
+    "text": "Tôi trở về lúc A Sùng đang lắp cửa lớp học. {memory}",
+    "speech": "Lũ trẻ bắt anh làm cửa thấp. Để chúng tự mở được.",
+    "choices": [
+      {
+        "label": "Phụ anh đóng chốt",
+        "effects": [
+          "rep+8"
+        ],
+        "result": "Đứa nhỏ nhất chạy vào mở thử đến mười lần."
+      },
+      {
+        "label": "Đo lại chiều cao",
+        "effects": [
+          "skill+4"
+        ],
+        "result": "Tôi phát hiện chính anh phải cúi mình mỗi lần qua cửa."
+      }
+    ]
+  },
+  {
+    "bg": 23,
+    "who": "10",
+    "when": "empty",
+    "text": "Trong phim của Lù, chiếc ghế thấp đi qua ba căn nhà. Cảnh cuối quay đúng chỗ mẹ ngồi may. Bà ngồi ở hàng đầu, nắm tay bố, bàn chân vẫn nhịp như đang đạp máy.",
+    "speech": "Mẹ muốn em kết phim ở lúc mẹ đứng dậy hay lúc mẹ ngồi xuống nhỉ?",
+    "choices": [
+      {
+        "label": "Để mẹ tự chọn đoạn cuối",
+        "effects": [
+          "cut",
+          "family+7"
+        ],
+        "result": "Mẹ chọn cảnh xách ghế sang nhà hàng xóm. “Ngồi yên mãi thế mẹ đau lưng.”"
+      },
+      {
+        "label": "Xin quay thêm cảnh mẹ bước vào lớp",
+        "effects": [
+          "newstart",
+          "rep+7"
+        ],
+        "result": "Hôm ấy mẹ chưa đăng ký học. Vì muốn giúp Lù quay xong cảnh, bà điền thật cả mẫu đơn."
+      }
+    ]
+  },
+  {
+    "bg": 17,
+    "who": "10",
+    "when": "library",
+    "text": "Một em bé đến trả cuốn truyện đã mất bìa. Dòng chữ ở trang cuối là tên mẹ. Cuốn sách gửi nhờ xe năm nào đã đi qua ba lớp học trước khi trở lại đây.",
+    "speech": "Giờ có nên đóng dấu trả sách muộn không nhỉ?",
+    "choices": [
+      {
+        "label": "Đóng dấu ngày hôm nay, đem khoe mẹ",
+        "effects": [
+          "stamp",
+          "family+7"
+        ],
+        "result": "Mẹ đọc ngày rồi cười. “Nếu thư viện tính lãi, chắc phải bán cả nhà.”"
+      },
+      {
+        "label": "Viết thư cho người giữ sách cuối cùng",
+        "effects": [
+          "penpal",
+          "rep+8"
+        ],
+        "result": "Một tuần sau em bé mang đến lá thư đáp dài ba trang, trong đó có lời mời mở thêm tủ sách ở bản bên."
+      }
+    ]
+  },
+  {
+    "bg": 16,
+    "who": "5",
+    "when": "lastbus",
+    "text": "Trong buổi chiếu, bố A Vàng đứng lên đính chính một chuyện. Người xin bác đợi không phải cô Hoa. Chính mẹ anh gọi từ bệnh viện, bảo bác cứ trừ buổi công hôm ấy vào tiền bà kiếm được.",
+    "speech": "Cả đời bố bảo hôm đó ông tự quyết. Em có định sửa đoạn phim không?",
+    "choices": [
+      {
+        "label": "Mời hai bác kể lại cùng nhau",
+        "effects": [
+          "twovoices",
+          "rep+9"
+        ],
+        "result": "Hai người tranh nhau nói đến khi máy hết pin. Cuối cùng bà bảo ông đợi thêm chút nữa, bà chưa kể xong."
+      },
+      {
+        "label": "Ghi thêm lời của mẹ ở cuối phim",
+        "effects": [
+          "credit",
+          "family+7"
+        ],
+        "result": "Bà không chịu ghi tên thật, chỉ nhận bốn chữ “người gọi chuyến cuối”. Lần này ông không tranh phần."
+      }
+    ]
+  },
+  {
+    "bg": 14,
+    "who": "13",
+    "when": "tape",
+    "text": "Cuộn băng cũ trở về tay bà chủ sạp trong một cái hộp mới. Bà lôi từ đáy quầy ra cuộn thứ hai, trên nhãn có ghi “Để trống cho người về”.",
+    "speech": "Bà muốn gửi thư ngược lại, nhưng mấy người trong băng có người đã chuyển đi rồi.",
+    "choices": [
+      {
+        "label": "Giúp bà tìm qua những nhà đồng ý liên lạc",
+        "effects": [
+          "post",
+          "rep+8"
+        ],
+        "result": "Chúng tôi tìm được ba địa chỉ. Bà tập nói câu chào tới năm lần, lần thứ sáu lại chỉ cười."
+      },
+      {
+        "label": "Dành buổi thu cho con cháu trong nhà bà",
+        "effects": [
+          "heir",
+          "family+8"
+        ],
+        "result": "Đứa cháu nhỏ cứ chờ máy trả lời. Bà giải thích phải đợi mười năm nữa, đến lúc tự nó nghe lại."
+      }
+    ]
+  },
+  {
+    "bg": 14,
+    "who": "6",
+    "text": "Rạp phim của Tủa nay có cả mái che.",
+    "speech": "Cậu nhìn lên trần nhé. Hôm mưa tớ mới phát hiện mái cũng biết hát.",
+    "choices": [
+      {
+        "label": "Đề nghị thu tiếng mưa",
+        "effects": [
+          "buddy",
+          "respect+5"
+        ],
+        "result": "Bản nhạc đầu tiên của rạp dài đúng một cơn mưa."
+      },
+      {
+        "label": "Góp tiền thay mái",
+        "effects": [
+          "money-2",
+          "partner"
+        ],
+        "result": "Hai đứa ghi tên mình lên mặt dưới tấm tôn."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "12",
+    "when": "hold",
+    "text": "Bác Lý đặt hai tấm ảnh cạnh nhau. Hai nhà đã ngồi với các ông bà, lần lại từng nhánh họ. Người đứng cạnh ông ngoại vừa về thăm quê. Ông kể hai người từng dựng chợ cùng nhau, thân đến mức ai cũng gọi là anh em. Ông chỉ trùng tên với người nhà bên kia.",
+    "speech": "Bây giờ hai đứa tính sao thì tự nói với nhau nhé. Bác không đứng giữa nữa.",
+    "choices": [
+      {
+        "label": "Đem tin đến cho {focus} ngay",
+        "effects": [
+          "clear",
+          "relief",
+          "mood+8"
+        ],
+        "result": "Tôi chạy qua hai con dốc mới nhớ mình có điện thoại. Nhưng lần này tôi muốn nhìn tận mắt người ấy khi nghe tin."
+      },
+      {
+        "label": "Gửi bản đối chiếu cho cả hai nhà",
+        "effects": [
+          "clear",
+          "family+8"
+        ],
+        "result": "Buổi tối mẹ gọi sang cảm ơn bác. Tôi nghe bà thở ra một hơi dài."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "F",
+    "when": "cheat&admit",
+    "text": "Chúng tôi gặp bên suối. {focus} mang theo một mảnh giấy. Trên đó là những câu đã định hỏi tôi trong mấy đêm mất ngủ.",
+    "speech": "Tôi có thể tha thứ hoặc không. Dù thế nào cậu cũng phải để tôi tự chọn lúc trả lời.",
+    "choices": [
+      {
+        "label": "Đồng ý và không gọi thúc",
+        "effects": [
+          "patience",
+          "respect+9"
+        ],
+        "result": "Tôi đếm được mười bốn ngày trước khi điện thoại rung. Bên kia hỏi tôi còn nhớ đường lên đồi không."
+      },
+      {
+        "label": "Chủ động trả lại những món đồ gửi nhờ",
+        "effects": [
+          "respect+5"
+        ],
+        "result": "Chúng tôi xếp từng món vào thùng. Dưới đáy là tấm ảnh cũ chưa ai muốn nhận."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "!date",
+    "text": "Chúng tôi đi tới gốc đào cùng lúc. {focus} hỏi dạo này tôi có gặp ai không. Tôi hỏi lại câu ấy. Cả hai nhìn nhau cười vì nhận ra mình vẫn chẳng giỏi mở đầu câu chuyện.",
+    "speech": "Giữa hai đứa có còn điều gì chưa nói xong không?",
+    "choices": [
+      {
+        "label": "Hẹn nhau như hai người bạn cũ",
+        "effects": [
+          "apart",
+          "buddy"
+        ],
+        "result": "Tôi rủ người ấy đi ăn sáng. Lần này hai đứa gọi đúng hai món mình thích, chẳng cần nhường nhau."
+      },
+      {
+        "label": "Nếu cả hai đều muốn, thử hẹn hò từ đầu",
+        "effects": [
+          "late",
+          "date",
+          "rekindle"
+        ],
+        "when": "clear&!kin&!cheat",
+        "result": "Tối hôm sau chúng tôi đi xem phim. Người bán vé chẳng biết chuyện gì đã qua, thản nhiên đưa cho hai đứa một cặp ghế đôi."
+      },
+      {
+        "label": "Khép lại để đi con đường của riêng mình",
+        "effects": [
+          "apart",
+          "independent"
+        ],
+        "result": "Tôi đưa trả chiếc ô mượn từ năm ngoái. Đường về nắng ráo, đôi tay bỗng nhẹ đi rất nhiều."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "date&!rekindle",
+    "text": "{recall} Hoa đã rụng gần hết. Một khoảng đất trống vừa đủ cho hai người ngồi.",
+    "speech": "Còn điều gì xứng đáng để mình thử lại không?",
+    "choices": [
+      {
+        "label": "Xin cơ hội, tôn trọng câu trả lời",
+        "effects": [
+          "repair"
+        ],
+        "result": "Tôi ngồi yên nghe câu trả lời đến tận chữ cuối."
+      },
+      {
+        "label": "Để mọi chuyện qua đi",
+        "effects": [
+          "single",
+          "apart",
+          "mood+5"
+        ],
+        "result": "Hai người bước xuống dốc theo hai lối, lần này không ai ngoảnh lại."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "forgiven",
+    "text": "Một tháng sau chúng tôi mới dám ngồi cạnh nhau trên bậc đá. {focus} đã đem theo danh sách những điều cả hai cần thay đổi, có cả những ngày muốn ở một mình.",
+    "speech": "Nếu lại có chuyện, lần này cậu sẽ làm gì?",
+    "choices": [
+      {
+        "label": "Tìm người tư vấn cùng nhau nếu cả hai muốn",
+        "effects": [
+          "counsel",
+          "trust+8"
+        ],
+        "result": "Chúng tôi ghi lại một địa chỉ rồi gấp mẩu giấy làm đôi, mỗi người giữ một bản."
+      },
+      {
+        "label": "Bắt đầu bằng việc giữ lời từng tuần",
+        "effects": [
+          "steady",
+          "trust+6"
+        ],
+        "result": "Tuần đầu tiên, lời hứa chỉ là tới ăn sáng đúng giờ. Tôi tới sớm năm phút, ngồi đợi ở ngoài."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "N",
+    "when": "apart",
+    "text": "Trên đường về, tôi cứ đưa tay định nhắn rằng mình đã xuống đến suối. Phải mất một lúc tôi mới hiểu từ nay tôi có thể về muộn mà không làm ai sốt ruột. Tôi chẳng biết có nên vui hay không.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 5,
+    "who": "N",
+    "when": "cheat&!date",
+    "text": "Tôi mang những lời giải thích đã tập từ tối hôm trước đi hết con đường ven suối. Khi tới đầu bản, tôi đã thôi tìm cách kể câu chuyện sao cho mình bớt có lỗi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 17,
+    "who": "8",
+    "text": "Mẹ đứng ngoài cổng trường chờ tôi với hai cái áo mưa.",
+    "speech": "Con bé Lù muốn bỏ học để đi quay đám cưới.",
+    "choices": [
+      {
+        "label": "Hỏi em muốn học nghề gì",
+        "effects": [
+          "family+10"
+        ],
+        "result": "Em mở một danh sách trường đã lưu từ lâu."
+      },
+      {
+        "label": "Cho em thử làm phụ máy",
+        "effects": [
+          "rep+6"
+        ],
+        "result": "Lù về nhà với đôi chân đau và thẻ nhớ đầy."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "text": "Bên bếp, bố mở ngăn kéo tìm tiền lẻ. Tôi nhìn thấy cuốn sổ chi tiêu mấy năm nay. Ở trang nào cũng có một khoản gạch dưới bằng mực xanh, dành cho con học nghề.",
+    "speech": "",
+    "choices": []
+  }
+]

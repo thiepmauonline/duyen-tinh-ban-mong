@@ -1,0 +1,375 @@
+[
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "Đến đầu mùa gặt, lịch hẹn cũ đã bị đẩy xuống dưới hàng chục tin nhắn công việc. Tháng trước, tôi còn hỏi {focus} hôm nay ăn gì. Tháng này, có hôm tôi chỉ gửi được một ngón tay cái.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 7,
+    "who": "14",
+    "when": "room",
+    "text": "Minh đã treo tấm rèm chia đôi phòng. Tôi tưởng cậu muốn có góc riêng cho tới khi thấy tờ giấy ghim trên rèm. “Bên kia gọi về nhà cứ nói to. Bên này có tai nghe.”",
+    "speech": "Cậu muốn đổi ca cuối tuần này không? Tớ phải đưa em đi nhập học.",
+    "choices": [
+      {
+        "label": "Nhận giúp Minh",
+        "effects": [
+          "shift",
+          "health-5",
+          "buddy"
+        ],
+        "result": "Minh cảm ơn rồi chép cho tôi mật khẩu mạng mới. Tên mạng là tên hai đứa ghép lại."
+      },
+      {
+        "label": "Giúp tìm người thay ca",
+        "effects": [
+          "respect+4"
+        ],
+        "result": "Cả tổ hỏi nhau một vòng. Cuối cùng mỗi người nhận thêm đúng một tiếng."
+      }
+    ]
+  },
+  {
+    "bg": 21,
+    "who": "9",
+    "when": "orchard",
+    "text": "Trên dốc, cây có sợi chỉ đỏ trút hết lá trong một đêm. Tôi vội đi tìm bố. Ông cạo nhẹ lớp vỏ xám cho tôi xem phần xanh bên trong. “Con tưởng cái gì im lặng cũng đã chết à?”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 17,
+    "who": "13",
+    "when": "mentor",
+    "text": "Người học cùng tôi hôm trước mang sang một hộp bánh. Bên trong, thay vì bánh, là mấy tờ giấy ghi tên người muốn tới học. Có cả tên của mẹ tôi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "F",
+    "when": "weekly&date",
+    "text": "Tối thứ bảy, tôi nhận ra hôm nay đến lượt mình gọi. Bên kia đã đặt điện thoại cạnh bát cơm từ lúc còn nóng.",
+    "speech": "Dạo này mỗi lần nghe chuông, mình cứ sợ cậu gọi để xin lỗi vì không gọi được.",
+    "choices": [
+      {
+        "label": "Để máy mở và cùng ăn cơm",
+        "effects": [
+          "meal",
+          "trust+9"
+        ],
+        "result": "Suốt mười phút chỉ nghe tiếng bát đũa. Lâu lắm rồi bữa tối của tôi mới có tiếng một người khác."
+      },
+      {
+        "label": "Thú nhận mình đang kiệt sức",
+        "effects": [
+          "tired",
+          "respect+8"
+        ],
+        "result": "“Thế đi ngủ đi. Mai dậy gọi tôi.” Lần đầu tiên tôi nhận ra một cuộc hẹn cũng có thể là để cho nhau nghỉ."
+      }
+    ]
+  },
+  {
+    "bg": 7,
+    "who": "N",
+    "when": "city",
+    "text": "Trước khi lên phố, tôi nhận thêm việc theo ca cho người quen của chị Thu. Minh là người đầu tiên nhớ tên tôi ở xưởng. Cậu còn dạy tôi dùng chính những hộp cơm rỗng để kê chân bàn.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "!city",
+    "text": "Tôi gặp Minh trong một đợt làm thêm ngắn ngày của chị Thu. Minh từ thành phố về thay người nghỉ phép, đi đâu cũng khoác cái túi to đựng đủ thứ, kể cả một nồi cơm điện.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 10,
+    "who": "14",
+    "text": "Hôm nhận ca ở xưởng của chị Thu, điện thoại rung giữa lúc tôi tháo dở một chiếc máy. Minh chỉ đồng hồ.",
+    "speech": "Đổi ca không? Hôm nay trông ông cứ như đang đợi ai.",
+    "choices": [
+      {
+        "label": "Đổi ca để gọi về",
+        "effects": [
+          "time",
+          "health+4"
+        ],
+        "result": "Tôi rửa tay hai lần mới hết dầu máy."
+      },
+      {
+        "label": "Nhận thêm ca tối",
+        "effects": [
+          "money+3",
+          "health-7"
+        ],
+        "result": "Đến lúc tháo găng, màn hình đã tối."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "10",
+    "text": "Lù gọi điện lúc tôi vừa xong việc. Phim đã qua vòng chọn đầu tiên. Để đi tiếp, em cần nộp một bản dựng có phụ đề và lên huyện trả lời phỏng vấn đúng ngày nhà mình thu ngô.",
+    "speech": "Em bỏ vòng này cũng được. Năm sau còn thi được mà, phải không?",
+    "choices": [
+      {
+        "label": "Gửi tiền thuê người phụ bố mẹ",
+        "effects": [
+          "sponsor",
+          "money-1",
+          "family+8"
+        ],
+        "result": "Lù hứa trả lại khi có tiền. Tôi nhắc em đem theo áo khoác, trên huyện sáng sớm nhiều sương."
+      },
+      {
+        "label": "Cùng em xin đổi lịch phỏng vấn",
+        "effects": [
+          "appeal",
+          "rep+5"
+        ],
+        "result": "Chúng tôi soạn thư suốt một tối. Câu khó nhất là câu nhờ người ta thông cảm mà không thấy mình nhỏ đi."
+      },
+      {
+        "label": "Hỏi xem chính em muốn gì",
+        "effects": [
+          "decide",
+          "respect+6"
+        ],
+        "result": "“Em muốn đi. Nhưng em muốn tự tìm cách.” Tôi để em nói tiếp. Lù đã hỏi được một nhóm bạn muốn đổi ngày công."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "3",
+    "text": "Mai gửi một tấm hình bến xe vắng.",
+    "speech": "Em mở hiệu ảnh rồi. Khách đầu tiên muốn chụp một người đang nhớ nhà.",
+    "choices": [
+      {
+        "label": "Gửi ảnh bàn ăn một người",
+        "effects": [
+          "mood+5"
+        ],
+        "result": "Mai đặt tên ảnh là “Đũa có đôi”."
+      },
+      {
+        "label": "Đặt lịch chụp cho bố mẹ",
+        "effects": [
+          "money-1",
+          "family+8"
+        ],
+        "result": "Bố hỏi có cần đi giày mới không."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "yearly&date",
+    "text": "Trong lịch bật lên lời nhắc trước một tuần mà hai đứa đặt dưới gốc đào. Ngay bên dưới là lịch nhận hàng trùng đúng ngày đó. Tôi gửi ảnh cả hai dòng cho {focus}.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "speak&date",
+    "text": "Một dấu chấm hiện lên trên màn hình. Tôi biết nó có nghĩa gì, vậy mà ngón tay vẫn nấn ná trên nút gọi. Dạo này giọng mình nghe mệt mỏi quá.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "!date",
+    "text": "Nhóm bạn ở bản đang gom ảnh cũ cho phim của Lù. Trong nhóm, chỉ có {focus} còn nhớ hôm nay chúng tôi hẹn cùng chọn những tấm sẽ được giữ lại.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "firstpay",
+    "text": "Tôi mở ứng dụng ngân hàng, nhìn tiền lương mới về rồi chuyển hẳn một khoản sang sổ tiết kiệm. Nếu gặp lại mình ngày lĩnh lương đầu tiên, tôi vẫn muốn bảo cứ mua quà đi. Hôm ấy cả nhà vui lắm.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "9",
+    "when": "changejob",
+    "text": "Bố nhắn vỏn vẹn một dòng. “Con đã thử cái nghề nói hôm trước chưa?” Tin nhắn gõ không dấu, sai vài chữ. Bố phải nhờ Lù cài bàn phím. Tôi nhìn nó lâu hơn cả bảng lương.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "footfall",
+    "text": "Từ hôm đứng bán ô, tôi giữ trong túi một xấp bản đồ vẽ tay. Có khách đi lạc quay lại đưa tôi một tờ, thêm vào đó địa chỉ nơi bán bữa sáng ngon nhất phố.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "workroom",
+    "text": "Tôi nhận ra lúc nào mình cũng tìm một chiếc bàn giống chiếc bàn trong căn nhà khuất ấy. Chỗ ngồi lâu được, có người đến xin chơi cờ, không ai giục trả tiền.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 20,
+    "who": "N",
+    "when": "petal",
+    "text": "Lù gửi đoạn phim bốn giây, cánh hoa khô trong tay tôi bỗng đỏ lên rồi trở lại trên cành. Tôi xem đi xem lại. Giá mà có thể tua ngược một buổi chiều dễ dàng như thế.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 20,
+    "who": "N",
+    "when": "diary",
+    "text": "Trang giấy kẹp cánh đào đã ố một vệt nhỏ. Tôi đọc lại dòng chữ cũ, nhận ra điều mình từng ước đã xảy ra từ lâu mà chẳng kịp viết một dòng cảm ơn.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "11",
+    "when": "boundary",
+    "text": "Dì Súa gọi điện báo hôm qua dì gặp người muốn hỏi số của tôi. Dì đã từ chối. Tới cuối cuộc gọi dì mới nói thêm, hơi ngượng. “Dì nhớ rồi đấy nhé.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "8",
+    "when": "trip",
+    "text": "Ảnh mẹ và dì Súa đứng ở bến xe tới trước cả tin nhắn báo đã lên đường. Cả hai cùng mặc áo mới. Bố tôi được phân công tưới rau và không được gọi hỏi bao giờ về.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "when": "pendant",
+    "text": "Trong bức ảnh bố vừa gửi, sợi dây da ló ra khỏi cổ áo mẹ. Bố chụp đúng lúc bà đang cười, nhìn trẻ hơn cả ngày tôi còn bé.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "when": "earrings",
+    "text": "Mẹ gửi ảnh chụp một bên tai. Tôi phải gọi lại hỏi mới biết hôm nay là lần đầu bà đeo đôi khuyên mới đi chợ. Bà muốn tôi là người đầu tiên trông thấy.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "F",
+    "text": "Ba cuộc gọi nhỡ. Lù đang đợi chọn ảnh cho phim.",
+    "speech": "Mình đã hẹn cùng xem ảnh cũ. Còn nhớ không?",
+    "choices": [
+      {
+        "label": "Gọi ngay, nghe hết chuyện",
+        "effects": [
+          "kept",
+          "trust+12"
+        ],
+        "result": "Đầu dây kia vang tiếng lật từng tấm ảnh. Chúng tôi cùng đếm người nhắm mắt."
+      },
+      {
+        "label": "Xin lỗi và hẹn sáng mai",
+        "effects": [
+          "trust+4"
+        ],
+        "result": "Bảy giờ sáng, hai cốc cà phê ở hai nơi cùng bốc khói."
+      },
+      {
+        "label": "Quên luôn vì việc",
+        "effects": [
+          "forgot",
+          "trust-18",
+          "jealousy+10",
+          "money+2"
+        ],
+        "result": "Đêm hôm sau tôi mới thấy album đã khép quyền chia sẻ."
+      }
+    ],
+    "mail": true,
+    "reminder": true
+  },
+  {
+    "bg": 3,
+    "who": "1",
+    "text": "Paj đặt trước mặt tôi hai vé xe đi xem hội chợ.",
+    "speech": "Tôi cần người đi cùng. Chuyến này có thể mất ba ngày.",
+    "choices": [
+      {
+        "label": "Nhận lời và báo lịch",
+        "effects": [
+          "money+3",
+          "rep+4"
+        ],
+        "result": "Paj gửi bảng chi phí, cả tiền mua quà cũng chia đôi."
+      },
+      {
+        "label": "Nghỉ một ngày",
+        "effects": [
+          "health+9"
+        ],
+        "result": "Tôi ngủ liền tới khi bóng nắng bò qua giường."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "F",
+    "when": "forgot",
+    "text": "Sáng hôm sau có một bức ảnh gửi đến. Trong khung là hai chiếc ghế đặt cạnh nhau. Trên một chiếc, người ta để chiếc áo khoác thay cho tôi.",
+    "speech": "Mình cứ để ghế trống thế này đến bao giờ?",
+    "choices": [
+      {
+        "label": "Nhận lỗi và xin một cuộc hẹn có ngày giờ rõ ràng",
+        "effects": [
+          "makeup",
+          "trust+6"
+        ],
+        "result": "Tôi ghi ngày lên mu bàn tay. Lần này, người ấy không nói sẽ chờ."
+      },
+      {
+        "label": "Im lặng vì sợ lại thất hứa",
+        "effects": [
+          "distance",
+          "resentment+10"
+        ],
+        "result": "Ba ngày sau, tôi mở lịch. Tên mình đã được gỡ khỏi cuộc hẹn chung."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "F",
+    "when": "kept",
+    "text": "Chúng tôi lật tới bức cuối cùng. Ở mép hình, {other} nhìn thẳng về phía tôi. {focus} phóng to bức ảnh rồi chuyển sang chuyện khác. Tôi cứ nhớ ánh mắt ấy khi đã tắt máy.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "!kept&!forgot",
+    "text": "Đúng bảy giờ sáng, tôi nhận cuộc gọi. Chưa ai trong hai đứa kịp nói gì thì {other} bước vào khung hình và đặt một bông hoa xuống cạnh cốc cà phê.",
+    "speech": "",
+    "choices": []
+  }
+]

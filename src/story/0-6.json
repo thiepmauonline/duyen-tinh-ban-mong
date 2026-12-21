@@ -1,0 +1,397 @@
+[
+  {
+    "bg": 21,
+    "who": "N",
+    "text": "Cuối tháng Năm, mưa xuống. Bố khơi mương dẫn nước từ khe về. Tôi lấy bùn đắp lại chỗ bờ bị rò, ngồi đợi đến khi nước tràn qua cửa nhỏ xuống thửa dưới mới dám đứng lên. Điện thoại báo tiền công tháng cuối cùng vừa về.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "when": "garden",
+    "text": "Sổ rau đã đủ dày để mẹ phải buộc dây. Mối dưới thị trấn hứa lấy hàng cả mùa nếu có người chịu giao trước sáu giờ.",
+    "speech": "Hay hai mẹ con thuê chung xe với mấy nhà bên cạnh?",
+    "choices": [
+      {
+        "label": "Thử gom một chuyến",
+        "effects": [
+          "coop",
+          "money+3",
+          "rep+6"
+        ],
+        "result": "Chuyến đầu xếp quá đầy. Bố phải ngồi nhà ôm rổ bí, chờ chuyến sau mới ra chợ được."
+      },
+      {
+        "label": "Giữ khách cũ cho chắc",
+        "effects": [
+          "money+1",
+          "family+6"
+        ],
+        "result": "Mẹ thở phào. Hóa ra mẹ cũng ngại phải gọi cả xóm dậy lúc ba giờ sáng."
+      }
+    ]
+  },
+  {
+    "bg": 6,
+    "who": "N",
+    "text": "Tiền công tháng cuối chỉ đủ cho tôi vài tháng để tìm hướng đi. Chị Thu, chủ tiệm quen dưới thị trấn, bảo cứ xuống bến, có việc cho người chịu học.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 6,
+    "who": "1",
+    "text": "Paj gắn bảng giá lên thùng vải.",
+    "speech": "Lần này tôi sẽ không vay nóng nữa. Anh có muốn học cách tính vốn không?",
+    "choices": [
+      {
+        "label": "Học cùng Paj",
+        "effects": [
+          "skill+12"
+        ],
+        "result": "Tôi phát hiện mình quên tính tiền vận chuyển."
+      },
+      {
+        "label": "Bốc hàng lấy công",
+        "effects": [
+          "money+2",
+          "health-4"
+        ],
+        "result": "Tờ tiền đầu tiên thơm mùi vải mới."
+      }
+    ]
+  },
+  {
+    "bg": 11,
+    "who": "N",
+    "text": "Trước khi rời quầy của Paj, tôi thấy một mảnh giấy ghi tên chị Thu trên thùng máy cũ. Hóa ra người trả tiền chở thùng hàng chỉ cần tôi mang nó đi thêm vài bước, tới căn tiệm ngay bên đường.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "13",
+    "text": "Chị Thu cần người sửa máy khâu.",
+    "speech": "Tay cậu khéo. Muốn lấy công hay đổi bộ đồ nghề?",
+    "choices": [
+      {
+        "label": "Lấy đồ nghề",
+        "effects": [
+          "tools",
+          "skill+8"
+        ],
+        "result": "Chiếc tua vít vừa khít lòng bàn tay."
+      },
+      {
+        "label": "Nhận tiền",
+        "effects": [
+          "money+2"
+        ],
+        "result": "Tôi gửi riêng vào phong bì mang tên mùa sau."
+      }
+    ]
+  },
+  {
+    "bg": 6,
+    "who": "F",
+    "when": "date",
+    "text": "Tôi đã viết sẵn một tin nhắn nhờ {focus} chọn hộ. Đến khi gặp nhau ở bến tôi lại xóa đi. Người ấy mang theo cả lịch làm việc của mình.",
+    "speech": "Nếu hai đứa đều bận thì lúc nào mình gặp nhau?",
+    "choices": [
+      {
+        "label": "Giữ tối thứ bảy cho nhau",
+        "effects": [
+          "weekly",
+          "trust+7"
+        ],
+        "result": "Tôi khoanh tròn những ô lịch trống. Chúng ít đến mức một cây bút gần cạn cũng đánh dấu đủ."
+      },
+      {
+        "label": "Gặp khi có thể, đừng biến nó thành nghĩa vụ",
+        "effects": [
+          "loose",
+          "respect+6"
+        ],
+        "result": "Chúng tôi gấp tờ lịch làm đôi. Mỗi người mang về một nửa trắng tinh."
+      }
+    ]
+  },
+  {
+    "bg": 6,
+    "who": "N",
+    "when": "kin",
+    "text": "Bến đông đến nỗi tôi suýt gọi tên một người có chiếc áo giống hệt {focus}. Tôi rút tay về. Với tôi, đi đâu lúc này cũng dễ hơn ở lại chỗ cũ.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 6,
+    "who": "8",
+    "text": "Cấy xong thửa ruộng cuối cùng, tôi lại lôi vali ra. Mẹ đặt năm mẩu giấy trên nắp vali.",
+    "speech": "Con gấp mẩu nào bỏ vào túi thì nhớ tự chịu cả cái vui lẫn cái mệt nhé.",
+    "choices": [
+      {
+        "label": "Ở bản làm ruộng và chăm nương",
+        "effects": [
+          "farm",
+          "money+4",
+          "family+8"
+        ],
+        "result": "Tôi cất vali lên gác, sáng mai theo mẹ ra ruộng."
+      },
+      {
+        "label": "Làm ở thị trấn",
+        "effects": [
+          "town",
+          "money+6",
+          "health-4"
+        ],
+        "result": "Mỗi ngày của tôi bắt đầu bằng chuyến xe năm giờ."
+      },
+      {
+        "label": "Nhận việc thành phố",
+        "effects": [
+          "city",
+          "money+10",
+          "mood-8"
+        ],
+        "result": "Phòng trọ hẹp đến mức phải mở vali ngoài cửa."
+      },
+      {
+        "label": "Học nghề nâng cao",
+        "effects": [
+          "study",
+          "skill+20",
+          "money-2"
+        ],
+        "result": "Ngày khai giảng tôi ngồi bàn đầu, như đã hứa với mình."
+      },
+      {
+        "label": "Mở tiệm nhỏ",
+        "effects": [
+          "shop",
+          "money-3",
+          "rep+12"
+        ],
+        "when": "skill>=10",
+        "result": "Tôi tự viết biển hiệu, sai mất một chữ vì hồi hộp."
+      }
+    ]
+  },
+  {
+    "bg": 9,
+    "who": "9",
+    "when": "farm",
+    "text": "Mấy người bạn gửi ảnh phòng trọ mới. Tôi gửi lại tấm hình hai ống quần dính bùn. Bố cúi xuống nắm đất, bóp thử rồi đưa cho tôi.",
+    "speech": "Còn khoảnh nương trên dốc, hai bố con mình xoay xở thế nào?",
+    "choices": [
+      {
+        "label": "Thử trồng cây ăn quả",
+        "effects": [
+          "orchard",
+          "money-1",
+          "skill+7"
+        ],
+        "result": "Bố đánh dấu cây đầu tiên bằng một sợi chỉ đỏ. Ông bảo sau này có quả phải để mẹ hái."
+      },
+      {
+        "label": "Đổi công với nhà bên",
+        "effects": [
+          "coop",
+          "rep+7"
+        ],
+        "result": "Một buổi sáng sáu người làm xong việc tôi tính mất cả tuần. Đổi lại tôi nợ họ hai ngày gặt."
+      }
+    ]
+  },
+  {
+    "bg": 13,
+    "who": "13",
+    "when": "town",
+    "text": "Chuyến xe năm giờ đưa tôi đến khi chợ còn chưa mở. Chị Thu đưa hai lựa chọn, một chiếc chìa khóa quầy và một cuốn sổ ghi địa chỉ những nhà cần giao hàng.",
+    "speech": "Chọn đi, đứng một chỗ hay chạy một vòng?",
+    "choices": [
+      {
+        "label": "Nhận chìa khóa học quản hàng",
+        "effects": [
+          "ledger",
+          "skill+9"
+        ],
+        "result": "Tôi bắt đầu nhớ khách nào cần được gọi tên, khách nào chỉ muốn chọn hàng trong im lặng."
+      },
+      {
+        "label": "Giao hàng tận nhà",
+        "effects": [
+          "courier",
+          "money+3",
+          "health-4"
+        ],
+        "result": "Tôi thuộc từng con ngõ. Có người chỉ đặt một cuộn chỉ để được ngồi nói chuyện mười phút."
+      }
+    ]
+  },
+  {
+    "bg": 7,
+    "who": "14",
+    "when": "city",
+    "text": "Đêm đầu ở phố, Minh gõ cửa phòng tôi bằng khuỷu tay. Hai tay cậu bưng hai bát mì. Dưới đáy bát tôi có hẳn một quả trứng.",
+    "speech": "Tớ định chuyển sang ở ghép. Cậu chịu được người ngủ ngáy không?",
+    "choices": [
+      {
+        "label": "Thử ở chung một tháng",
+        "effects": [
+          "room",
+          "money+3",
+          "buddy"
+        ],
+        "result": "Đêm ấy tôi mới biết người ngáy là tôi. Minh đem cho tôi nghe một bản ghi âm hết sức thuyết phục."
+      },
+      {
+        "label": "Giữ phòng riêng, hẹn ăn tối cùng nhau",
+        "effects": [
+          "quiet",
+          "mood+6"
+        ],
+        "result": "Chúng tôi để hai đôi đũa ở mỗi phòng, khỏi phải chạy đi chạy lại mỗi lần nấu cơm."
+      }
+    ]
+  },
+  {
+    "bg": 17,
+    "who": "13",
+    "when": "study",
+    "text": "Buổi đầu học nghề, tôi ngồi giữa những người có đứa con đã lớn bằng mình. Người ngồi cạnh mượn bút rồi viết bằng tay trái, từng chữ thật chậm.",
+    "speech": "Em học nhanh. Chị nhờ em kèm bạn bên cạnh, hay em muốn dự thi tay nghề trước?",
+    "choices": [
+      {
+        "label": "Mỗi tuần kèm nhau một tối",
+        "effects": [
+          "mentor",
+          "rep+8"
+        ],
+        "result": "Tôi giảng lý thuyết, bác chỉ lại cách cầm dụng cụ sao cho đỡ đau cổ tay. Cuối kỳ không ai còn đứng cuối lớp."
+      },
+      {
+        "label": "Đăng ký thi",
+        "effects": [
+          "contest",
+          "skill+10"
+        ],
+        "result": "Đề thi đầu tiên là tìm lỗi trong sản phẩm của chính mình. Tôi phải tháo nó ra đến hai lần."
+      }
+    ]
+  },
+  {
+    "bg": 13,
+    "who": "13",
+    "when": "shop",
+    "text": "Tối khai trương, sau khi trừ tiền lẻ tôi bỏ vào ngăn kéo từ sáng, doanh thu còn đúng bằng hai bát phở. Chị Thu kéo ghế ngồi cạnh tôi.",
+    "speech": "Ngày mai em có dám mở cửa tiếp không?",
+    "choices": [
+      {
+        "label": "Tổ chức buổi học miễn phí để mọi người biết tiệm",
+        "effects": [
+          "mentor",
+          "rep+8"
+        ],
+        "result": "Khách đầu tiên là người bán phở. Bác bảo học xong sẽ bớt cho tôi một bát."
+      },
+      {
+        "label": "Nhận sửa đồ tận nhà",
+        "effects": [
+          "courier",
+          "money+3"
+        ],
+        "result": "Tôi treo số điện thoại lên cửa. Cuộc gọi đầu tiên đến trước khi tôi kịp bước xuống thềm."
+      }
+    ]
+  },
+  {
+    "bg": 11,
+    "who": "8",
+    "when": "pattern",
+    "text": "Mẹ đặt xấp mẫu áo vào vali của tôi, nhờ hỏi giúp chỗ bán giấy rập. Trong những ngày tôi bận chọn đường đi, mẹ cũng đã âm thầm chọn cho mình một lối mới.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "10",
+    "when": "interview",
+    "text": "Đoạn mẹ kể chuyện được Lù dựng thử thành ba phút. Mẹ chê mình nói dài, bắt em cắt. Xem đến bản ngắn, mẹ lại tiếc nhất câu từng bắt bỏ.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 17,
+    "who": "10",
+    "when": "library",
+    "text": "Lù đặt ba viên đá lên bệ cửa làm lịch trực. Mỗi đứa trẻ mượn sách xong phải úp một viên xuống để cô biết đã có người ghé. Chỉ đến trưa thì cả ba viên đều bị lật.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 6,
+    "who": "5",
+    "when": "lastbus&driver",
+    "text": "Bố A Vàng xin xem bản nháp. Tới đoạn nhắc chuyện chạy bộ, ông cười to đến nỗi con trai phải tua lại mới nghe được câu tiếp. “Hồi ấy bố chạy nhanh hơn con bây giờ nhiều.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 6,
+    "who": "5",
+    "when": "lastbus&box",
+    "text": "Lúc sang xe, A Vàng cho tôi xem ngăn đồ dự phòng dưới ghế đầu. Trong đó vẫn có một bộ áo trẻ mới giặt. Mẹ anh thay mỗi tuần dù chẳng mấy khi có người dùng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 14,
+    "who": "10",
+    "when": "tape&permission",
+    "text": "Lù lập danh sách những nhà cho phép dùng giọng trong phim. Người không đồng ý đầu tiên cũng là người giúp em nhiều nhất. Bác cho mượn phòng để thu lời kể, rồi lặng lẽ đi ra.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 14,
+    "who": "10",
+    "when": "tape&machine",
+    "text": "Bản dựng của em chỉ có tiếng bánh răng và bàn tay bác thợ. Tôi ngạc nhiên vì dù không nghe một câu nào, mình vẫn nhận ra đúng chỗ bác suýt khóc.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 0,
+    "who": "6",
+    "text": "A Tủa gõ vào chiếc xe cọc cạch của tôi.",
+    "speech": "Nếu cậu không dùng, cho tớ thuê chở phim nhé?",
+    "choices": [
+      {
+        "label": "Giao chìa khóa",
+        "effects": [
+          "money+2",
+          "buddy"
+        ],
+        "result": "Thùng phim vừa vặn yên sau."
+      },
+      {
+        "label": "Giữ xe đi hẹn",
+        "effects": [
+          "mood+6"
+        ],
+        "result": "Tủa vẫn bơm căng hai bánh cho tôi."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "text": "Suốt mùa hạ đó, mỗi sáng thức dậy tôi đều nhìn vào lịch. Lúc đầu tôi còn đếm ngày gặp lại bạn bè. Về sau tôi chỉ đếm xem còn bao nhiêu ngày nữa mới được lĩnh tiền.",
+    "speech": "",
+    "choices": []
+  }
+]

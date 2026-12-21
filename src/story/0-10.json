@@ -1,0 +1,295 @@
+[
+  {
+    "bg": 4,
+    "who": "N",
+    "text": "Tôi quyết định ở lại thêm một vụ để tính chuyện lâu dài. Từ ngày tự kiếm ra tiền tôi vẫn nghĩ đồng nào mình kiếm được cũng là của mình. Giờ ngồi trước cuốn sổ của bố, tôi không còn chắc nữa.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 21,
+    "who": "9",
+    "when": "coop",
+    "text": "Sáu nhà góp công từ mùa trước muốn thuê chung một kho. Người ghi sổ được trả công nhưng phải có mặt cả những ngày giáp Tết.",
+    "speech": "Con có muốn cùng bố đứng ra nhận kho không?",
+    "choices": [
+      {
+        "label": "Cùng quản kho, chia đều tiền công",
+        "effects": [
+          "harvest",
+          "money+5",
+          "family+5"
+        ],
+        "result": "Bố phụ trách chìa khóa. Tôi ghi sổ. Cả tháng đầu chúng tôi không làm mất một cân hàng nào."
+      },
+      {
+        "label": "Để người khác nhận việc, giúp làm bảng giá",
+        "effects": [
+          "rep+8"
+        ],
+        "result": "Xong tấm bảng tôi mới thấy tên mình đã được viết vào cuối danh sách những người có thể gọi khi cần."
+      }
+    ]
+  },
+  {
+    "bg": 13,
+    "who": "13",
+    "when": "courier",
+    "text": "Trong danh bạ đã có hơn sáu mươi địa chỉ khách quen. Chị Thu muốn gom các chuyến giao hàng thành một tuyến có giờ cố định.",
+    "speech": "Em có muốn nhận tuyến riêng không?",
+    "choices": [
+      {
+        "label": "Thuê thêm người cùng chạy",
+        "effects": [
+          "fleet",
+          "money-2",
+          "rep+9"
+        ],
+        "result": "Người nhận việc đầu tiên là một bà mẹ muốn kịp đón con lúc bốn giờ. Chúng tôi đổi cả lịch cho vừa."
+      },
+      {
+        "label": "Chỉ nhận tuyến gần",
+        "effects": [
+          "money+2",
+          "health+5"
+        ],
+        "result": "Những chiều về sớm tôi lại được đi chợ cùng mẹ. Bà vẫn chọn những quả cà chua bé nhất."
+      }
+    ]
+  },
+  {
+    "bg": 17,
+    "who": "13",
+    "when": "contest",
+    "text": "Tôi được gọi lên nhận giải khuyến khích. Phần thưởng là ba tháng dùng chung xưởng thực hành. Trước cửa xưởng, chị Thu đứng đợi với một chồng đơn đặt hàng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "ledger",
+    "text": "Tôi nhận ra tiền hàng chẳng hề thiếu. Vấn đề là hàng chục món nợ nhỏ chưa đến hạn cùng nằm trên một trang sổ. Khi tôi chỉ ra điều ấy, chị Thu giao luôn cho tôi việc chốt sổ cuối tháng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 10,
+    "who": "13",
+    "text": "Chị Thu rao bán máy khâu công nghiệp cuối cùng.",
+    "speech": "Cậu từng tháo nó ra rồi. Còn nhớ cách lắp không?",
+    "choices": [
+      {
+        "label": "Nhận phục hồi máy",
+        "effects": [
+          "money+5",
+          "skill+6"
+        ],
+        "when": "skill>=10",
+        "result": "Máy chạy một đường thẳng tắp. Chị Thu vỗ tay."
+      },
+      {
+        "label": "Bán giúp lấy hoa hồng",
+        "effects": [
+          "money+2"
+        ],
+        "result": "Người mua tặng tôi hộp kim còn nguyên giấy dầu."
+      }
+    ]
+  },
+  {
+    "bg": 9,
+    "who": "9",
+    "text": "Giá ngô xuống. Bố gập bảng tính làm tư.",
+    "speech": "Khoản sửa mái để năm sau cũng được.",
+    "choices": [
+      {
+        "label": "Gửi tiền sửa ngay",
+        "effects": [
+          "money-2",
+          "family+12"
+        ],
+        "result": "Đêm mưa đầu tiên bố gọi cho tôi chỉ để khoe sự im lặng."
+      },
+      {
+        "label": "Cùng bố vá tạm",
+        "effects": [
+          "family+5",
+          "health-3"
+        ],
+        "result": "Nắng xuyên qua đúng một lỗ cuối cùng."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "text": "Mẹ đặt cuốn sổ trước mặt tôi. Những con số không còn nhỏ như ngày Tết năm ấy.",
+    "speech": "Có tiền dư rồi, con muốn dành cho điều gì nhất?",
+    "choices": [
+      {
+        "label": "Xây căn nhà nhỏ · 8 triệu tiền vật liệu",
+        "effects": [
+          "house",
+          "money-8"
+        ],
+        "result": "Tôi chọn cửa hướng về đồi đào. Cả nhà góp công từng cuối tuần."
+      },
+      {
+        "label": "Đầu tư nghề · 4 triệu",
+        "effects": [
+          "invest",
+          "money-4",
+          "skill+12"
+        ],
+        "result": "Biển hiệu mới có tên cả người đã dạy tôi nghề."
+      },
+      {
+        "label": "Mua xe cũ · 3 triệu",
+        "effects": [
+          "bike",
+          "money-3"
+        ],
+        "result": "Lù đòi ngồi sau trong chuyến đầu."
+      },
+      {
+        "label": "Dành quỹ cưới · 2 triệu",
+        "effects": [
+          "ring",
+          "money-2"
+        ],
+        "result": "Tôi viết lên phong bì hai chữ “nếu muốn”."
+      },
+      {
+        "label": "Tiết kiệm thêm",
+        "effects": [
+          "wealth",
+          "money+1"
+        ],
+        "result": "Một năm tiền lãi vừa đủ mua bữa cơm ngon."
+      }
+    ]
+  },
+  {
+    "bg": 19,
+    "who": "F",
+    "when": "house",
+    "text": "Chúng tôi đứng trong gian nhà chưa có cửa. Tôi chỉ cho {focus} góc đặt bàn và chỗ sẽ để một bình hoa. Người ấy hỏi còn phòng nhỏ ở phía sau thì sao.",
+    "speech": "Cậu định để phòng ấy cho ai?",
+    "choices": [
+      {
+        "label": "Cho mẹ một phòng làm việc",
+        "effects": [
+          "motherroom",
+          "family+9"
+        ],
+        "result": "Mẹ vờ chê thiếu sáng, hôm sau đã đem cây thước dây đến đo rèm."
+      },
+      {
+        "label": "Mở chỗ học cho người trong bản",
+        "effects": [
+          "school",
+          "rep+9"
+        ],
+        "result": "Lù ghi tên mình lên cửa bằng phấn. “Em đặt chỗ trước kẻo lại phải đóng học phí.”"
+      }
+    ]
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "bike",
+    "text": "Chiếc xe cũ chết máy ngay ở con dốc đầu tiên. Bố và tôi đẩy bộ về nhà. Khi tìm ra nguyên nhân chỉ là hết xăng, chúng tôi giao kèo tuyệt đối không được kể cho mẹ.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "invest",
+    "text": "Tối hôm nhận thiết bị mới, tôi ngồi một mình giữa những thùng giấy. Lần đầu sau nhiều năm tôi thật sự thấy sợ khi nhìn xuống hai bàn tay. Từ giờ, cả tiền vốn lẫn hy vọng của tôi đều trông vào chúng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "ring",
+    "text": "Tôi cất phong bì vào hòm. Chuẩn bị cho một đám cưới hóa ra dễ hơn nhiều so với hỏi một người xem họ mong chờ điều gì ở cuộc sống sau đó.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "5",
+    "text": "A Vàng chìa chìa khóa kho hàng.",
+    "speech": "Cậu đi quản kho xa sáu tháng không? Lương khá nhưng ít ngày nghỉ.",
+    "choices": [
+      {
+        "label": "Nhận việc",
+        "effects": [
+          "far",
+          "money+9",
+          "trust-9"
+        ],
+        "result": "Tôi khoanh sáu ngày về trên lịch."
+      },
+      {
+        "label": "Ở lại với kế hoạch cũ",
+        "effects": [
+          "mood+6"
+        ],
+        "result": "Tôi chỉ cho anh một người phù hợp hơn."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "far",
+    "text": "Đêm cuối của đợt đi xa, tôi nhớ lại sáu ngày đã khoanh trong lịch. Tôi chỉ về được hai. Những ngày còn lại, tôi gửi tiền, rồi tự thuyết phục mình rằng như vậy cũng gần giống có mặt.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "!far",
+    "text": "Suốt nửa năm ấy tôi hầu như ăn tối ở nhà. Bố thôi hỏi tôi bao giờ đi nữa. Thay vào đó ông hỏi đã có ai muốn dọn về ở gần đây chưa.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "10",
+    "text": "Một phong bì gửi từ huyện đến đúng lúc cả nhà đang chia tiền chợ. Lù không được giải nhất. Em được mời theo một đoàn phim nhỏ sáu tháng, tự lo tiền ăn ở tháng đầu.",
+    "speech": "Nếu em đi, ai sẽ quay nốt những chuyện ở đây?",
+    "choices": [
+      {
+        "label": "Nhận cầm máy thay em",
+        "effects": [
+          "camera",
+          "skill+8"
+        ],
+        "result": "Lù mất hai tối dạy tôi lấy nét. Em dặn khi không biết quay gì thì cứ đợi người trong khung hình quay lưng."
+      },
+      {
+        "label": "Tập hợp mấy người từng xuất hiện trong phim",
+        "effects": [
+          "circle",
+          "rep+8"
+        ],
+        "result": "Mỗi người nhận quay một ngày. Bố xin quay ngày mưa, vì hôm ấy ông không phải ra đồng."
+      },
+      {
+        "label": "Gợi ý em vừa học vừa viết thư về",
+        "effects": [
+          "letters",
+          "family+8"
+        ],
+        "result": "Lù bảo tôi hứa phải trả lời bằng giấy. Tôi đi mua mười hai chiếc phong bì, đủ cho mỗi đứa sáu lần."
+      }
+    ]
+  }
+]

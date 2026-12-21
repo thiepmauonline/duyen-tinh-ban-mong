@@ -1,0 +1,292 @@
+[
+  {
+    "bg": 19,
+    "who": "N",
+    "text": "Thêm một mùa gặt nữa. Một buổi sáng tôi tìm thấy thiệp cưới năm ngoái dùng để kê chân bàn cho khỏi cập kênh. Suốt một năm qua tôi bận kiếm sống đến mức quên mất mình từng cất nó cẩn thận thế nào.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "F",
+    "when": "married&table",
+    "text": "Mâm cơm nguội từ lúc bảy giờ. Điện thoại tôi úp trên mặt bàn. {focus} đã ngồi đợi gần một tiếng, chốc chốc lại liếc mẩu giấy dán trên tủ.",
+    "speech": "Cậu có nhận ra mình thực hiện lời hứa bằng cách ngồi đây mà đầu óc vẫn để ở chỗ làm không?",
+    "choices": [
+      {
+        "label": "Cất hẳn việc đến sáng mai",
+        "effects": [
+          "present",
+          "trust+9"
+        ],
+        "result": "Chúng tôi hâm lại cơm. Lần đầu sau nhiều tuần tôi nghe được trọn câu chuyện về người khách khó tính."
+      },
+      {
+        "label": "Xin một tối giải quyết nốt đơn hàng",
+        "effects": [
+          "rush",
+          "money+4",
+          "trust-8"
+        ],
+        "result": "Khi tôi xong việc, phần cơm của tôi nằm dưới chiếc lồng bàn. Người ấy đã ngủ."
+      }
+    ]
+  },
+  {
+    "bg": 19,
+    "who": "F",
+    "when": "married&ownnight",
+    "text": "Buổi tối dành riêng đầu tiên của tôi bắt đầu bằng một chậu quần áo. Tôi nhìn sang bàn bên. {focus} cũng đang bóc tỏi cho bữa sáng mai.",
+    "speech": "Mình thuê người phụ một buổi hay bỏ bớt việc đi nhỉ?",
+    "choices": [
+      {
+        "label": "Bớt nhận đơn để có ngày nghỉ",
+        "effects": [
+          "present",
+          "health+8"
+        ],
+        "result": "Một tối thứ tư, chúng tôi thật sự không có việc gì làm. Mãi tới chín giờ mới nhớ có thể đi dạo."
+      },
+      {
+        "label": "Thử thuê người phụ",
+        "effects": [
+          "money-1",
+          "trust+6"
+        ],
+        "result": "Tiền công hết gần bằng một ngày lương. Đổi lại, cả hai đọc hết được một cuốn truyện."
+      }
+    ]
+  },
+  {
+    "bg": 23,
+    "who": "10",
+    "when": "!married&film",
+    "text": "Bộ phim của hai đứa đã có người nhận chiếu thử. Lù đặt hai tấm giấy lên bàn, một hợp đồng và một bản góp ý dài hơn cả kịch bản.",
+    "speech": "Họ muốn đổi đoạn cuối. Họ bảo nhân vật chính một mình trông buồn quá.",
+    "choices": [
+      {
+        "label": "Giữ cảnh một mình đi qua cầu",
+        "effects": [
+          "director",
+          "rep+9"
+        ],
+        "result": "Lù gõ trả lời ngay. Đêm công chiếu, chính cảnh ấy được yêu cầu chiếu lại."
+      },
+      {
+        "label": "Quay thêm cảnh nhân vật tự mở cửa nhà mình",
+        "effects": [
+          "director",
+          "skill+8"
+        ],
+        "result": "Không có ai chờ sẵn bên trong. Người trong phim mở nhạc rồi tự nhảy một điệu vụng về."
+      }
+    ]
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "!married&soloaway",
+    "text": "Tôi đi chuyến tàu xuyên đêm, tới biển vào đúng lúc người ta kéo lưới. Suốt buổi sáng tôi chỉ ngồi nhìn mặt nước đổi màu. Đến trưa tôi mới nhớ ra chưa chụp tấm ảnh nào.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 19,
+    "who": "9",
+    "text": "Bố mang đến một bao gạo và hóa đơn tiền điện tăng gấp đôi.",
+    "speech": "Để bố lo cơm nước vài hôm, con ngủ bù một giấc nhé?",
+    "choices": [
+      {
+        "label": "Nhận lời giúp",
+        "effects": [
+          "health+10"
+        ],
+        "result": "Tỉnh dậy, tôi thấy bố đang gọi cho mẹ hỏi lần thứ ba xem cho bao nhiêu nước vào nồi."
+      },
+      {
+        "label": "Đổi giờ làm",
+        "effects": [
+          "money+3",
+          "health-4"
+        ],
+        "result": "Tôi nhận thêm việc buổi tối, bỏ lỡ cả mùa hoàng hôn."
+      }
+    ]
+  },
+  {
+    "bg": 23,
+    "who": "10",
+    "text": "Lù về bản sau khi làm hết hợp đồng. Em gầy đi, nói ít hẳn. Lần đầu tiên đặt máy xuống giữa hai đứa, em xoay ống kính về chính mình.",
+    "speech": "Hồi đi, em cứ muốn quay cho người ta biết nhà mình đẹp. Sao về rồi em chỉ muốn quay những lúc nhà mình cãi nhau?",
+    "choices": [
+      {
+        "label": "Có lẽ vì em đã thôi sợ bị người ngoài chê",
+        "effects": [
+          "real",
+          "trust+4"
+        ],
+        "result": "“Cũng có thể vì em nhớ cả lúc bị mắng.” Lù gạt tóc khỏi trán. Tôi suýt giơ tay vuốt như hồi em còn bé."
+      },
+      {
+        "label": "Hỏi mọi người có sẵn lòng kể phần khó nói không",
+        "effects": [
+          "respectfilm",
+          "rep+6"
+        ],
+        "result": "Bố nhận kể đầu tiên, với điều kiện mẹ không được ngắt lời. Mẹ bảo thế thì quay đến sang năm."
+      },
+      {
+        "label": "Có chuyện mình chỉ cần kể cho nhau nghe",
+        "effects": [
+          "homefilm",
+          "family+7"
+        ],
+        "result": "Em tắt máy. Tôi nghe lần đầu về một ngày trên trường quay mà suốt hai năm qua em không dám kể với ai."
+      }
+    ]
+  },
+  {
+    "bg": 15,
+    "who": "1",
+    "text": "Paj gửi mẫu hợp đồng mở chi nhánh.",
+    "speech": "Tôi cần một người dám bảo tôi sai, nhất là khi tôi sắp tiêu tiền.",
+    "choices": [
+      {
+        "label": "Góp sức quản lý",
+        "effects": [
+          "partner",
+          "rep+8"
+        ],
+        "result": "Ngày đầu đi làm tôi gạch bỏ ba khoản chi."
+      },
+      {
+        "label": "Dành tối cho gia đình",
+        "effects": [
+          "family+10"
+        ],
+        "result": "Bữa cơm ấy không cần hâm lại lần nào."
+      }
+    ]
+  },
+  {
+    "bg": 19,
+    "who": "N",
+    "when": "married",
+    "text": "Mẹ và bố đều đã có tuổi. Một bên muốn chúng tôi dọn về gần, một bên cần người đưa đi khám mỗi tháng. Tôi ghi hết lên lịch rồi chợt thấy chỉ có tên mình bên cạnh từng việc.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 19,
+    "who": "N",
+    "when": "!married",
+    "text": "Tôi nhận giúp nhóm bạn trông nhà sinh hoạt cuối tuần. Người nhận dọn dẹp cùng tôi là {focus}. Mấy tuần nay, công việc của hai đứa cứ đùn sang cho nhau.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 19,
+    "who": "F",
+    "text": "Tờ lịch phân việc bị gió thổi rơi lần thứ ba.",
+    "speech": "Ai cũng mệt. Mình nói chuyện được chưa?",
+    "choices": [
+      {
+        "label": "Chia lại việc và giữ ngày nghỉ",
+        "effects": [
+          "balance",
+          "trust+10"
+        ],
+        "result": "Lần đầu chúng tôi viết cả giờ nghỉ lên lịch."
+      },
+      {
+        "label": "Cứ ôm hết rồi trách nhau",
+        "effects": [
+          "strain",
+          "health-12",
+          "trust-15"
+        ],
+        "result": "Tôi rửa bát rất to để khỏi phải nghe tiếng thở dài."
+      },
+      {
+        "label": "Cùng đồng ý ly hôn",
+        "effects": [
+          "divorce",
+          "single"
+        ],
+        "when": "married",
+        "result": "Chúng tôi chia đồ dùng, trả chìa khóa và hẹn ngày làm thủ tục."
+      }
+    ]
+  },
+  {
+    "bg": 19,
+    "who": "F",
+    "when": "married&strain",
+    "text": "Đêm đầu tiên chúng tôi không ngủ chung phòng, tôi ngồi ngoài hiên đến tê chân. Gần sáng, một cốc nước ấm được đặt bên cạnh.",
+    "speech": "Chúng ta còn muốn thử sửa chuyện này không?",
+    "choices": [
+      {
+        "label": "Xin cùng đi tư vấn và chia lại việc",
+        "effects": [
+          "heal",
+          "trust+8"
+        ],
+        "result": "Ba tháng đầu, chúng tôi học cách để người kia nói hết câu. Đến tháng thứ tư mới có một bữa tối không ai nhắc chuyện cũ."
+      },
+      {
+        "label": "Xin một thời gian ở riêng",
+        "effects": [
+          "separate",
+          "mood+3"
+        ],
+        "result": "Đồ của tôi vừa một chiếc vali. Đứng ngoài ngõ, tôi nghe tiếng chìa khóa khẽ chạm nhau trong túi."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "N",
+    "when": "divorce",
+    "text": "Ngày nhận giấy, trời nắng đến chói mắt. Chúng tôi đi cùng nhau tới ngã ba rồi chia tay. Tôi ghé mua hai cái bát men xanh. Cô bán hàng hỏi sao mua hai. “Để hôm nào có bạn tới chơi.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 19,
+    "who": "F",
+    "when": "married&balance",
+    "text": "Trên tờ lịch mới có cả những khoảng trắng không ai được ghi thêm việc. {focus} dùng bút chì vẽ vào đó một bông hoa bé bằng đầu móng tay. Chúng tôi đổi phiên đưa bố mẹ đi khám từ tuần sau.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 21,
+    "who": "10",
+    "text": "Lù muốn quay phim một ngày bình thường của tôi.",
+    "speech": "Đoạn nào anh ngại nhất thì em tắt máy.",
+    "choices": [
+      {
+        "label": "Cho xem cả sổ nợ",
+        "effects": [
+          "rep+6"
+        ],
+        "result": "Em quay bàn tay tôi xóa món nợ cuối."
+      },
+      {
+        "label": "Chỉ quay bữa sáng",
+        "effects": [
+          "mood+6"
+        ],
+        "result": "Trứng cháy. Tôi xin quay lại, em lắc đầu."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "10",
+    "text": "Lù hẹn cả nhà đúng năm năm nữa cùng mở lại bộ phim. Nghe thì lâu, nhưng nếu đếm bằng số lần cùng ngồi hết một bữa cơm, có lẽ chỉ vài chục lần.",
+    "speech": "",
+    "choices": []
+  }
+]

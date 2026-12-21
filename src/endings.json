@@ -1,0 +1,182 @@
+[
+  [
+    "Tình đầu cũng là tình cuối",
+    "married&first&!promise",
+    "Năm nào chúng tôi cũng lại ra sân hội. Quả pao ngày càng cũ, chỉ có thói quen nắm tay nhau trên dốc là còn nguyên.",
+    1
+  ],
+  [
+    "Lời hẹn thành sự thật",
+    "married&first&promise",
+    "Cửa sổ nhà tôi nhìn thẳng ra đồi. Sáng nay người ấy lay tôi dậy. “Mở đi. Mùa xuân đến đòi lời hẹn kìa.”",
+    2
+  ],
+  [
+    "Cùng nhau vượt qua nghèo khó",
+    "married&poor&house",
+    "Chúng tôi chuyển vào căn nhà tự dựng với hai cái bát và một chiếc nồi. Bữa cơm tân gia kéo dài đến lúc mặt trời mọc.",
+    19
+  ],
+  [
+    "Có tiền nhưng mất người mình yêu",
+    "apart&far&!date",
+    "Tôi có thể mua tất cả vé trên chuyến xe cuối. Chỉ có chỗ cạnh người ấy đã thuộc về một người khác.",
+    16
+  ],
+  [
+    "Duyên có, phận không",
+    "kin&!date",
+    "Chúng tôi gặp nhau ở chợ, hỏi thăm bố mẹ rồi đi tiếp. Có những yêu thương chỉ tìm được chỗ đứng khi cả hai lùi lại.",
+    1
+  ],
+  [
+    "Người đến sau",
+    "date&second",
+    "Đến tận chuyến xe thứ một trăm tôi mới thôi gọi người ấy là người mới. Giờ tôi gọi là nhà.",
+    6
+  ],
+  [
+    "Người cũ năm ấy",
+    "date&ex",
+    "Chúng tôi đi qua quán cũ mà chẳng ai dừng. Mười bước nữa là quán mới, nơi cả hai đã chọn cho lần hẹn đầu tiên thứ hai.",
+    3
+  ],
+  [
+    "Cái giá của phản bội",
+    "cheat&!date",
+    "Tôi thôi tìm cách xin thêm một cơ hội. Khi yêu một người khác sau này, tôi đã biết nói thật ngay từ đầu.",
+    7
+  ],
+  [
+    "Tha thứ để bắt đầu lại",
+    "date&forgiven",
+    "Một năm sau, người ấy mới chủ động nắm tay tôi giữa chợ. Tôi đã học được cách chờ mà không giục.",
+    1
+  ],
+  [
+    "Hai người, hai ngả đường",
+    "apart&!date",
+    "Bưu thiếp của chúng tôi đi qua nhau trên đường đèo. Cả hai đều viết cùng một câu. Mong cậu sống vui.",
+    22
+  ],
+  [
+    "Đám cưới không thành",
+    "cancel",
+    "Hoa cưới được đem trồng ngoài hiên. Mùa này hoa nở, tôi đã có thể nhìn nó mà không cần quay mặt đi.",
+    20
+  ],
+  [
+    "Một cuộc hôn nhân hạnh phúc",
+    "married",
+    "Tôi vẫn hay quên mua muối. Người ấy vẫn luôn quên tắt đèn. Bên cửa bếp có hai mẩu giấy nhắc viết bằng hai nét chữ.",
+    4
+  ],
+  [
+    "Cuộc hôn nhân không như mong đợi",
+    "married&strain",
+    "Hai chiếc bát nguội dần. Tối nay tôi đặt lịch hẹn để cả hai tìm người giúp mình học lại cách trò chuyện.",
+    12
+  ],
+  [
+    "Tự do sau những tổn thương",
+    "divorce",
+    "Tôi tự sơn căn phòng mới màu mình thích. Tối đầu tiên ở một mình, tôi ngủ ngon đến tận trưa.",
+    19
+  ],
+  [
+    "Trở về bản lập nghiệp",
+    "local",
+    "Lương tháng đầu của nhóm thợ trẻ được phát ngay dưới gốc đào. Tôi nhận phần ít nhất và cười nhiều nhất.",
+    24
+  ],
+  [
+    "Thành công nơi thành phố",
+    "city&invest",
+    "Đứng trên tầng cao, tôi gọi về báo tin vừa nhận thêm người học nghề. Mẹ chỉ hỏi hôm nay con đã ăn gì.",
+    7
+  ],
+  [
+    "Hạnh phúc một mình",
+    "independent&brave",
+    "Một chiếc bàn đủ rộng cho sáu người bạn, một phòng ngủ vừa cho tôi. Tôi tự tay vẽ căn nhà như thế.",
+    19
+  ],
+  [
+    "Người bạn đồng hành",
+    "always",
+    "Chúng tôi vẫn tranh luận cả buổi về giá một tấm biển. Rồi cùng bật cười khi nhớ ngày chẳng có nổi một gian hàng.",
+    13
+  ],
+  [
+    "Tình yêu đến muộn",
+    "date&late",
+    "Khi thôi đếm những lần lỡ hẹn, tôi nghe tiếng gõ cửa. Người ấy mang tới hai bắp ngô còn nóng và cả một chiều rảnh rỗi.",
+    9
+  ],
+  [
+    "Mùa hoa đào cuối cùng",
+    "wind&remember&grateful&!date",
+    "Cây đào già thôi ra hoa. Bên cạnh gốc cây, một hàng cây nhỏ vừa nhú lá. Tôi đứng đó cho tới lúc đèn trong bản sáng lên.",
+    2
+  ],
+  [
+    "Lịch hẹn thứ tư",
+    "married&heal",
+    "Bên cạnh lịch khám của bố mẹ có thêm một dấu tròn nhỏ. Chiều thứ tư, chúng tôi gặp nhau ở quán đầu dốc. Có lần chỉ để im lặng, nhưng lần nào cũng có hai người đến.",
+    3
+  ],
+  [
+    "Căn phòng có hai bàn",
+    "married&equal&school",
+    "Đầu bàn bên kia, người tôi yêu đang kèm một đứa trẻ. Tôi đẩy sang một cốc nước. Giữa hai bàn có một đường xước dài, dấu vết của ngày cả hai cùng kéo bàn ra cho đủ chỗ ngồi.",
+    17
+  ],
+  [
+    "Hẹn nhau ở giữa đường",
+    "married&tour",
+    "Trong ngăn kéo có một tấm bản đồ gấp tới rách nếp. Mỗi dấu tròn là một nơi tôi và Sua từng gặp nhau. Dấu mới nhất nằm ngay giữa nhà. Hôm nay em về.",
+    5
+  ],
+  [
+    "Ghế đôi hàng đầu",
+    "date&third&duet&woman",
+    "Chúng tôi vẫn giữ hai chỗ ngồi, kể cả những buổi chiếu chỉ có vài đứa trẻ. Khi đèn tắt, bàn tay bên cạnh tìm đến tay tôi đúng đoạn hai đứa từng cùng bật cười.",
+    23
+  ],
+  [
+    "Tên hai đứa ở cuối phim",
+    "director&!date",
+    "Khán giả ra về gần hết. Lù kéo tôi ngồi lại để xem hai cái tên chạy qua màn chiếu. Mười phút phim mở đầu bằng một bữa cơm, kết thúc bằng cảnh cả nhà chờ tôi về ăn.",
+    23
+  ],
+  [
+    "Vụ quả đầu tiên",
+    "orchard&local&!date",
+    "Tôi gửi xuống phố một sọt quả có lót giấy báo. Trong từng gói nhỏ có một lời mời về thăm vườn. Bố đứng bên cột cổng đếm xem mùa sau phải kê thêm mấy cái ghế.",
+    21
+  ],
+  [
+    "Chuyến hàng lúc rạng đông",
+    "harvest&!date",
+    "Đèn kho bật sáng khi Bản Mây còn ngủ. Mẹ cầm tờ giấy giao hàng mang tên cả sáu nhà, cứ vuốt mãi nếp gấp. Từ mùa này chúng tôi có thể tự hẹn ngày bán.",
+    9
+  ],
+  [
+    "Lớp học không có chuông",
+    "mentor&school&!date",
+    "Cứ thấy tôi dắt xe về là học trò lại ôm ghế sang. Tối nào cũng có đứa ở lại muộn. Năm ấy có một người không chịu nghỉ buổi nào. Mẹ tôi.",
+    17
+  ],
+  [
+    "Lần đầu nhìn thấy biển",
+    "soloaway&independent&!date",
+    "Tôi đem về một vỏ ốc cho mẹ. Bà áp lên tai, nghe một lúc rồi trả lại. “Năm sau cho mẹ đi với.” Tôi đặt hai tấm vé ngay sáng hôm ấy.",
+    16
+  ],
+  [
+    "Ngày nghỉ của mẹ",
+    "motherroom&parents&!date",
+    "Mẹ đóng cửa phòng may một ngày để đi chơi với chúng tôi. Trong tấm ảnh đầu tiên bà chụp bằng máy của Lù, bố và tôi đều mất nửa cái đầu. Bức ấy được treo giữa nhà.",
+    19
+  ]
+]

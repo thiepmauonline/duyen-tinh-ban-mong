@@ -1,0 +1,3 @@
+# Luồng dữ liệu
+Vite tách JSON theo tuyến và chương bằng import.meta.glob. Zod kiểm tra dữ liệu khi mở. src/engine.ts chuyển từ một Game sang bản sao qua step. Hàm apply thay đổi bản sao đó. Zustand trong store.ts nối game với React và ghi localStorage qua services.ts. Lưu v3 gồm g và mảng checks đầu chương. Bản cục bộ chỉ ghi độ dài tiền tố lịch sử ở từng mốc, bản xuất giữ đủ dữ liệu. Migration dùng structure.json để đổi vị trí v1 và v2. prefs và album độc lập để chơi lại không xóa khám phá.
+UI và điều hướng modal ở main.tsx. audio.ts tạo nốt khi người chơi bật âm thanh. Thay storage bằng implementation StorageAdapter khác nếu có giao diện đồng bộ. Với cloud hoặc IndexedDB cần lớp đệm và xử lý xung đột bất đồng bộ.

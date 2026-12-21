@@ -1,0 +1,6 @@
+# Cấu trúc chương
+src/story/0-0.json là chương đầu tuyến nam. Mỗi phần tử có bg, who, text, speech, choices. F là người được quan tâm, X là người cũ, O là người mới theo vòng trong nhóm tình cảm, N là lời dẫn không hiện nhân vật. Cờ mail gửi thư khi đến phần thoại. reminder dành cho nhắc xem ảnh.
+
+Cảnh không có lựa chọn chỉ chiếm một lượt. Cảnh tương tác gồm lời dẫn, thoại, quyết định và một phản hồi. Mỗi phương án có label, effects, result và when tùy chọn. Ví dụ money-2 trừ hai triệu, trust+6 tăng tin tưởng, promise đặt cờ. Dùng & cho AND, | cho OR trong JSON, ! cho NOT, so sánh số bằng >= <= = != > <. Nguồn soạn dùng | làm dấu phân cách, nên dùng hai cảnh riêng cho hai trường hợp loại trừ nhau khi cần. Không thực thi mã từ dữ liệu.
+
+Mỗi cảnh có thể dùng when để chọn đường đi. Hàm following chỉ xét các cảnh kế tiếp tới khi tìm thấy điều kiện khớp. Các cảnh cùng đúng sẽ lần lượt xuất hiện. Muốn tạo nhánh loại trừ nhau, ghi cờ riêng ở quyết định và kiểm tra cờ ở cảnh đích. Bước tiến chỉ tăng, hết danh sách chuyển chương. at chia 4 lấy phần nguyên là chỉ số cảnh, phần dư 0 dẫn, 1 thoại, 2 chọn, 3 phản hồi. Với cảnh đọc chỉ dùng phần dư 0. structure.json ghi độ dài, ánh xạ bốn mốc cũ theo từng tuyến và chương.

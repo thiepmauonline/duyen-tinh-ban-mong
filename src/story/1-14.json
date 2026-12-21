@@ -1,0 +1,295 @@
+[
+  {
+    "bg": 24,
+    "who": "N",
+    "text": "Năm năm sau, tôi trở lại con dốc cũ vào một buổi sáng còn sương. Hôm nay là ngày hẹn mở phim. Trên đường, có đứa trẻ gọi tôi bằng {adult}, rồi cười chạy mất.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 21,
+    "who": "9",
+    "when": "orchard",
+    "text": "Sợi chỉ đỏ không còn ôm vừa thân cây. Bố đã nối thêm mấy đoạn chỉ màu khác, mỗi mùa quả một đoạn. Ông để riêng quả chín đầu cành cho mẹ, như đã hứa từ ngày chúng tôi mới đào hố.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "when": "motherroom",
+    "text": "Tôi đẩy cửa phòng nhỏ. Mẹ ngồi giữa một đám học trò, chiếc thước dây vắt trên vai. Tấm rèm bà đo hôm ấy giờ chỉ còn một nửa vì đã bị cắt ra làm vải tập may.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 17,
+    "who": "N",
+    "when": "school",
+    "text": "Lớp học trong căn phòng sau nhà đã phải dọn ra nơi khác vì không đủ ghế. Trên cánh cửa, hàng chữ đặt chỗ của Lù vẫn còn nét đầu tiên, mờ như bụi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "fleet",
+    "text": "Tôi đứng nhìn hai chuyến hàng chạy qua, nhận ra tên tiệm mình sơn bên hông thùng xe. Người lái chiếc thứ hai vẫn về kịp bốn giờ chiều. Con chị bây giờ tự đi học được rồi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 23,
+    "who": "N",
+    "when": "director",
+    "text": "Tên tôi chạy trên màn ảnh cạnh tên Lù. Đoạn phim từng bị chê buồn được một cô gái trẻ xin chiếu trong ngày đầu mở tiệm riêng của cô. Tôi mang tấm thiệp mời ấy về khoe mẹ trước cả giải thưởng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 24,
+    "who": "4",
+    "text": "A Sùng thay khung cửa nhà cũ. Dòng chữ viết chì vẫn còn.",
+    "speech": "Em có muốn giữ lại thanh gỗ này không?",
+    "choices": [
+      {
+        "label": "Làm khung ảnh",
+        "effects": [
+          "remember",
+          "mood+7"
+        ],
+        "result": "Hai chữ cũ nằm dưới ảnh cả nhà."
+      },
+      {
+        "label": "Đóng một ô cửa mới",
+        "effects": [
+          "skill+5"
+        ],
+        "result": "Tôi cầm búa, lần này không cần ai kê tay."
+      }
+    ]
+  },
+  {
+    "bg": 23,
+    "who": "N",
+    "when": "empty&cut",
+    "text": "Trên màn chiếu, mẹ xách chiếc ghế nhỏ đi qua hàng rào. Bà mẹ của mười năm sau đang ngồi đúng chiếc ghế ấy ở hàng đầu. Vẫn hai bàn chân giữ căng một tấm vải.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 23,
+    "who": "N",
+    "when": "empty&newstart",
+    "text": "Từ ngày quay cảnh bước vào lớp, mẹ chưa từng bỏ buổi nào. Lù phải sửa dòng giới thiệu nhân vật trong phim. Sau tên mẹ giờ có thêm hai chữ “thợ may”.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 17,
+    "who": "N",
+    "when": "library&stamp",
+    "text": "Tấm thẻ mượn sách của mẹ được ép kính cạnh cửa lớp. Trẻ con đếm số năm quá hạn rồi rủ nhau tìm một cuốn có thể phá kỷ lục ấy. Cô giáo vội nhắc cho rõ là phải trả sách đúng ngày.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 17,
+    "who": "N",
+    "when": "library&penpal",
+    "text": "Chiếc xe chở sách đầu tiên đến bản bên khi tôi vừa bước xuống sân. Cô bé viết cho tôi ba trang thư ngày ấy giờ đã cao hơn tôi. Em chìa tay đòi thư, đúng như đã hẹn.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "lastbus&twovoices",
+    "text": "Trong phim, bác tài đợi vợ kể hết. Lần đầu tiên người ta thấy hai người ngồi cạnh nhau trên cùng một chuyến xe, không ai bận thu vé hay đếm khách.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "lastbus&credit",
+    "text": "Người gọi chuyến cuối có mặt ở hàng đầu, lần này không giấu tên nữa. Lù mời bà đứng lên. Bà bảo mọi người cứ ngồi yên, bà còn phải đếm cho đủ khách.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 14,
+    "who": "N",
+    "when": "tape&post",
+    "text": "Bà bán hàng mang đến ba lá thư. Một bức gửi từ rất xa, chữ viết nghiêng xuống vì người gửi tì lên đầu gối trên chuyến tàu về quê. Bà đọc chậm từng dòng để máy thu kịp.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 14,
+    "who": "N",
+    "when": "tape&heir",
+    "text": "Đứa bé trong cuộn băng đã đủ lớn để tự bấm nút phát. Nghe tiếng mình hỏi sao máy không trả lời, nó cúi xuống sát micro, đáp rõ to. “Tớ đây. Tớ nhớ cậu.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 22,
+    "who": "8",
+    "text": "Mẹ hỏi tôi muốn làm gì với phòng may cũ.",
+    "speech": "Mẹ chuyển sang nhà mới, chỗ ấy bỏ trống thì phí.",
+    "choices": [
+      {
+        "label": "Mở phòng thu ở bản",
+        "effects": [
+          "local",
+          "rep+8"
+        ],
+        "result": "Bản thu đầu tiên là tiếng bàn đạp máy may."
+      },
+      {
+        "label": "Để Lù làm phòng dựng",
+        "effects": [
+          "family+8"
+        ],
+        "result": "Em dán lên cửa một tờ giấy. “Chị vào không cần gõ.”"
+      }
+    ]
+  },
+  {
+    "bg": 19,
+    "who": "4",
+    "when": "first&date",
+    "text": "A Sùng đo lại chiều cao khung cửa. Từ ngày ở bên tôi, anh vẫn nhận sửa cửa cho những người chẳng có lấy một đồng. Tới mùa nhà tôi sửa mái, người đến giúp đông đến mức không đủ thang.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "5",
+    "when": "second&date",
+    "text": "A Vàng vừa in tập thơ đầu. Người đặt mua nhiều nhất là bố anh. Mỗi xe một cuốn, ông dặn để ở túi ghế cuối cho người đi một mình có cái đọc đỡ buồn.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 23,
+    "who": "6",
+    "when": "third&date",
+    "text": "Tủa gõ lên lưng hai chiếc ghế. Chúng tôi đã có những ngày kéo chúng ra xa đến tận hai đầu rạp. Nhưng chưa một lần nào cậu tháo mất con ốc giữ hai ghế trên cùng một thanh gỗ.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 14,
+    "who": "7",
+    "when": "ex&date",
+    "text": "A Dế lắp xong chiếc đài từ những linh kiện cũ. Sáng nào đài cũng chạy nhanh năm phút. Tôi định chỉnh lại thì anh ngăn. “Cứ để thế, nhà mình từng lỡ hẹn hơi nhiều rồi.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 5,
+    "who": "N",
+    "when": "!date",
+    "text": "Tôi đi dọc con suối một mình. Đến đoạn cầu cũ thì điện thoại reo liên tục. Hóa ra cả nhóm đã đến trước, đứa hỏi chìa khóa, đứa hỏi dây loa. Tôi đứng yên thêm một lát rồi mới gọi lại.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "text": "{echo} Cây đào già vừa qua một mùa đông khắc nghiệt. Từ thân xù xì nhú ra một mầm xanh.",
+    "speech": "Nếu được gửi một lời về ngày ấy, cậu sẽ nói gì?",
+    "choices": [
+      {
+        "label": "Cảm ơn vì đã chờ",
+        "effects": [
+          "grateful",
+          "mood+8"
+        ],
+        "result": "Tôi đặt tay lên vỏ cây, chạm vào vết sẹo đã lành."
+      },
+      {
+        "label": "Đừng đợi ai cho phép mình sống",
+        "effects": [
+          "brave",
+          "respect+8"
+        ],
+        "result": "Tôi nhặt một hạt đào, bỏ vào túi đem về gieo."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "wish",
+    "text": "Đứa trẻ đầu tiên tìm thấy cái lon năm xưa giờ đã đi học xa. Hôm nay nó về, mang theo một hòn đá trắng nhặt ở biển. Điều ước cho người đi xa có ngày trở về bỗng thành sự thật theo cách ấy.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 23,
+    "who": "10",
+    "text": "Phim chạy tới cảnh bữa cơm cuối năm. Tôi nhìn mình ở tuổi hai mươi hai, thấy một người cứ quay ra cửa như sợ bỏ lỡ ai. Bỗng tôi muốn bước vào trong khung hình, kéo ghế ngồi cạnh người ấy.",
+    "speech": "Còn một đoạn trống cuối cuộn phim. Mình để lại gì cho mười năm nữa?",
+    "choices": [
+      {
+        "label": "Thu lời nhắn cho chính mình",
+        "effects": [
+          "letterfuture",
+          "mood+5"
+        ],
+        "result": "Tôi hỏi chừng ấy năm có còn biết dành một buổi chiều để ngồi cạnh người thân không. Lù tắt máy trước khi tôi tự trả lời."
+      },
+      {
+        "label": "Mời bố mẹ cùng vào khuôn hình",
+        "effects": [
+          "parents",
+          "family+9"
+        ],
+        "result": "Bố mất năm phút chải tóc. Mẹ cằn nhằn rồi tự tay chỉnh lại cổ áo cho bố."
+      },
+      {
+        "label": "Đưa máy cho người trẻ nhất trong sân",
+        "effects": [
+          "nextgen",
+          "rep+8"
+        ],
+        "result": "Ống kính chĩa thẳng xuống đất. Lần đầu tiên tôi nhìn thấy ngày hội từ dưới những gấu váy và đôi giày."
+      }
+    ]
+  },
+  {
+    "bg": 0,
+    "who": "6",
+    "text": "Rạp của Tủa chiếu suất cuối trước khi chuyển sang nhà văn hóa.",
+    "speech": "Ghế đôi hàng đầu vẫn trống. Cậu muốn xem đoạn kết nào?",
+    "choices": [
+      {
+        "label": "Cho mọi người cùng chọn",
+        "effects": [
+          "friends",
+          "mood+6"
+        ],
+        "result": "Cả sân nhất trí xem lại cảnh đầu."
+      },
+      {
+        "label": "Để màn hình trắng",
+        "effects": [
+          "wind",
+          "health+4"
+        ],
+        "result": "Gió thổi phồng tấm vải. Lần này tôi không còn sợ phim hết."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 24,
+    "who": "N",
+    "text": "Tan buổi chiếu, tôi đi qua gốc đào lần cuối trước khi về nhà. Trên vỏ cây, vết khắc năm nào đã liền da. Tôi chạm nhẹ lên đó, rồi rút tay về khi nghe tiếng ai gọi xuống ăn cơm.",
+    "speech": "",
+    "choices": []
+  }
+]

@@ -1,0 +1,351 @@
+[
+  {
+    "bg": 13,
+    "who": "N",
+    "text": "Mưa đầu mùa đến giữa lúc tôi có mấy ngày nghỉ. Tôi ghé thị trấn nhận đồ mẹ đặt. Trên cửa kính quán quen có tờ giấy mời họp nhóm chuẩn bị đêm chiếu phim của Lù.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "F",
+    "when": "makeup",
+    "text": "Tôi đến sớm nửa tiếng. Khi {focus} vào quán, tôi đã nghĩ sẵn cả bài xin lỗi. Rốt cuộc người ấy chỉ kéo ghế lại, lấy bút khoanh vào tờ lịch trên tay tôi. “Lần này tính là có mặt.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "N",
+    "when": "distance",
+    "text": "Ba ngày không nói với nhau có thể trôi rất nhanh khi người ta bận. Đến hôm được nghỉ tôi mới biết ba ngày ấy dài thế nào. Tôi đã thuộc lòng giờ người kia thường lên mạng.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "2",
+    "when": "third",
+    "text": "Sua đi cạnh người phụ trách đoàn diễn. Thấy tôi, cô vội nhét một phong bì vào túi người ấy rồi mới chạy tới. Tôi có đủ thời gian tự tưởng tượng ra ba câu chuyện khác nhau.",
+    "speech": "Anh thấy rồi à? Em đang định kiếm lúc nào yên một chút để kể.",
+    "choices": [
+      {
+        "label": "Ngồi xuống đợi Sua kể",
+        "effects": [
+          "trust+5"
+        ],
+        "result": "Đó là bản đăng ký đi thu âm dài ngày. Người làm chứng phải ký vào cả hai bản, thế mà cô chỉ mang theo đúng một cây bút hết mực."
+      },
+      {
+        "label": "Bảo mình đang thấy chạnh lòng",
+        "effects": [
+          "jealousy+8"
+        ],
+        "result": "Sua mở cho tôi xem góc tờ giấy. “Chuyện này khó nói vì em chưa biết có được nhận không.”"
+      }
+    ]
+  },
+  {
+    "bg": 13,
+    "who": "10",
+    "when": "appeal",
+    "text": "Ban tổ chức trả lời sau ba hôm. Họ cho Lù phỏng vấn qua cuộc gọi hình ảnh. Em chọn đứng giữa nương để người ta thấy luôn vì sao mình không thể đến đúng ngày.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "10",
+    "when": "sponsor",
+    "text": "Lù mang về một tấm thẻ đeo có in tên em và hai chữ “tác giả”. Thẻ được cất trong túi bóng sạch sẽ, còn tấm vé xe em ghim vào sổ nợ của tôi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "10",
+    "when": "decide",
+    "text": "Lù cho tôi xem ảnh đám bạn đang cõng ngô xuống dốc. Một đứa mặc áo trái, một đứa mất dép. Ai cũng đang cười đến nhắm tịt mắt.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "2",
+    "when": "!third",
+    "text": "Sua đi cạnh một người khoác chiếc áo giống hệt áo của {focus}. Tôi nhận ra vết vá nơi khuỷu tay.",
+    "speech": "Anh nhìn gì mà không chào em thế?",
+    "choices": [
+      {
+        "label": "Hỏi về chiếc áo",
+        "effects": [
+          "trust+5"
+        ],
+        "result": "“Áo của đoàn diễn. Cái nào cũng vá như nhau.” Sua lật tay áo mình."
+      },
+      {
+        "label": "Bỏ đi vì ghen",
+        "effects": [
+          "jealousy+18"
+        ],
+        "result": "Tiếng gọi của Sua vướng lại sau cánh cửa xe."
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "3",
+    "text": "Mai hẹn tôi ở chỗ cũ để trả một hộp phim.",
+    "speech": "Có những ngày em vẫn muốn thử sống lại một buổi chiều năm ấy.",
+    "choices": [
+      {
+        "label": "Nói rõ giới hạn",
+        "effects": [
+          "respect+9"
+        ],
+        "result": "Mai gật đầu, nhường cho tôi quyền mở hộp."
+      },
+      {
+        "label": "Kể điều mình nhớ nhất",
+        "effects": [
+          "mood+4"
+        ],
+        "result": "Chúng tôi cùng nhớ nhầm màu ghế. Nó vốn là màu xanh."
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "N",
+    "when": "date",
+    "text": "Lời mời của {other} ghi rõ lần này chỉ hai người. Tôi đã đọc đi đọc lại tới mức biết cả chỗ gõ nhầm. Tôi từng nghĩ khi đang yêu, mình sẽ không bao giờ mong chờ tin nhắn từ một người khác.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "N",
+    "when": "!date",
+    "text": "Từ lâu tôi đã không hẹn hò với ai. Khi {other} nhắn muốn gặp riêng, tôi bỗng nghĩ đến {focus}. Chúng tôi có quyền bước tiếp. Chỉ là hình như cả hai đều chưa nói điều ấy thành lời.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "F",
+    "text": "Một lời mời hẹn riêng từ {other} đến đúng lúc {focus} hỏi về cuối tuần.",
+    "speech": "Có điều gì mình cần nói với nhau trước khi đi xa hơn không?",
+    "choices": [
+      {
+        "label": "Nói thật và giữ giới hạn",
+        "effects": [
+          "trust+10"
+        ],
+        "result": "Lần đầu chúng tôi thống nhất thế nào là một cuộc hẹn."
+      },
+      {
+        "label": "Nói rõ với {focus} rồi tìm hiểu {other}",
+        "effects": [
+          "single",
+          "switch",
+          "date",
+          "late"
+        ],
+        "result": "Sau một khoảng lặng dài, tôi bắt đầu từ một lời chào mới."
+      },
+      {
+        "label": "Lén hẹn hò với {other}",
+        "effects": [
+          "cheat",
+          "trust-45",
+          "resentment+30"
+        ],
+        "when": "date",
+        "result": "Tôi tắt thông báo. Từ đó mỗi tiếng chuông đều khiến tôi giật mình."
+      },
+      {
+        "label": "Chọn sống một mình",
+        "effects": [
+          "single",
+          "independent"
+        ],
+        "result": "Tôi trả lại những ngày cuối tuần cho mình."
+      }
+    ]
+  },
+  {
+    "bg": 7,
+    "who": "O",
+    "when": "cheat",
+    "text": "Tôi nhận lời đi ăn với {other}. Chỉ đến khi người ấy hỏi có thể đăng tấm ảnh chụp chung không, tôi mới hiểu họ tưởng tôi đã độc thân.",
+    "speech": "Tôi không muốn trở thành bí mật của ai. Cậu đã nói rõ với người ở nhà chưa?",
+    "choices": [
+      {
+        "label": "Nói thật ngay và dừng cuộc hẹn",
+        "effects": [
+          "confess",
+          "trust+7"
+        ],
+        "result": "Người ấy tự trả phần mình rồi ra về. Tôi ngồi lại bên hai cốc nước đầy, mở điện thoại tìm tên {focus}."
+      },
+      {
+        "label": "Lại viện cớ chưa tiện công khai",
+        "effects": [
+          "doublelie",
+          "trust-15"
+        ],
+        "result": "“Vậy bao giờ tiện thì báo. Tôi không hẹn thêm đâu.” Ghế đối diện trống trước khi món đầu tiên được mang ra."
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "F",
+    "when": "late",
+    "text": "Tôi đã nói rõ với người bạn cũ trước khi ngồi xuống chiếc bàn này. Dẫu vậy, cái tên tôi suýt gọi lúc {focus} đi lấy nước lại là một cái tên khác.",
+    "speech": "Mình đi chậm một chút được không? Tôi thích cậu, nhưng tôi cũng muốn được nhìn thấy bằng chính đôi mắt cậu.",
+    "choices": [
+      {
+        "label": "Đề nghị mỗi người kể một điều ít ai biết",
+        "effects": [
+          "fresh",
+          "trust+7",
+          "clear"
+        ],
+        "result": "Tôi kể chuyện mình sợ đi qua cầu treo. Người ấy thú nhận chưa bao giờ học được cách huýt sáo. Những lần về nhà sau đó, chúng tôi cùng hỏi các ông bà, lần lại hai bên họ cho rõ."
+      },
+      {
+        "label": "Để buổi đầu chỉ là một vòng đi bộ",
+        "effects": [
+          "health+6",
+          "clear"
+        ],
+        "result": "Đến ngã ba, cả hai cùng chọn con đường xa hơn. Vài tuần sau, chúng tôi về gặp người lớn hai nhà để hỏi rõ từng nhánh họ."
+      }
+    ]
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "independent",
+    "text": "Tôi ngồi một mình ở quán phở. Cô chủ theo thói quen mang ra hai cái bát, thấy tôi liền định cất bớt. Tôi xin cô cứ để đấy. Hôm nay tôi đói, muốn ăn thêm.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "F",
+    "when": "date&!late&!cheat",
+    "text": "Tôi đặt điện thoại xuống, kể lại nguyên văn lời mời. {focus} không đòi xem tin nhắn. Người ấy chỉ muốn biết tôi đã mất bao lâu để quyết định.",
+    "speech": "Đã có lúc cậu muốn đi phải không?",
+    "choices": [
+      {
+        "label": "Có, và mình muốn hiểu vì sao",
+        "effects": [
+          "open",
+          "trust+7"
+        ],
+        "result": "Chúng tôi nói về những tối chỉ hỏi nhau đã ngủ chưa. Cuộc nói chuyện lâu nhất nhiều tháng nay bắt đầu bằng một câu khó đến thế."
+      },
+      {
+        "label": "Mình muốn nói về ranh giới của cả hai",
+        "effects": [
+          "limits",
+          "respect+7"
+        ],
+        "result": "Chúng tôi đồng ý rằng ai cũng có thể có bạn riêng. Giấu mục đích cuộc gặp mới là điều không ai chấp nhận."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "F",
+    "when": "late",
+    "text": "Trên đường về, {focus} hỏi tôi có muốn nhắn cho bạn bè biết hai đứa đang tìm hiểu nhau chưa. Một phần trong tôi muốn mọi người cùng vui, phần khác sợ làm một người đau thêm.",
+    "speech": "Tôi muốn được giới thiệu đúng tên, đúng mối quan hệ. Chúng ta có thể làm thế chứ?",
+    "choices": [
+      {
+        "label": "Cùng nói rõ khi nhóm bạn gặp nhau",
+        "effects": [
+          "admit",
+          "trust+8"
+        ],
+        "result": "Lần đầu tiên tôi nói hai chữ “chúng tôi” mà không cần dừng lại xem người kia có nhíu mày không."
+      },
+      {
+        "label": "Đợi một tuần, rồi cùng nói",
+        "effects": [
+          "pause",
+          "trust+3"
+        ],
+        "result": "Chúng tôi chọn đúng một ngày và gửi lời mời đi ăn sáng tới cả nhóm."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "10",
+    "when": "independent",
+    "text": "Tôi trở về với hai túi đồ ăn mang theo. Lù ngồi trước màn hình, mi mắt đã díp lại mà tay vẫn nắm chặt chuột. Em kéo thêm ghế tới cạnh mình.",
+    "speech": "Muốn xem thử phim của em trước tất cả mọi người không?",
+    "choices": [
+      {
+        "label": "Ngồi cùng em tới hết",
+        "effects": [
+          "family+8",
+          "preview"
+        ],
+        "result": "Đoạn tên đoàn phim có cả tên tôi, bên cạnh dòng chữ “người tiếp tế bữa khuya”."
+      },
+      {
+        "label": "Đóng máy, mai mình xem khi cả hai tỉnh táo",
+        "effects": [
+          "health+7"
+        ],
+        "result": "Lù ngủ ngay trên ghế. Tôi lôi chiếc chăn mỏng ra đắp cho em."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "F",
+    "when": "!late&!independent",
+    "text": "{reveal} Một tờ hóa đơn rơi khỏi túi áo khoác.",
+    "speech": "Điều làm tôi sợ là phải đoán xem câu nào là thật.",
+    "choices": [
+      {
+        "label": "Nhận phần trách nhiệm",
+        "effects": [
+          "admit",
+          "trust+8"
+        ],
+        "result": "“Tôi cần thời gian. Đừng gọi tối nay.”"
+      },
+      {
+        "label": "Gạt đi, về trước",
+        "effects": [
+          "cold",
+          "trust-20"
+        ],
+        "result": "Cánh cửa khép nhẹ hơn tôi tưởng. Tôi đứng rất lâu ngoài sân."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "cheat",
+    "text": "Đêm đó không ai chúc tôi ngủ ngon. Sáng ra tôi gấp hai chiếc áo, bỏ vào túi. Lần này, có những câu tôi phải nói trước mặt người nghe.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "!cheat",
+    "text": "Lù báo phim đã dựng gần xong. Tôi nhận lời về xem bản đầu. Lúc xe qua đèo, tôi mới sực nhớ đã hai mùa đào kể từ lần trở về ăn Tết ấy.",
+    "speech": "",
+    "choices": []
+  }
+]

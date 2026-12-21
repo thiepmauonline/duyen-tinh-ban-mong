@@ -1,0 +1,350 @@
+[
+  {
+    "bg": 24,
+    "who": "N",
+    "text": "Ngày cuối năm, Bản Mây chìm trong sương. Từ khúc cua cuối cùng chỉ nhìn thấy mấy ngọn khói bếp, mảnh như những đường chỉ ai vừa rút khỏi nền trời.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 9,
+    "who": "N",
+    "when": "poor",
+    "text": "Tôi vừa từ nương xuống. Vụ ngô này chẳng được giá, tiền công làm thêm vẫn nằm nguyên trong túi áo. Mẹ dặn phải để dành cho mình một ít. Tôi biết mẹ vừa bán đôi gà định giữ ăn Tết.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "stable",
+    "text": "Tôi khóa cửa quán nhà mình ở thị trấn, treo lên tấm biển nghỉ Tết. Mẹ đã tính xong chuyện sang năm tôi đứng quầy. Còn tôi, tôi cứ lần lữa chưa dám nói mình muốn học một nghề khác.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "away",
+    "text": "Ba năm đi học rồi đi làm xa, lần nào về tôi cũng chọn ghế cuối. Từ đây có thể nhìn thấy con đường vừa đi qua cho tới khi xe khuất hẳn sau núi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "away",
+    "text": "Bác tài thả tôi xuống cạnh tấm biển gỗ cũ. Nền đất dưới chân bỗng yên quá. Tôi còn chao người theo nhịp chiếc xe đã đi rồi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 0,
+    "who": "8",
+    "text": "Điện thoại rung bên ngực trái. Mẹ gọi lần thứ tư từ sáng. Lần này tôi nghe thấy cả tiếng bố nhắc mẹ đừng giục con nữa.",
+    "speech": "{name} đấy à? Về thẳng nhà hay con còn ghé đâu để mẹ biết đường chờ cơm?",
+    "choices": [
+      {
+        "label": "Con về ăn với bố mẹ, để con phụ bếp",
+        "effects": [
+          "supper",
+          "family+6"
+        ],
+        "result": "“Ừ, thế mẹ mới nhóm lửa.” Tiếng dầu đang sôi lách tách ở đầu dây bên kia làm tôi bật cười."
+      },
+      {
+        "label": "Con muốn đi vòng qua suối một lát",
+        "effects": [
+          "detour",
+          "mood+4"
+        ],
+        "result": "Mẹ im mấy giây rồi dặn tôi tránh tảng đá đầu cầu. Sau đợt lũ vừa rồi, nó đã lung lay."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "N",
+    "when": "detour",
+    "text": "Dưới chân cầu có một cái lon sữa bò cũ đựng đầy đá cuội. Hồi bé, mỗi lần qua đây chúng tôi bỏ vào một viên. Tôi nhặt viên trắng nhất, bỏ vào túi. Hóa ra mình vẫn nhớ luật chơi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "9",
+    "when": "supper",
+    "text": "Bố nhận lấy túi của tôi, treo lên cột nhà. Ông hỏi cái khóa kéo đã hỏng lâu chưa, rồi lôi kim chỉ ra. Bố tôi vẫn thế, thương ai là tìm xem người ấy có gì cần sửa.",
+    "speech": "Còn nhớ hồi bé con cứ đòi bố may thêm một túi con bên trong áo không?",
+    "choices": [
+      {
+        "label": "Để giấu thư chứ gì ạ?",
+        "effects": [
+          "pocket",
+          "family+3"
+        ],
+        "result": "Bố hạ kính. “Thế à? Bố cứ tưởng con giấu tiền.” Hai bố con ngồi cười với nhau mãi."
+      },
+      {
+        "label": "Xin bố chỉ cho cách khâu",
+        "effects": [
+          "skill+3"
+        ],
+        "result": "Bố lấy một mẩu xà phòng kẻ lên vải. Tôi làm chậm, ông cũng chờ, không giành lấy như hồi tôi bé nữa."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "N",
+    "text": "Nhà tôi có ô cửa nhìn thẳng ra đồi đào. Người làm ra nó là A Sùng, con cô Hoa bán rau đầu chợ. Năm tôi hai mươi, anh còn đang học việc, còn tôi thì đi đâu cũng kè kè cái máy ghi âm.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "N",
+    "text": "Tôi từng thu lại cả tiếng anh cưa gỗ. Xen giữa hai nhát cưa có một câu rất khẽ. “Sau này dựng nhà, em muốn cửa sổ nhìn đi đâu?”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "4",
+    "text": "Tôi cứ tưởng mình nghe nhầm. Tối ấy tôi tua băng đến mười mấy lần. Sáng hôm sau, tôi đem câu trả lời viết vào mặt sau một mảnh giấy nhám.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "N",
+    "text": "Hai năm rồi, anh chưa từng nhắc lại. Những lần cùng đi chợ, tôi cứ nấn ná ở ngã ba đợi anh nói gì đó. Lần nào anh cũng chỉ dặn tôi đi cẩn thận.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 0,
+    "who": "4",
+    "text": "Chiều đã muộn. Trên bậc cửa nhà mình có một người đang bào gỗ. Mùn cưa vương trắng tóc như sương.",
+    "speech": "Cửa sổ phòng em kẹt rồi. Anh sửa từ trưa. Đừng bảo anh nhầm phòng đấy nhé.",
+    "choices": [
+      {
+        "label": "Vẫn nhớ em thích cửa mở về phía nào à?",
+        "effects": [
+          "promise",
+          "trust+8"
+        ],
+        "result": "“Phía cây đào. Em bảo muốn sáng dậy thấy mùa xuân trước cả nhà.”"
+      },
+      {
+        "label": "Để em tự lắp nốt",
+        "effects": [
+          "skill+4"
+        ],
+        "result": "Anh nhường búa, lặng lẽ kê tay đỡ khung cho tôi."
+      }
+    ]
+  },
+  {
+    "bg": 0,
+    "who": "4",
+    "when": "promise",
+    "text": "A Sùng đưa tôi miếng giấy nhám gấp tư, bốn góc mòn trắng. “Anh đoán thế nào em cũng hỏi. Lần này anh có bằng chứng rồi nhé.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 0,
+    "who": "N",
+    "when": "!promise",
+    "text": "Tôi khép thử cửa. Tiếng gỗ chạm nhau rất êm. Có lẽ một người chịu khó mài nhẵn từng cạnh cửa cũng cần được nghe một câu cảm ơn. Tôi chạy ra, nhưng anh đã xuống hết con dốc.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 5,
+    "who": "N",
+    "text": "Em trai tôi, Lù, nhờ mang cuộn dây điện xuống cầu cho A Tủa. Từ hồi còn bé, hễ Tủa có trò gì mới thì người đầu tiên bị kéo vào bao giờ cũng là tôi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 5,
+    "who": "6",
+    "text": "Dưới cầu, A Tủa căng tấm vải trắng giữa hai cây mận. Gió thổi nó úp lên đầu cả hai.",
+    "speech": "Đừng cười! Rạp chiếu phim đầu tiên của bản đấy. Mai ra hội lồng tiếng hộ tớ đi.",
+    "choices": [
+      {
+        "label": "Cho tớ làm cả tiếng ngựa hí nhé",
+        "effects": [
+          "cinema",
+          "rep+5"
+        ],
+        "result": "A Tủa hí thử. Một bác đi ngang suýt đánh rơi bó củi."
+      },
+      {
+        "label": "Tớ chỉ giúp treo màn thôi",
+        "effects": [
+          "health+4"
+        ],
+        "result": "Cậu chìa cuộn dây. “Cũng được. Tớ sợ ngựa của cậu lắm.”"
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "6",
+    "when": "cinema",
+    "text": "Màn đã căng xong. Tủa đưa tôi xem mấy thước phim quay thử. Trong hình, tôi đứng trước cửa nhà, tay giơ lên chào ai đó mãi không buông.",
+    "speech": "Tớ được giữ đoạn này làm cảnh mở màn không?",
+    "choices": [
+      {
+        "label": "Được, cho tớ thu thêm tiếng mở cửa",
+        "effects": [
+          "door",
+          "skill+4"
+        ],
+        "result": "Khi ghép tiếng vào hình, Tủa bảo phim của chúng tôi đã có nhan đề. Cánh cửa đầu năm."
+      },
+      {
+        "label": "Để đoạn đó cho riêng mình thôi",
+        "effects": [
+          "private",
+          "respect+4"
+        ],
+        "result": "Cậu chép nó sang thẻ của tôi rồi xóa bản gốc. Đoạn mở màn mới là con chó nhà hàng xóm ngáp dài."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "text": "Mẹ gắp miếng bánh dày vừa nướng phồng trên than, xé đôi cho tôi và Lù. Phần của tôi có một vết lõm. “Dấu ngón tay em đấy. Sáng nay em nặn riêng cho đấy.” Lù đang dựng điện thoại trên chồng bát để quay cảnh cả nhà ngồi xuống.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "10",
+    "text": "Lù muốn năm sau đem một bộ phim đi thi để xin học nghề. Bài dự thi chỉ được dài mười phút. Em bảo phải nghĩ rất lâu mới biết quay cái gì.",
+    "speech": "Nếu sau này phải đi xa, mọi người nhớ âm thanh nào ở nhà nhất?",
+    "choices": [
+      {
+        "label": "Tiếng chày giã bánh dày ngày giáp Tết",
+        "effects": [
+          "wood",
+          "family+4"
+        ],
+        "result": "Lù reo lên. “Sáng nay em có quay! Nhưng bố cứ bảo xóa đi.”"
+      },
+      {
+        "label": "Tiếng mẹ gọi về ăn cơm",
+        "effects": [
+          "voice",
+          "mood+4"
+        ],
+        "result": "Mẹ quay lưng đi, bảo khói cay mắt. Bếp đã tắt từ lâu."
+      },
+      {
+        "label": "Để một phút im lặng xem sao",
+        "effects": [
+          "silence",
+          "skill+4"
+        ],
+        "result": "Mới mười giây, cả nhà đã nghe được tiếng con mèo lục nồi cá. Chúng tôi mất luôn cảnh quay vì cười."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "text": "Gian bếp ấm đến cay mắt. Mẹ đẩy về phía tôi cái bát sứt miệng quen thuộc.",
+    "speech": "{name}, năm nay mẹ để dành được ít tiền. Con cầm đi đường hay mua hạt giống cùng mẹ?",
+    "choices": [
+      {
+        "label": "Góp thêm một triệu mua giống",
+        "effects": [
+          "money-1",
+          "family+12",
+          "seed"
+        ],
+        "result": "Mẹ đếm tiền hai lần, lần thứ hai chậm hơn. “Qua Tết, hai mẹ con mình cùng đi chọn nhé.”"
+      },
+      {
+        "label": "Giữ làm vốn đi đường",
+        "effects": [
+          "money+1"
+        ],
+        "result": "Mẹ khâu ngay một cái túi kín vào trong áo tôi."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "Sau bữa cơm, người trong xóm lần lượt ghé chơi. Dì Súa nhà đối diện đến cuối cùng. Dì là người biết cả bản đang thích ai, trừ những đôi cố ý để dì biết.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "11",
+    "text": "Dì Súa đặt lên bàn túi quýt vừa mang sang. Trên quai còn buộc mẩu giấy ghi tên A Sùng.",
+    "speech": "Mai cô Hoa đưa nó ra sân hội gặp con gái chủ xưởng. Dì đứng ra giới thiệu đấy.",
+    "choices": [
+      {
+        "label": "Hỏi anh ấy đã đồng ý chưa",
+        "effects": [
+          "respect+6"
+        ],
+        "result": "“Nó chỉ hỏi mấy giờ được về.” Dì bóc quýt. Tôi bỗng chẳng ngửi thấy mùi gì nữa."
+      },
+      {
+        "label": "Cất tiếng cười cho qua",
+        "effects": [
+          "jealousy+9"
+        ],
+        "result": "Dì vừa về, tôi mở thử cửa sổ. Dưới bậu có hai chữ viết chì. “Đợi anh.”"
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "Tôi luồn ngón tay qua dòng chữ chì dưới bậu cửa. Điện thoại sáng lên. Một đoạn ghi âm từ A Sùng, dài mười bảy giây. Tôi phải áp sát tai mới nghe thấy giọng anh giữa tiếng gió.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "4",
+    "text": "“Mai anh phải đến xưởng sớm. Anh biết dì Súa vừa qua nhà em. Đừng để dì kể hết phần của anh, được không?”",
+    "speech": "Em có thể đợi anh ở sân hội một lúc không?",
+    "choices": [
+      {
+        "label": "Gửi lại âm thanh ô cửa vừa sửa",
+        "effects": [
+          "nightcall",
+          "trust+6"
+        ],
+        "result": "Anh nhận ra ngay. “Bản lề bên trái vẫn kêu. Mai anh sang.” Tôi phải vùi mặt vào gối mới giấu được tiếng cười."
+      },
+      {
+        "label": "Hẹn gặp sau buổi chiếu của Tủa",
+        "effects": [
+          "dawn",
+          "health+3"
+        ],
+        "result": "Tôi đặt máy xuống. Nhìn từ giường, trăng nằm gọn trong ô cửa như một đốm sáng trên màn chiếu."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "Tôi ngủ quên khi đèn ngoài sân vẫn sáng. Trong giấc ngủ chập chờn, có người gọi tên tôi từ bên kia một đám đông. Tôi cứ đi mãi mà không nhìn rõ được mặt.",
+    "speech": "",
+    "choices": []
+  }
+]

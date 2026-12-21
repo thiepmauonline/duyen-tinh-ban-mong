@@ -1,0 +1,385 @@
+[
+  {
+    "bg": 24,
+    "who": "N",
+    "text": "Sáng mồng Một, tôi tỉnh giấc vì tiếng chân chạy thình thịch trên sàn. Lù đã mặc xong áo mới, tay cầm máy, miệng vẫn còn ngậm bàn chải.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 9,
+    "who": "9",
+    "when": "wood",
+    "text": "Lù mở đoạn phim hôm qua. Hai chiếc chày gỗ thay nhau giã xôi trong máng. Đến lúc bố hụt nhịp, cả sân cười ầm. Bố xem lại hai lần rồi bảo Lù cứ giữ cả tiếng cười.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "when": "voice",
+    "text": "Mẹ tự thu một đoạn gọi cả nhà về ăn cơm rồi nhờ tôi nghe thử. Cả đời tôi chưa từng nghe mẹ gọi nhẹ nhàng đến thế. Lù bảo lát nữa cứ để máy chạy lén trong túi. Tôi nhắc em hỏi mẹ trước.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 5,
+    "who": "10",
+    "when": "silence",
+    "text": "Lù kéo tôi ra suối nghe thử một phút im lặng khác. Lần này có tiếng nước luồn qua đá, tiếng cánh chim và cả tiếng hai đứa cùng hít vào khi mặt trời vừa lên.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "1",
+    "when": "early",
+    "text": "Mắt Paj còn sưng vì thiếu ngủ. Cô bẻ nắm xôi làm đôi, đưa tôi nửa có nhiều đỗ hơn. Chúng tôi kịp bày xong sạp trước khi người bán bóng bay đầu tiên tới.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "10",
+    "when": "helper",
+    "text": "Lù phất tờ tiền công đầu tiên cho tôi xem từ sau sạp vải. Paj đã dạy em cách đếm tiền thừa mà vẫn kịp nhìn thẳng vào mặt người mua.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "0",
+    "when": "promise",
+    "text": "Tôi đến gốc đào khi giày còn ướt sương. My đã buộc sẵn một sợi chỉ giữa hai cành thấp. Trên dây là ba mảnh lanh. Một mảnh còn vệt sáp ong My vừa vẽ, một mảnh đã nhuộm chàm, mảnh cuối đã giũ sạch sáp, lộ những nét sáng mảnh như sợi tóc.",
+    "speech": "Em muốn mở lớp cho mấy đứa nhỏ biết khâu áo. Anh xem, liệu ai chịu gửi con cho một cô giáo chưa có nổi cái bàn không?",
+    "choices": [
+      {
+        "label": "Anh sẽ hỏi trường xem có phòng trống",
+        "effects": [
+          "classroom",
+          "trust+8"
+        ],
+        "result": "My tháo một mảnh vải đưa tôi. Một con chim màu vàng đang thử rướn mình ra khỏi khung chỉ."
+      },
+      {
+        "label": "Thử dạy ngay ngoài sân hội hôm nay đi",
+        "effects": [
+          "demo",
+          "rep+6"
+        ],
+        "result": "Em cắn môi rồi gom cả ba mảnh vải. “Được. Nhỡ chẳng ai tới, anh phải ngồi học đấy.”"
+      }
+    ]
+  },
+  {
+    "bg": 1,
+    "who": "N",
+    "when": "!promise",
+    "text": "My đang dạy một cô bé luồn kim bên hàng bán chỉ. Tôi định lại gần thì một vật mềm bay ngang qua đám đông.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "N",
+    "text": "Giữa sân, một anh vừa thổi khèn vừa nhún chân xoay một vòng. Lù kéo tay tôi nép sang bên cho mấy đứa nhỏ chen lên xem. Qua một khoảng hở giữa hai hàng áo, tôi thoáng thấy người mình đợi từ tối qua.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "2",
+    "text": "Quả pao rơi trúng vai tôi. Cô gái quàng khăn đỏ tự giới thiệu mình là Sua rồi giơ một chiếc máy ghi âm lên thay lời xin lỗi.",
+    "speech": "Em thu tiếng hội. Nãy anh kêu hay quá, cho em giữ lại được không?",
+    "choices": [
+      {
+        "label": "Đổi lấy một bài hát",
+        "effects": [
+          "song",
+          "mood+6"
+        ],
+        "result": "Sua hát đúng một câu rồi chìa tay. “Muốn nghe hết thì chiều tìm em.”"
+      },
+      {
+        "label": "Xin thu lại cho đỡ ngượng",
+        "effects": [
+          "rep+3"
+        ],
+        "result": "Tôi kêu thêm ba lần. Đến lần cuối cả sân đều cười."
+      }
+    ]
+  },
+  {
+    "bg": 1,
+    "who": "2",
+    "when": "song",
+    "text": "Sua bảo cô đang gom những âm thanh có thể nghe thấy khi nhắm mắt giữa phiên chợ. Cô đeo cho tôi một bên tai nghe. Bỗng nhiên tiếng người cười dưới chân dốc cũng gần như ở ngay bên cạnh.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "5",
+    "text": "A Vàng, người dì nhắc đến tối qua, lúi húi sửa chiếc loa hỏng. Trên tay áo anh dính một vệt chàm.",
+    "speech": "My nhờ tôi chở vải. Cậu có gì muốn hỏi thì hỏi thẳng đi.",
+    "choices": [
+      {
+        "label": "Hỏi chuyện bữa cơm",
+        "effects": [
+          "trust+6"
+        ],
+        "result": "“Tôi muốn đi. Còn cô ấy có muốn gặp tôi không, cậu phải hỏi cô ấy.”"
+      },
+      {
+        "label": "Cùng nối dây loa",
+        "effects": [
+          "skill+5"
+        ],
+        "result": "Tiếng khèn ùa ra bất ngờ. Anh vỗ vai tôi, bàn tay vẫn lạnh."
+      }
+    ]
+  },
+  {
+    "bg": 1,
+    "who": "N",
+    "text": "Lù chạy ra khoe đã rủ được cả nhóm chụp ảnh. Mỗi người chỉ có một buổi chiều thảnh thơi trước khi những cuộc hẹn gia đình bắt đầu. Tôi nhìn quanh sân, bỗng tiếc vì không thể chia buổi chiều ra làm ba.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "10",
+    "text": "Trong lúc cả nhóm đợi đến lượt ném pao, Lù kéo tôi ra sau gian hàng. Phim dự thi của em chỉ được kể về một chuyện. Trên tay em là bốn tấm ảnh chụp bằng chiếc điện thoại mượn của mẹ.",
+    "speech": "Nếu chỉ còn đủ pin quay một cảnh, mình quay gì bây giờ?",
+    "choices": [
+      {
+        "label": "Cái ghế trống trong tấm ảnh gia đình",
+        "effects": [
+          "empty",
+          "family+5"
+        ],
+        "result": "Ảnh nào của nhà tôi cũng thiếu một người. Lù bảo tại bố toàn đứng sau máy. Tôi nhìn lại. Có bức bố vẫn đứng đấy, mà ghế thì trống."
+      },
+      {
+        "label": "Cửa lớp học khóa trái ngày hội",
+        "effects": [
+          "library",
+          "skill+5"
+        ],
+        "result": "Bên kia cửa kính có một con thuyền gấp bằng trang sách. Lù áp tay lên kính chắn nắng để tôi nhìn rõ cái tên viết trên cánh buồm."
+      },
+      {
+        "label": "Chuyến xe cuối đợi mãi chưa chạy",
+        "effects": [
+          "lastbus",
+          "rep+5"
+        ],
+        "result": "Người lái xe cứ nhìn lên lối xuống núi. Trên ghế đầu là một chiếc hộp bọc khăn, không có ai trông."
+      },
+      {
+        "label": "Một cuộn băng bị rối trên sạp đồ cũ",
+        "effects": [
+          "tape",
+          "mood+5"
+        ],
+        "result": "Tôi nhặt chiếc bút chì cụt, thử xoay lõi băng. Bà bán hàng chặn tay tôi lại. “Đừng quay ngược. Hỏng mất tiếng người ta.”"
+      }
+    ]
+  },
+  {
+    "bg": 1,
+    "who": "F",
+    "text": "Hai hàng người ném pao đã thưa dần. Mấy đứa nhỏ vẫn chạy loanh quanh, nhặt hộ những quả rơi xuống cỏ.",
+    "speech": "Còn một lượt trước khi trời tối. Cậu định đi với ai?",
+    "choices": [
+      {
+        "label": "Tìm {first} dưới cây đào",
+        "effects": [
+          "focus0",
+          "affection+10"
+        ],
+        "result": "Bàn tay quen thuộc đỡ lấy quả pao. Lần này người ấy không vội ném trả."
+      },
+      {
+        "label": "Đi với {second}",
+        "effects": [
+          "focus1",
+          "affection+10"
+        ],
+        "result": "Chúng tôi lách qua đám đông. Chỉ một lần ngoảnh lại, người kia đã kịp nhận ra tôi đang tìm mình."
+      },
+      {
+        "label": "Kéo {third} vào sân",
+        "effects": [
+          "focus2",
+          "affection+10"
+        ],
+        "result": "Hai đứa cùng tung pao một lúc. Lù chụp được đúng khoảnh khắc hai quả chạm nhau giữa trời, còn cả hai đứa đều nhắm tịt mắt."
+      },
+      {
+        "label": "Đi dạo một mình",
+        "effects": [
+          "solo",
+          "mood+8"
+        ],
+        "result": "Từ trên dốc, tôi nghe rõ từng bè trong bản nhạc mà lúc ở giữa sân đã bỏ lỡ."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "0",
+    "when": "first&!solo",
+    "text": "My đang giấu hai bàn tay sau lưng. Một tay là quả pao, tay kia là tấm thiệp mời làm quen mà bố em chuẩn bị. Em giơ tay phải lên trước.",
+    "speech": "Em sẽ đi ăn cơm ngày mai. Em cũng sẽ tự nói với bác bên ấy là em chưa muốn cưới. Anh thấy nhẹ lòng rồi chứ?",
+    "choices": [
+      {
+        "label": "Anh nhẹ lòng, nhưng thấy xấu hổ vì đã nghi ngờ em",
+        "effects": [
+          "confide",
+          "trust+8"
+        ],
+        "result": "“Thế lần sau cứ hỏi.” Quả pao đập nhẹ vào ngực tôi."
+      },
+      {
+        "label": "Anh muốn em đi học được nghề em thích",
+        "effects": [
+          "support",
+          "affection+7"
+        ],
+        "result": "My mở bàn tay kia. Tấm thiệp đã được gấp thành một cái thuyền giấy."
+      }
+    ]
+  },
+  {
+    "bg": 1,
+    "who": "1",
+    "when": "second",
+    "text": "Paj kéo tôi vào sau quầy. Một vị khách vừa trả giá bằng nửa tiền công của người dệt. Cô không hạ giá, cũng không giấu việc tay mình đang run.",
+    "speech": "Anh thử bán hộ tôi một chiếc đi. Để xem anh nói gì với khách.",
+    "choices": [
+      {
+        "label": "Kể mất bao nhiêu tối mới xong một đường viền",
+        "effects": [
+          "fair",
+          "rep+8"
+        ],
+        "result": "Vị khách quay lại, hỏi tên người làm. Paj đưa tôi cây bút để ghi tên ấy lên tấm thẻ đầu tiên."
+      },
+      {
+        "label": "Mời khách tự ngồi thử khâu",
+        "effects": [
+          "demo",
+          "affection+6"
+        ],
+        "result": "Đến mũi thứ năm, cả ba đều cười. Người khách mua một túi nhỏ làm quà cho mẹ."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "2",
+    "when": "third",
+    "text": "Sua tháo đôi giày mới, đứng chân trần trên đá. Cô chỉ tôi cách hướng micro xuôi dòng để tiếng nước không lấn tiếng người.",
+    "speech": "Tôi sắp đi ghi âm ở sáu bản. Muốn gửi một lời cho ai đó không?",
+    "choices": [
+      {
+        "label": "Gửi cho người đang giữ micro",
+        "effects": [
+          "duet",
+          "affection+9"
+        ],
+        "result": "“Cô ấy rất vui.” Sua quay mặt đi. Qua tai nghe tôi vẫn nghe rõ tiếng cô cười."
+      },
+      {
+        "label": "Gửi cho mình của mười năm nữa",
+        "effects": [
+          "capsule",
+          "skill+6"
+        ],
+        "result": "Tôi tự hỏi liệu sau này mình còn đủ thời gian ngồi yên nghe một con suối chảy không."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "10",
+    "when": "solo",
+    "text": "Tôi đi ngược dòng suối, rẽ vào con đường ngày bé vẫn đi tắt đến trường. Bên kia cầu, Lù đang loay hoay dựng máy một mình.",
+    "speech": "Em muốn quay cảnh có người rời bản. Đi giúp em một đoạn được không?",
+    "choices": [
+      {
+        "label": "Bước qua cầu, không ngoái lại",
+        "effects": [
+          "walk",
+          "rep+4"
+        ],
+        "result": "“Trông buồn thế.” Lù nói. Tôi bỗng tự hỏi những lần mình đi xa, bố mẹ có nhìn thấy tấm lưng ấy không."
+      },
+      {
+        "label": "Quay lại vẫy tay giữa cầu",
+        "effects": [
+          "wave",
+          "family+5"
+        ],
+        "result": "Lù vẫy theo, quên mất mình đang cầm máy. Trong đoạn phim, cả ngọn núi cũng vẫy chào."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "2",
+    "when": "third",
+    "text": "Chiều tàn, Sua nhắn cho tôi tấm ảnh chụp hai đứa bên suối. Mép dưới tấm ảnh là một bàn tay nhòe đang chỉ vào chúng tôi.",
+    "speech": "Anh đoán ai chụp không? Người ấy còn nhờ em hỏi xem anh có vui không.",
+    "choices": [
+      {
+        "label": "Hỏi có phải My không",
+        "effects": [
+          "honest",
+          "respect+7"
+        ],
+        "result": "“Ừ, chị ấy bảo trông anh nhẹ nhõm hẳn.” Tôi phóng to bàn tay có một vệt chàm nơi móng cái."
+      },
+      {
+        "label": "Nhờ Sua gửi lời cảm ơn người chụp",
+        "effects": [
+          "trust+4"
+        ],
+        "result": "Một lát sau điện thoại tôi có thêm cả ảnh hậu trường. Người chụp phải đứng lên một chiếc ghế đẩu."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "F",
+    "when": "!third",
+    "text": "Ngay lúc hội tan, điện thoại rung. Một tấm ảnh tôi đứng cạnh Sua hiện trên màn hình.",
+    "speech": "Ảnh đẹp nhỉ. Ai chụp cho hai người thế?",
+    "choices": [
+      {
+        "label": "Kể chuyện máy ghi âm",
+        "effects": [
+          "honest",
+          "trust+7"
+        ],
+        "result": "Tin nhắn trả lời đến ngay. “Thế tiếng anh kêu có được phát trên loa không?”"
+      },
+      {
+        "label": "Lảng sang chuyện ngày mai",
+        "effects": [
+          "jealousy+8"
+        ],
+        "result": "Dòng chữ đang nhập biến mất. Tấm ảnh vẫn nằm đó giữa hai chúng tôi."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "Trước khi đi ngủ tôi kéo tấm ảnh tập thể ra xem lần nữa. Giữa mấy chục người nhìn vào ống kính, có hai người nhìn nhau. Tôi phóng to đến khi hai khuôn mặt chỉ còn là những ô vuông màu.",
+    "speech": "",
+    "choices": []
+  }
+]

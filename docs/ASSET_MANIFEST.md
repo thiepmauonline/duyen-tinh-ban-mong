@@ -1,0 +1,3 @@
+# Danh mục
+src/manifest.json được tạo bởi node --import tsx scripts/check.ts --write. WebP trong public gồm cover, b0–b24, p0–p15, s0–s7. p0–7 và s0–7 cùng thứ tự cast.json. p8–15 là hai kiểu tóc nhân hai trang phục cho mỗi giới tính. Chín vai phụ dùng biểu tượng Flower2. Chưa có tệp biểu cảm riêng. Âm thanh tổng hợp không có tệp.
+Thay ảnh bằng WebP cùng tên và tỷ lệ, giữ alpha cho sprite. Khi thêm nền cần tăng giới hạn bg ở engine và script, chỉnh vòng sinh manifest và đường dẫn preload. Thêm biểu cảm bằng tệp s{id}-{expression}.webp, bổ sung enum Zod, chọn đường dẫn theo scene và dự phòng s{id}.webp. Kiểm tra độ nét, biên trong suốt và quyền sử dụng.

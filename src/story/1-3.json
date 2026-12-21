@@ -1,0 +1,369 @@
+[
+  {
+    "bg": 6,
+    "who": "N",
+    "text": "Cuối tháng Giêng, tôi bắt chuyến xe sớm xuống thị trấn. Tất cả những câu đã tập nói từ tối hôm qua bỗng nghe rất trẻ con khi tôi nhìn thấy {ex} ngồi sau ô cửa kính mờ hơi nước.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "F",
+    "when": "date",
+    "text": "Trước khi bước vào quán, tôi nhận được tin của {focus}. Một bức ảnh bữa sáng, dưới ảnh ghi “Hôm nay đi đâu vậy?”. Tôi đã đứng ngoài mưa đủ lâu để nước chảy vào cổ áo.",
+    "speech": "Tôi sẽ trả lời thế nào?",
+    "choices": [
+      {
+        "label": "Nói rõ mình đi gặp {ex}",
+        "effects": [
+          "told",
+          "trust+8"
+        ],
+        "result": "“Ừ, cảm ơn vì đã nói. Mình sẽ nói chuyện sau nhé.” Tôi đọc lại câu ấy trước khi cất máy."
+      },
+      {
+        "label": "Nói mình đi mua đồ",
+        "effects": [
+          "cover",
+          "lie",
+          "trust-12"
+        ],
+        "result": "Tôi bước vào tiệm bên cạnh mua một cuộn băng dính. Một món đồ tôi chẳng có việc gì dùng đến."
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "N",
+    "when": "!date",
+    "text": "Tôi chọn ngồi quay mặt ra cửa. Như thế, nếu lát nữa một trong hai muốn ra về, người ấy sẽ không phải xin người kia nhích ghế.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "7",
+    "text": "A Dế tháo tai nghe. Anh vẫn cuốn dây thành hình số tám.",
+    "speech": "Anh nhận nhầm lịch thực tập. Hôm em chờ, anh còn trên công trình không có sóng.",
+    "choices": [
+      {
+        "label": "Cho anh xem lịch cũ",
+        "effects": [
+          "sorry",
+          "respect+6"
+        ],
+        "result": "Hai tờ giấy giống nhau, trừ một con số viết đè."
+      },
+      {
+        "label": "Nói về đêm chờ dưới mưa",
+        "effects": [
+          "mood-3"
+        ],
+        "result": "Anh gấp ô lại. “Anh đã không hỏi em về nhà bằng cách nào.”"
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "7",
+    "when": "letter",
+    "text": "A Dế tìm được cuốn sổ phân ca cũ. Ngày tôi đứng đợi ở bến, anh đã nhờ một người bạn chuyển lời. Người bạn đó đổi số khi nghỉ việc.",
+    "speech": "Anh từng nghĩ em nhận được lời nhắn rồi vẫn quyết định đi một mình.",
+    "choices": [
+      {
+        "label": "Em đã nghĩ mình chẳng đáng được báo trước",
+        "effects": [
+          "care",
+          "respect+7"
+        ],
+        "result": "“Anh xin lỗi.” Anh không viện thêm lý do. Chúng tôi ngồi nghe nước chảy xuống máng tôn một lúc lâu."
+      },
+      {
+        "label": "Hay mình cùng ghi lại hai ngày ấy?",
+        "effects": [
+          "studio",
+          "skill+6"
+        ],
+        "result": "Hai người kể cùng một tuần trong hai bản thu khác hẳn nhau. Tôi nghe hết cả hai rồi cất đi."
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "7",
+    "text": "Anh bật đài. Xen giữa tiếng nhiễu là giọng tôi tập hát ngày tốt nghiệp.",
+    "speech": "Anh thu để gửi em nghe. Rồi chẳng biết gửi đi đâu.",
+    "choices": [
+      {
+        "label": "Xin chép lại",
+        "effects": [
+          "record",
+          "mood+4"
+        ],
+        "result": "Tiếng tôi hát sai tông làm cả quán ngoái nhìn."
+      },
+      {
+        "label": "Đề nghị xóa bản thu",
+        "effects": [
+          "respect+4"
+        ],
+        "result": "Anh bấm nút ngay trước mặt tôi. Một khoảng lặng dễ chịu."
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "N",
+    "when": "wait",
+    "text": "Trong túi áo tôi vẫn còn tờ lịch hẹn cuối xuân với {focus}. Lần này tôi không thể lấy lý do mình chưa hứa điều gì để đi thẳng tới một cuộc hẹn khác.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "N",
+    "when": "friend",
+    "text": "Đến lúc cốc cà phê thứ hai nguội hẳn, tôi mới nhận ra mình không còn chờ một lời giải thích. Tôi muốn biết người trước mặt sống thế nào sau ngày hai đứa lạc nhau.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 3,
+    "who": "X",
+    "text": "Mưa dịu đi. Người đối diện kéo ghế gần hơn.",
+    "speech": "Nếu bây giờ mình gặp nhau lần đầu, cậu có muốn hẹn lần nữa không?",
+    "choices": [
+      {
+        "label": "Khép lại chuyện cũ, thử yêu lại",
+        "effects": [
+          "single",
+          "focus3",
+          "date",
+          "reunion"
+        ],
+        "result": "Chúng tôi dành một tuần nói rõ với những người liên quan trước buổi hẹn đầu."
+      },
+      {
+        "label": "Chỉ giữ tình bạn",
+        "effects": [
+          "trust+5"
+        ],
+        "result": "Hai cốc trà nguội được thay bằng hai cốc nóng."
+      },
+      {
+        "label": "Lén nhận lời hẹn",
+        "effects": [
+          "lie",
+          "trust-16",
+          "resentment+8"
+        ],
+        "result": "Trong lịch của tôi, cuộc hẹn mang tên “nhận hàng”."
+      }
+    ]
+  },
+  {
+    "bg": 6,
+    "who": "X",
+    "when": "reunion",
+    "text": "Chúng tôi bắt đầu bằng chuyện khó nhất. Tôi kể cho {ex} nghe về {first}, về những gì vừa xảy ra dưới gốc đào. Càng kể tôi càng sợ người đối diện sẽ đứng dậy.",
+    "speech": "Nếu mai chuyện cũ lại xảy ra, cậu sẽ tìm tôi bằng cách nào?",
+    "choices": [
+      {
+        "label": "Để lại địa chỉ và số của một người thân, nếu họ đồng ý",
+        "effects": [
+          "address",
+          "trust+8"
+        ],
+        "result": "Chúng tôi xin phép trước khi ghi số. Trên trang giấy, hai cái tên nằm cạnh nhau lần đầu sau mấy năm."
+      },
+      {
+        "label": "Tự mình đến tận nơi khi có thể",
+        "effects": [
+          "visit",
+          "affection+8"
+        ],
+        "result": "“Đừng đến giữa đêm nhé.” Người ấy bật cười. “Tôi còn phải dọn nhà.”"
+      }
+    ]
+  },
+  {
+    "bg": 6,
+    "who": "F",
+    "when": "told&!reunion",
+    "text": "Tôi gọi lại cho {focus} ngay khi rời quán. Người ấy hỏi có chuyện gì tôi muốn giữ riêng không. Câu hỏi tử tế đến nỗi tôi kể cả phần mình vừa định bỏ qua.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 6,
+    "who": "N",
+    "when": "cover",
+    "text": "Tôi nhìn cuộn băng dính trong túi. Trên hóa đơn có in giờ thanh toán. Tôi vò tờ giấy, rồi thấy xấu hổ vì mình đã nghĩ xa đến thế.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 6,
+    "who": "13",
+    "text": "Chị Thu trả tôi chiếc ô để quên. Chị nhận ra A Dế.",
+    "speech": "Lần trước nó cũng ngồi bàn này. Chờ từ sáng đến khi chị đóng cửa.",
+    "choices": [
+      {
+        "label": "Nhờ chị chuyển lời cảm ơn",
+        "effects": [
+          "rep+5"
+        ],
+        "result": "Chị vẽ một mặt cười lên tờ hóa đơn."
+      },
+      {
+        "label": "Dặn chị giữ kín",
+        "effects": [
+          "secret",
+          "rep-5"
+        ],
+        "result": "Chị lắc đầu. “Chuyện của em, em tự kể nhé.”"
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "text": "Trên xe về, tôi nhận ra những người từng thương nhau có thể nhớ cùng một ngày theo hai cách rất khác. Lúc xe dừng, mẹ đã chờ dưới mái che. Mẹ bảo chủ nhật này nhà có khách.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "8",
+    "when": "empty&sit",
+    "text": "Tôi bắt gặp mẹ trên chiếc ghế thấp. Bà ngồi sát sàn, hai bàn chân giữ căng một miếng vải. Mẹ khâu được một đoạn dài mới ngẩng lên. “Không ai mất đâu con. Hôm nhận việc, mẹ mải chụp cho mọi người nên quên ngồi vào. Từ đấy cứ chụp ảnh Tết là ông lại bê ghế ra trêu mẹ.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "8",
+    "when": "empty&dates",
+    "text": "Mẹ bảo ngày nhận việc ấy, bà vừa được chọn đi học nghề ở huyện. Nhà chụp ảnh mừng. Tối đó người chụp mới nhận ra ghế mẫu vẫn để trống vì mẹ nhất quyết tự bấm máy.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "8",
+    "when": "empty",
+    "text": "Mẹ lấy một chiếc thước dây đã nứt trong hòm. Bà từng đo áo cho cả nhà bằng nó. Bố không nhớ hết chuyện ấy vì khi đó hai người còn chưa quen nhau.",
+    "speech": "Mẹ cứ nghĩ rồi sẽ có lúc học tiếp. Nháy mắt một cái đã đến lượt các con đi học.",
+    "choices": [
+      {
+        "label": "Hỏi mẹ còn muốn học gì",
+        "effects": [
+          "pattern",
+          "family+7"
+        ],
+        "result": "Mẹ lôi ra một xấp mẫu áo cắt từ báo. Hình như mẹ đã đợi câu hỏi này rất lâu."
+      },
+      {
+        "label": "Nhờ mẹ kể lại trước máy quay của Lù",
+        "effects": [
+          "interview",
+          "rep+5"
+        ],
+        "result": "Mẹ đổi ý ba lần mới chịu ngồi xuống. Câu đầu tiên bà nói là nhắc Lù chỉnh lại tóc cho bà."
+      }
+    ]
+  },
+  {
+    "bg": 17,
+    "who": "8",
+    "when": "library&names",
+    "text": "Mẹ nhận ra dấu hỏi. Ngày ấy mẹ mượn một cuốn truyện đem theo lúc xuống huyện học nghề. Mẹ đã gửi trả qua xe khách, nhưng từ đó chẳng ai thấy cuốn sách đâu nữa.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 17,
+    "who": "8",
+    "when": "library&shelves",
+    "text": "Nét chữ trên thư rất giống chữ mẹ. Tôi đem về hỏi. Mẹ nhận ra tên người gửi là bạn cùng phòng trọ cũ, nhờ tôi đưa nguyên thư cho cô giáo.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 17,
+    "who": "10",
+    "when": "library",
+    "text": "Cô giáo gọi báo thư viện huyện sắp thanh lý một lô sách. Nếu kịp đến lấy trước thứ sáu, lớp học có thể giữ lại những cuốn còn lành.",
+    "speech": "Hay mình xin về làm một góc đọc ở bản?",
+    "choices": [
+      {
+        "label": "Đặt xe chung với chuyến hàng của mẹ",
+        "effects": [
+          "books",
+          "money-1",
+          "rep+8"
+        ],
+        "result": "Sách về giữa một buổi chiều mưa. Cả nhà phải chăng dây phơi kín dưới mái để cứu những trang bị ướt."
+      },
+      {
+        "label": "Xin mỗi nhà một cuốn đọc xong",
+        "effects": [
+          "donate",
+          "rep+6"
+        ],
+        "result": "Đi hết bản được mười chín cuốn. Sáu cuốn cùng một tựa, nhưng mỗi nhà viết một lời nhắn khác nhau ngoài bìa."
+      }
+    ]
+  },
+  {
+    "bg": 1,
+    "who": "15",
+    "when": "lastbus",
+    "text": "Cô Hoa chỉ tôi chiếc quang gánh hôm ấy. Người mọi người tìm là cô. Cô đi đón em gái mới sinh ở bệnh viện về, nhưng hai người lỡ nhau ở hai đầu chợ.",
+    "speech": "Cái thằng lái xe cứ tưởng cô bỏ quên con bé. Chính nó chạy bộ đi tìm.",
+    "choices": [
+      {
+        "label": "Xin cô kể về người lái xe",
+        "effects": [
+          "driver",
+          "rep+7"
+        ],
+        "result": "Cô chỉ sang bố A Vàng đang ngồi ăn bánh. “Cái ông ấy chứ còn ai. Giờ thấy cô là đòi tiền chạy bộ.”"
+      },
+      {
+        "label": "Thế còn cái hộp trên ghế?",
+        "effects": [
+          "box",
+          "skill+6"
+        ],
+        "result": "Cô cười. “Áo trẻ con cả đấy. Bà nhà xe gom về cho những ai vội quá không kịp mang.”"
+      }
+    ]
+  },
+  {
+    "bg": 10,
+    "who": "4",
+    "when": "tape",
+    "text": "A Sùng, thợ mộc cùng bản, nghe mô tả rồi đi tìm bố. Bác thợ mộc đang mài đục ngoài sân. Bác bảo hồi trẻ từng cùng bà bán hàng góp tiền mua máy ghi âm để thu tiếng những người đi làm xa gửi về.",
+    "speech": "Bố tớ bảo cuộn đó là thư chung. Nhiều giọng lắm, muốn cho ai nghe phải hỏi từng nhà.",
+    "choices": [
+      {
+        "label": "Gõ cửa từng nhà cùng bác",
+        "effects": [
+          "permission",
+          "family+7"
+        ],
+        "result": "Bác ghi tên bằng bút mực, ai chưa đồng ý để trống. Tới nhà thứ tư, chúng tôi gặp một người xin được ghi lời đáp."
+      },
+      {
+        "label": "Chỉ quay cách bác sửa chiếc máy cũ",
+        "effects": [
+          "machine",
+          "skill+7"
+        ],
+        "result": "Bác chỉ tôi cách chỉnh đầu từ. Tới lúc băng chạy êm, bác lại ngồi lặng, tay vẫn giữ chặt nút dừng."
+      }
+    ]
+  }
+]

@@ -1,0 +1,367 @@
+[
+  {
+    "bg": 24,
+    "who": "N",
+    "text": "Ngày cuối năm, Bản Mây chìm trong sương. Từ khúc cua cuối cùng chỉ nhìn thấy mấy ngọn khói bếp, mảnh như những đường chỉ ai vừa rút khỏi nền trời.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 9,
+    "who": "N",
+    "when": "poor",
+    "text": "Tôi vừa từ nương xuống. Vụ ngô này chẳng được giá, tiền công làm thêm vẫn nằm nguyên trong túi áo. Mẹ dặn phải để dành cho mình một ít. Tôi biết mẹ vừa bán đôi gà định giữ ăn Tết.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "stable",
+    "text": "Tôi khóa cửa quán nhà mình ở thị trấn, treo lên tấm biển nghỉ Tết. Mẹ đã tính xong chuyện sang năm tôi đứng quầy. Còn tôi, tôi cứ lần lữa chưa dám nói mình muốn học một nghề khác.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "away",
+    "text": "Ba năm đi học rồi đi làm xa, lần nào về tôi cũng chọn ghế cuối. Từ đây có thể nhìn thấy con đường vừa đi qua cho tới khi xe khuất hẳn sau núi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 16,
+    "who": "N",
+    "when": "away",
+    "text": "Bác tài thả tôi xuống cạnh tấm biển gỗ cũ. Nền đất dưới chân bỗng yên quá. Tôi còn chao người theo nhịp chiếc xe đã đi rồi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 0,
+    "who": "8",
+    "text": "Điện thoại rung bên ngực trái. Mẹ gọi lần thứ tư từ sáng. Lần này tôi nghe thấy cả tiếng bố nhắc mẹ đừng giục con nữa.",
+    "speech": "{name} đấy à? Về thẳng nhà hay con còn ghé đâu để mẹ biết đường chờ cơm?",
+    "choices": [
+      {
+        "label": "Con về ăn với bố mẹ, để con phụ bếp",
+        "effects": [
+          "supper",
+          "family+6"
+        ],
+        "result": "“Ừ, thế mẹ mới nhóm lửa.” Tiếng dầu đang sôi lách tách ở đầu dây bên kia làm tôi bật cười."
+      },
+      {
+        "label": "Con muốn đi vòng qua suối một lát",
+        "effects": [
+          "detour",
+          "mood+4"
+        ],
+        "result": "Mẹ im mấy giây rồi dặn tôi tránh tảng đá đầu cầu. Sau đợt lũ vừa rồi, nó đã lung lay."
+      }
+    ]
+  },
+  {
+    "bg": 5,
+    "who": "N",
+    "when": "detour",
+    "text": "Dưới chân cầu có một cái lon sữa bò cũ đựng đầy đá cuội. Hồi bé, mỗi lần qua đây chúng tôi bỏ vào một viên. Tôi nhặt viên trắng nhất, bỏ vào túi. Hóa ra mình vẫn nhớ luật chơi.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "9",
+    "when": "supper",
+    "text": "Bố nhận lấy túi của tôi, treo lên cột nhà. Ông hỏi cái khóa kéo đã hỏng lâu chưa, rồi lôi kim chỉ ra. Bố tôi vẫn thế, thương ai là tìm xem người ấy có gì cần sửa.",
+    "speech": "Còn nhớ hồi bé con cứ đòi bố may thêm một túi con bên trong áo không?",
+    "choices": [
+      {
+        "label": "Để giấu thư chứ gì ạ?",
+        "effects": [
+          "pocket",
+          "family+3"
+        ],
+        "result": "Bố hạ kính. “Thế à? Bố cứ tưởng con giấu tiền.” Hai bố con ngồi cười với nhau mãi."
+      },
+      {
+        "label": "Xin bố chỉ cho cách khâu",
+        "effects": [
+          "skill+3"
+        ],
+        "result": "Bố lấy một mẩu xà phòng kẻ lên vải. Tôi làm chậm, ông cũng chờ, không giành lấy như hồi tôi bé nữa."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "N",
+    "text": "Lúc đi ngang hàng rào nhà bên, tôi nhận ra mùi lá chàm. My ở sát nhà tôi từ hồi hai đứa còn phải kê ghế mới với tới then cổng. Năm tôi hai mươi, tình bạn ấy đổi khác.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "N",
+    "text": "Hai năm trước, cũng dưới gốc đào này, My dúi vào tay tôi một cây kim. Em muốn mỗi đứa khâu một nửa chiếc khăn để sau này, dù ai giữ, cũng có cái mà nhớ.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "0",
+    "text": "“Anh có chắc là anh sẽ về đúng ngày cây này nở không?” My hỏi. Tôi bảo chắc. Hôm đó tôi còn trẻ đến mức tưởng chỉ cần nói thật lòng thì sau này nhất định sẽ làm được.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 2,
+    "who": "N",
+    "text": "Một mùa hoa trôi qua. Tôi lỡ hẹn. Rồi những cuộc gọi thưa dần. Đến khi tôi tìm được một lời xin lỗi vừa ý thì đã tám tháng chẳng ai hỏi ai lấy một câu.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 0,
+    "who": "0",
+    "text": "Ngay bên cổng, tôi nhận ra chiếc khăn chàm phơi trên hàng rào. Một góc khăn vẫn còn đường chỉ xiên xẹo tôi khâu năm hai mươi tuổi.",
+    "speech": "Anh về muộn một ngày. Em suýt đem bán cả phần khăn của anh rồi.",
+    "choices": [
+      {
+        "label": "Cho anh chuộc bằng một buổi hái đào nhé?",
+        "effects": [
+          "promise",
+          "trust+8"
+        ],
+        "result": "My giấu nụ cười sau tấm vải. “Nhớ đấy. Sáng mai em chờ.”"
+      },
+      {
+        "label": "Em cứ bán đi, đường kim anh xấu thế mà.",
+        "effects": [
+          "free",
+          "mood+4"
+        ],
+        "result": "“Xấu nên em mới nhận ra.” My gấp khăn lại, để xuống đáy sọt."
+      }
+    ]
+  },
+  {
+    "bg": 0,
+    "who": "0",
+    "when": "promise",
+    "text": "My rút trong túi ra một cuộn chỉ vàng. “Cho anh một cơ hội sửa lại đường khâu. Mai đừng đến sau khi sương tan nhé.” Em nói nhẹ đến mức tôi phải cúi gần mới nghe rõ.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 0,
+    "who": "N",
+    "when": "free",
+    "text": "Tôi định gọi em lại, hỏi xem có phải mình vừa nói sai điều gì. Nhưng con chó con nhà em đã luồn qua khe cổng. Cánh cổng khép theo.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 6,
+    "who": "N",
+    "text": "Tôi ra bến nhận thùng hàng mẹ gửi nhờ từ dưới phố. Người đứng chắn trước thùng hàng là Paj. Tôi nhận ra cô bạn cùng lớp trên qua cái cách cô cắn bút mỗi khi tính nhẩm.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 6,
+    "who": "1",
+    "text": "Một chiếc vali đỏ mắc kẹt ở rãnh nước. Tôi kéo lên, bánh xe lăn thẳng vào chân chủ nó.",
+    "speech": "Đền tôi bữa sáng nhé? Mai tôi mở sạp thử ở hội. Cần một người biết tính nhẩm.",
+    "choices": [
+      {
+        "label": "Nhận lời trông sạp",
+        "effects": [
+          "stall",
+          "rep+5"
+        ],
+        "result": "Paj xé đôi hóa đơn, vẽ cho tôi một con đường tắt."
+      },
+      {
+        "label": "Chỉ đường đến nhà chị Thu",
+        "effects": [
+          "rep+2"
+        ],
+        "result": "Cô ấy chụp lại biển tiệm, cười. “Khỏi đền. Đôi giày này cũng của chị ấy.”"
+      }
+    ]
+  },
+  {
+    "bg": 6,
+    "who": "1",
+    "when": "stall",
+    "text": "Paj đọc một lèo lịch ngày mai. Đúng giờ tôi định ra đồi, cô cần người bày sạp. Thấy tôi ngẩn ra, cô gõ đầu bút vào thùng hàng.",
+    "speech": "Anh có hẹn rồi à? Nói thật để tôi còn xoay xở.",
+    "choices": [
+      {
+        "label": "Đến từ lúc trời chưa sáng để kịp cả hai",
+        "effects": [
+          "early",
+          "health-3"
+        ],
+        "result": "Paj đặt báo thức ngay trước mặt tôi. “Bốn rưỡi. Tôi mang xôi.”"
+      },
+      {
+        "label": "Nhờ Lù đứng thay buổi sáng",
+        "effects": [
+          "helper",
+          "family+3"
+        ],
+        "result": "Lù nhận ngay, với điều kiện tôi phải để em mượn điện thoại quay hội."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "text": "Mẹ gắp miếng bánh dày vừa nướng phồng trên than, xé đôi cho tôi và Lù. Phần của tôi có một vết lõm. “Dấu ngón tay em đấy. Sáng nay em nặn riêng cho đấy.” Lù đang dựng điện thoại trên chồng bát để quay cảnh cả nhà ngồi xuống.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "10",
+    "text": "Lù muốn năm sau đem một bộ phim đi thi để xin học nghề. Bài dự thi chỉ được dài mười phút. Em bảo phải nghĩ rất lâu mới biết quay cái gì.",
+    "speech": "Nếu sau này phải đi xa, mọi người nhớ âm thanh nào ở nhà nhất?",
+    "choices": [
+      {
+        "label": "Tiếng chày giã bánh dày ngày giáp Tết",
+        "effects": [
+          "wood",
+          "family+4"
+        ],
+        "result": "Lù reo lên. “Sáng nay em có quay! Nhưng bố cứ bảo xóa đi.”"
+      },
+      {
+        "label": "Tiếng mẹ gọi về ăn cơm",
+        "effects": [
+          "voice",
+          "mood+4"
+        ],
+        "result": "Mẹ quay lưng đi, bảo khói cay mắt. Bếp đã tắt từ lâu."
+      },
+      {
+        "label": "Để một phút im lặng xem sao",
+        "effects": [
+          "silence",
+          "skill+4"
+        ],
+        "result": "Mới mười giây, cả nhà đã nghe được tiếng con mèo lục nồi cá. Chúng tôi mất luôn cảnh quay vì cười."
+      }
+    ]
+  },
+  {
+    "bg": 4,
+    "who": "8",
+    "text": "Gian bếp ấm đến cay mắt. Mẹ đẩy về phía tôi cái bát sứt miệng quen thuộc.",
+    "speech": "{name}, năm nay mẹ để dành được ít tiền. Con cầm đi đường hay mua hạt giống cùng mẹ?",
+    "choices": [
+      {
+        "label": "Góp thêm một triệu mua giống",
+        "effects": [
+          "money-1",
+          "family+12",
+          "seed"
+        ],
+        "result": "Mẹ đếm tiền hai lần, lần thứ hai chậm hơn. “Qua Tết, hai mẹ con mình cùng đi chọn nhé.”"
+      },
+      {
+        "label": "Giữ làm vốn đi đường",
+        "effects": [
+          "money+1"
+        ],
+        "result": "Mẹ khâu ngay một cái túi kín vào trong áo tôi."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "Sau bữa cơm, người trong xóm lần lượt ghé chơi. Dì Súa nhà đối diện đến cuối cùng. Dì là người biết cả bản đang thích ai, trừ những đôi cố ý để dì biết.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "11",
+    "text": "Dì Súa ghé tai tôi khi cả nhà đang chờ giao thừa.",
+    "speech": "Sáng mồng hai bố My mời A Vàng sang ăn cơm làm quen. Cháu biết chưa?",
+    "choices": [
+      {
+        "label": "My có muốn không dì?",
+        "effects": [
+          "respect+6"
+        ],
+        "result": "“Dì chưa hỏi.” Lần đầu tiên tôi thấy dì ngập ngừng. Ngoài sân, chiếc xe của A Vàng vừa tắt máy."
+      },
+      {
+        "label": "Ra sân nhìn cho rõ",
+        "effects": [
+          "jealousy+9"
+        ],
+        "result": "Qua khe cổng, tôi thấy A Vàng cẩn thận vuốt thẳng cổ áo trước khi gõ cửa nhà My."
+      }
+    ],
+    "mail": true
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "Tôi nằm nhìn đường sáng mỏng dưới chân cửa. Nếu My đã có người mình thích, lời hứa năm ấy còn có nghĩa gì? Tôi mở cuộc trò chuyện cũ. Dòng cuối cùng vẫn là lời chúc ngủ ngon tôi chưa trả lời.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "0",
+    "text": "23 giờ 47. Tên My hiện lên trước khi tôi kịp gõ chữ đầu tiên.",
+    "speech": "Anh còn thức không? Sáng mai cho em gặp một lát. Có chuyện em muốn chính miệng nói với anh.",
+    "choices": [
+      {
+        "label": "Anh nghe đây. Em không cần chờ đến mai đâu.",
+        "effects": [
+          "nightcall",
+          "trust+6"
+        ],
+        "result": "Em gọi ngay. Sau mấy giây nghe tiếng thở, tôi nhận ra em đang đứng ở đầu kia hàng rào."
+      },
+      {
+        "label": "Mai gặp ở hội nhé, giờ em nghỉ đi.",
+        "effects": [
+          "dawn",
+          "health+3"
+        ],
+        "result": "Tin nhắn được đọc ngay. Rất lâu sau em mới gửi lại một bông hoa nhỏ."
+      }
+    ]
+  },
+  {
+    "bg": 12,
+    "who": "0",
+    "when": "nightcall",
+    "text": "“Anh đừng đi hỏi A Vàng thay em. Từ hôm bố mời anh ấy đến nhà, ai cũng có câu trả lời hộ em cả rồi.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "nightcall",
+    "text": "Tôi kéo chăn lên vai, ngồi tựa sát vách. “Thế em muốn gì?” Ngoài hàng rào, giọng em và giọng trong điện thoại chồng lên nhau. “Muốn ngày mai được vui một buổi đã.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "text": "Tôi ngủ quên khi đèn ngoài sân vẫn sáng. Trong giấc ngủ chập chờn, có người gọi tên tôi từ bên kia một đám đông. Tôi cứ đi mãi mà không nhìn rõ được mặt.",
+    "speech": "",
+    "choices": []
+  }
+]
