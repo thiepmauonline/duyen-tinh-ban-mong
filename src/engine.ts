@@ -5,8 +5,6 @@ import mail from './messages.json'
 import cast from './cast.json'
 import ends from './endings.json'
 export { cast, ends }
-export const traits = ['Chân thành', 'Tham vọng', 'Lãng mạn', 'Cá tính', 'Hướng về gia đình']
-export const roots = ['Nhà làm nương', 'Kinh tế ổn định', 'Từng đi xa']
 const n = z.number().int(),
   id = n.min(0).max(cast.length - 1)
 const relation = z.object({
@@ -24,6 +22,10 @@ const core = z.object({
   route: n.min(0).max(1),
   look: n.min(8).max(15),
   origin: n.min(0).max(2),
+  scores: z
+    .array(n.nonnegative())
+    .length(5)
+    .default(() => [0, 0, 0, 0, 0]),
   trait: n.min(0).max(4),
   focus: id,
   ch: n.min(0).max(14),
@@ -47,13 +49,13 @@ const core = z.object({
   seconds: n.nonnegative().default(0),
 })
 export type Game = z.infer<typeof core>
-export const schema = z.object({ version: z.literal(3), g: core, checks: z.array(core).max(15) })
+export const schema = z.object({ version: z.literal(4), g: core, checks: z.array(core).max(15) })
 export type Save = z.infer<typeof schema>
 export const limit = (g: Game) => structure[g.route][g.ch].count * 4
 // Store checkpoint history as prefix lengths. All checkpoints precede the active branch.
 export function pack(save: Save) {
   return {
-    version: 3,
+    version: 4,
     g: save.g,
     checks: save.checks.map(({ log, events, ...state }) => ({
       ...state,
@@ -65,7 +67,7 @@ export function pack(save: Save) {
 export function migrate(raw: unknown) {
   const source = z
     .object({
-      version: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+      version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]),
       g: core,
       checks: z.array(z.unknown()).max(15).optional(),
     })
@@ -80,9 +82,25 @@ export function migrate(raw: unknown) {
     }
     return core.parse(v)
   })
-  const result = schema.parse({ version: 3, g: source.g, checks })
+  const result = schema.parse({ version: 4, g: source.g, checks })
   for (const state of [result.g, ...result.checks]) {
-    if (source.version !== 3) {
+    if (source.version === 3) {
+      // v3 scene counts, before the insertions at 1.0 and the ends of 4 and 15.
+      const oldCount =
+        state.ch === 0
+          ? [28, 26][state.route]
+          : state.ch === 3
+            ? 22
+            : state.ch === 14
+              ? 26
+              : limit(state) / 4
+      if (state.at > oldCount * 4) throw Error('Vị trí bản lưu v3 không hợp lệ')
+      if (
+        (state.ch === 0 && state.at >= 5 * 4) ||
+        ([3, 14].includes(state.ch) && state.at === oldCount * 4)
+      )
+        state.at = state.ch === 0 ? state.at + 16 : limit(state)
+    } else if (source.version < 3) {
       if (state.at > 16) throw Error('Bản lưu cũ không hợp lệ')
       const { legacy, replacement } = structure[state.route][state.ch]
       const anchor = Math.floor(state.at / 4)
@@ -117,6 +135,140 @@ export function migrate(raw: unknown) {
   }
   return result
 }
+export const openings = [
+  {
+    key: 'bus',
+    title: 'Chuyến xe cuối năm',
+    hint: 'Ba năm xa nhà. Bố vừa đọc được điều tôi vẫn giấu mẹ.',
+    bg: 6,
+  },
+  {
+    key: 'vow',
+    title: 'Lời hẹn năm cũ',
+    hint: 'Hai mùa hoa lỡ hẹn. Một quả pao bay về phía tôi.',
+    bg: 2,
+  },
+  {
+    key: 'craft',
+    title: 'Giấc mơ dang dở',
+    hint: 'Tôi vừa mua vé đi xa thì tổ dệt ngỏ lời giữ tôi lại.',
+    bg: 13,
+  },
+  {
+    key: 'envelope',
+    title: 'Lá thư chưa mở',
+    hint: 'Trong lớp áo chàm, một lá thư đã nằm chờ tôi hai năm.',
+    bg: 3,
+  },
+] as const
+
+export function begin(name: string, route: number, look: number, opening: (typeof openings)[number]) {
+  const g = start(name, route, look)
+  g.flags = { journey: true, [opening.key]: true }
+  g.v.money = 5
+  g.v.skill = 6
+  for (const person of g.r) person.trust = 50
+  return g
+}
+
+// Record actions once per choice. Resolve the dominant tendency at chapter boundaries
+// so a decision cannot trigger a second mutually exclusive scene in the same chapter.
+const tendencies = [
+  [
+    'tellhome',
+    'sorrypao',
+    'fearwax',
+    'readmom',
+    'honest',
+    'confide',
+    'speak',
+    'told',
+    'sorry',
+    'vulnerable',
+    'confess',
+    'admit',
+    'lasttruth',
+    'real',
+    'grateful',
+  ],
+  [
+    'loom',
+    'filmpao',
+    'retrywax',
+    'stall',
+    'demo',
+    'mentor',
+    'studio',
+    'changejob',
+    'footfall',
+    'workroom',
+    'study',
+    'shop',
+    'invest',
+    'contest',
+    'director',
+    'school',
+    'nextgen',
+  ],
+  [
+    'playpao',
+    'replyink',
+    'promise',
+    'duet',
+    'scarf',
+    'wish',
+    'letter',
+    'petal',
+    'diary',
+    'date',
+    'kept',
+    'ring',
+    'propose',
+    'album',
+    'remember',
+  ],
+  [
+    'restday',
+    'gowax',
+    'readsolo',
+    'solo',
+    'boundary',
+    'space',
+    'independent',
+    'limits',
+    'soloaway',
+    'ownnight',
+    'brave',
+    'decide',
+    'separate',
+    'pause',
+  ],
+  [
+    'together',
+    'waitpao',
+    'showwax',
+    'readboth',
+    'supper',
+    'seed',
+    'trip',
+    'pendant',
+    'earrings',
+    'weekly',
+    'motherroom',
+    'earlyhome',
+    'homefilm',
+    'parents',
+  ],
+]
+export function recordChoice(g: Game, effects: string[]) {
+  if (!g.flags.journey) return
+  tendencies.forEach((keys, i) => {
+    if (effects.some((e) => keys.includes(e))) g.scores[i] += 2
+    else if (i === 4 && effects.some((e) => e.startsWith('family+'))) g.scores[i]++
+    else if (i === 1 && effects.some((e) => e.startsWith('skill+'))) g.scores[i]++
+  })
+}
+
 export function title(g: Game) {
   const f = g.flags
   if (g.ch === 7) return f.date ? 'Khoảng cách giữa hai người' : 'Những cuộc gọi nhỡ'
@@ -127,10 +279,20 @@ export function title(g: Game) {
     return f.married || f.divorce ? 'Sau ngày cưới' : f.cancel ? 'Sau lần lỡ hẹn' : 'Một mái nhà riêng'
   return titles[g.ch]
 }
+export function tendency(g: Game) {
+  const best = Math.max(...g.scores)
+  return g.scores[g.trait] === best ? g.trait : g.scores.indexOf(best)
+}
+export function settleChapter(g: Game) {
+  if (!g.flags.journey) return
+  g.trait = tendency(g)
+  g.scores = g.scores.map((x) => Math.floor(x * 0.8))
+}
 export function nextChapter(save: Save): Save {
   const old = save.g
   if (old.at !== limit(old) || old.ch >= 14) throw Error('Không thể chuyển chương')
   const g = { ...old, ch: old.ch + 1, at: 0, pick: 0 }
+  settleChapter(g)
   return { ...save, g, checks: [...save.checks, g] }
 }
 const condition = z
@@ -276,6 +438,41 @@ export function format(g: Game, str: string) {
   let f = g.flags,
     b = g.route * 4
   let a: Record<string, string> = {
+    luvoice: [
+      '“Cứ đến đoạn khó nói nhất là nhìn thẳng vào máy. Em chẳng bao giờ phải quay lại lần hai.”',
+      '“Lúc em còn đang lo hết pin, đã có người hỏi em định quay bộ tiếp theo ở đâu rồi.”',
+      '“Em quay cả hội xuân. Có người chỉ nhờ em giữ đúng ba giây hai bàn tay chạm nhau.”',
+      '“Hễ em bảo mọi người đứng yên là có người hỏi ngay, sao lại phải đứng yên?”',
+      '“Cứ vừa vào khuôn hình là ngoái lại đếm xem nhà mình đã đủ mặt chưa.”',
+    ][tendency(g)],
+    busmemory: f.tellhome
+      ? '“Hôm con kể chuyện, bố ho nhiều quá. Mẹ tưởng bố mới là người mất việc.”'
+      : f.together
+        ? '“Bố con đọc thuộc cả bài tập ở bến xe. Đến chữ chúng con thì mẹ biết hai người đã bàn nhau rồi.”'
+        : f.loom
+          ? 'Cạnh hình vẽ là số điện thoại người thợ sửa máy. Mẹ đã gọi hỏi học phí giúp tôi.'
+          : 'Mẹ bảo hôm ấy bố dặn cả nhà để tôi ngủ. Rồi chính ông cứ đi qua đi lại xem tôi đã tỉnh chưa.',
+    paomemory: f.sorrypao
+      ? '“Em hết giận rồi. Nhưng anh chị trong bản vẫn hỏi người yêu em đâu.”'
+      : f.playpao
+        ? 'Bố đi ngang, lấy tay đậy miệng gùi. Cả hai đứa cười gập người.'
+        : f.filmpao
+          ? 'Em mở đoạn phim tôi quay. Suốt mười giây đầu, em cứ nhìn tôi cười.'
+          : 'Hôm hội, tôi đến trước cả tiếng gà. Lù đã ngồi trên bậc đá, giấu hai củ khoai nóng trong tay áo.',
+    waxmemory: f.retrywax
+      ? 'Nét cuối tôi tự vẽ lại thẳng nhất. Chị Thu lấy ngón tay dò theo, gật gù.'
+      : f.gowax
+        ? 'Chị gửi đúng một tấm ảnh cận cảnh, chú thích “Hoa văn chưa đi xa lắm”.'
+        : f.fearwax
+          ? 'Chị đặt cổ tay áo mình cạnh tấm vải. Nhìn hai hàng nét run run, tôi bỗng muốn thử lần nữa.'
+          : 'Mẹ chỉ vào một vệt tròn. “Chỗ này con làm rơi sáp phải không?” Tôi quên mất ai dạy chị Thu ngày trước.',
+    inkmemory: f.readboth
+      ? 'Lần này bố đọc hết một mạch. Mẹ vỗ tay như hồi tôi mới biết đánh vần.'
+      : f.readsolo
+        ? 'Tôi tự nối được đến sợi thứ ba thì chạy đi tìm mẹ khoe.'
+        : f.readmom
+          ? 'Tôi hỏi sao mẹ còn thuộc. Mẹ lấy ra cả xấp giấy nháp. “Mẹ viết đi viết lại suốt một tuần mà.”'
+          : 'Mẹ lấy lá thư trả lời của tôi ra. Chỗ tôi viết “Con cũng hết giận rồi”, giấy đã mềm vì gấp mở.',
     name: g.name,
     adult: g.route ? 'cô' : 'chú',
     focus: String(cast[g.focus][0]),
@@ -330,6 +527,7 @@ export function apply(g: Game, e: string) {
   if (m) {
     let obj: Record<string, number> = m[1] in g.v ? g.v : r
     obj[m[1]] = Math.max(0, Math.min(m[1] === 'money' ? Infinity : 100, obj[m[1]] + Number(m[2])))
+    if (g.flags.journey && m[1] === 'money' && !f.house && g.v.money <= 3) f.poor = true
     return
   }
   if (e.startsWith('focus') || e === 'switch') {
@@ -400,6 +598,7 @@ export function step(g: Game, scenes: Scene[], i = 0) {
     part = g.at % 4
   const a = {
     ...g,
+    scores: [...g.scores],
     log: [...g.log],
     flags: { ...g.flags },
     v: { ...g.v },
@@ -430,6 +629,7 @@ export function step(g: Game, scenes: Scene[], i = 0) {
     const label = format(g, c.label)
     a.events = [...g.events, { ch: g.ch, who, label, bg: s.bg }]
     a.log.push('› ' + label)
+    recordChoice(a, c.effects)
     for (const e of c.effects) apply(a, e)
   }
   a.at = !s.choices.length || part === 3 ? following(a, scenes) * 4 : g.at + 1

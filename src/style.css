@@ -13,8 +13,22 @@ main,
   overflow: hidden;
 }
 main {
+  height: 100%;
   height: 100dvh;
+  max-height: var(--visible-height, 100%);
   isolation: isolate;
+  --bottom-inset: env(safe-area-inset-bottom, 0px);
+}
+@media (display-mode: browser) and (max-width: 520px) and (max-aspect-ratio: 5/9) {
+  /* Some phone previews paint a toolbar over the viewport. Only reserve the
+     part of its height that the browser hasn't already excluded. */
+  main {
+    --toolbar-height: min(108px, 13.5svh);
+    --bottom-inset: max(
+      env(safe-area-inset-bottom, 0px),
+      var(--toolbar-height) - (100lvh - min(100svh, var(--visible-height, 100dvh)))
+    );
+  }
 }
 .land {
   z-index: -2;
@@ -253,7 +267,7 @@ nav > .gold,
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: minmax(0, 1fr);
   z-index: 3;
-  padding: 12px;
+  padding: 12px 12px calc(12px + var(--bottom-inset));
 }
 aside,
 .dialog,
@@ -268,7 +282,7 @@ aside {
   width: min(100%, 450px);
   min-width: 0;
   overscroll-behavior: contain;
-  max-height: calc(96dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  max-height: min(100%, calc(96dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
   overflow: auto;
   scrollbar-width: thin;
   overflow-wrap: anywhere;
@@ -379,7 +393,7 @@ article {
   justify-content: space-between;
   overflow: auto;
   box-shadow: 0 0 90px #0008;
-  padding: max(15px, env(safe-area-inset-top)) 14px max(12px, env(safe-area-inset-bottom));
+  padding: max(15px, env(safe-area-inset-top)) 14px calc(12px + var(--bottom-inset));
 }
 header {
   font-size: 13px;
@@ -467,7 +481,7 @@ footer svg {
     width: 100%;
     left: 0;
     top: auto;
-    bottom: max(3vh, env(safe-area-inset-bottom));
+    bottom: max(3vh, var(--bottom-inset) + 12px);
     transform: none;
   }
   .brand .orn:first-child {
@@ -799,37 +813,85 @@ article:has(.interlude) {
   .creation .row button {
     padding-inline: 4px;
   }
-  .creation label:nth-of-type(-n + 2) {
-    grid-column: auto;
+}
+.creation summary {
+  cursor: pointer;
+  padding: 12px 0;
+  color: var(--gold);
+}
+aside .opening {
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  padding: 0;
+  text-align: left;
+  overflow: hidden;
+  border-radius: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.opening img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 0;
+  max-height: 100px;
+}
+.opening span {
+  padding: 10px 10px 10px 0;
+}
+.opening strong {
+  display: block;
+  color: var(--gold);
+  font-size: 15px;
+  margin-bottom: 3px;
+}
+@media (max-width: 420px) {
+  aside[aria-label='Chọn mở đầu'] {
+    padding: 14px;
+  }
+  aside[aria-label='Chọn mở đầu'] .top {
+    top: -14px;
+    margin-bottom: 4px;
+  }
+  .dialog:has(> small) {
+    max-height: calc(100% - 50px);
+    overflow: auto;
   }
 }
-@media (max-height: 600px) and (min-width: 600px) {
-  .creation {
-    width: min(96%, 700px);
-    grid-template-columns: 1fr 1.2fr 1.2fr;
+.opening-actions button {
+  font-size: 14px;
+  padding: 6px;
+  min-height: 46px;
+  height: 46px;
+  margin: 3px 0 0;
+}
+@media (max-height: 640px) and (orientation: portrait) {
+  aside[aria-label='Chọn mở đầu'] .top {
+    padding-block: 6px;
   }
-  .creation .avatar {
-    grid-row: 2/4;
+  aside .opening {
+    margin: 6px 0;
   }
-  .creation .avatar img {
-    width: 98px;
+  .opening span {
+    padding-block: 6px;
   }
-  .creation .row {
-    grid-column: 1;
-    grid-row: 4;
+  .opening img {
+    max-height: 78px;
   }
-  .creation input,
-  .creation #name-error {
-    grid-column: 2/-1;
-  }
-  .creation label {
-    grid-column: auto;
-  }
-  .creation label:nth-of-type(3) {
-    grid-column: 2;
-  }
-  .creation .gold {
-    grid-column: 1;
-    grid-row: 5;
-  }
+}
+.resume-label {
+  min-width: 0;
+  line-height: 1.2;
+}
+.resume-label small {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+nav > .gold:has(.resume-label) {
+  padding-block: 5px;
 }

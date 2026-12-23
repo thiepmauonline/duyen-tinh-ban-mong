@@ -291,5 +291,45 @@
     "text": "Tan buổi chiếu, tôi đi qua gốc đào lần cuối trước khi về nhà. Trên vỏ cây, vết khắc năm nào đã liền da. Tôi chạm nhẹ lên đó, rồi rút tay về khi nghe tiếng ai gọi xuống ăn cơm.",
     "speech": "",
     "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "when": "bus",
+    "text": "Trên vách bếp, bức vẽ hai người ngồi trên va li đã ngả vàng. Bố vừa vẽ thêm hai cặp kính. “Giờ đến lượt con phải đeo rồi.”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "N",
+    "when": "vow",
+    "text": "Lù tung quả pao cũ sang cho tôi. Lần này em khâu thêm một miếng vải bé xíu từ tay áo của bố. Ông đứng ở giữa, dang tay đòi đến lượt mình.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "craft",
+    "text": "Tôi nhận ra hàng nét xiên của mình trên chiếc túi chị Thu mang đến buổi chiếu. “Chị cắt mãi mới tránh được chỗ này. Cắt mất thì còn gì để nhận ra em?”",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "when": "envelope",
+    "text": "Tôi luồn lá thư vào túi áo chàm cũ. Bố đã khâu kín chỗ rách từ lâu. Tôi lần theo đường chỉ đều tăm tắp, chợt nhớ hôm ấy tay ông run thế nào.",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 4,
+    "who": "10",
+    "when": "journey",
+    "text": "“Em vừa xem lại phim cũ. Mười năm rồi, có một điều em vẫn nhận ra ngay.” {luvoice}",
+    "speech": "",
+    "choices": []
   }
 ]

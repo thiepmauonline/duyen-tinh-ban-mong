@@ -365,5 +365,37 @@
         "result": "Bác chỉ tôi cách chỉnh đầu từ. Tới lúc băng chạy êm, bác lại ngồi lặng, tay vẫn giữ chặt nút dừng."
       }
     ]
+  },
+  {
+    "bg": 4,
+    "who": "N",
+    "when": "bus",
+    "text": "Mẹ lôi từ sổ chi tiêu ra tờ báo đóng cửa xưởng. Mặt sau là hình bố vẽ hai người ngồi trên một chiếc va li. {busmemory}",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 1,
+    "who": "N",
+    "when": "vow",
+    "text": "Lù chỉ cho tôi đường chỉ bên hông quả pao. “Tay áo của cả hai đứa đấy. Mỗi năm ở nhà em khâu thêm một miếng.” {paomemory}",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 13,
+    "who": "N",
+    "when": "craft",
+    "text": "Chị Thu trải tấm lanh lên bàn. Chị đã nhuộm chàm, đun cho tan sáp rồi phơi khô. Giữa nền xanh, hàng nét nghiêng của tôi hiện lên trắng ngà. {waxmemory}",
+    "speech": "",
+    "choices": []
+  },
+  {
+    "bg": 12,
+    "who": "N",
+    "when": "envelope",
+    "text": "Trong thư, mẹ vẽ cách nối hai đầu sợi lanh. Dưới hình vẽ chỉ có một dòng. “Hôm con đi, mẹ giận nên chưa kịp chỉ nốt. Bao giờ về, mẹ chờ con làm thử.” {inkmemory}",
+    "speech": "",
+    "choices": []
   }
 ]

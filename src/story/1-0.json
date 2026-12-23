@@ -9,7 +9,7 @@
   {
     "bg": 9,
     "who": "N",
-    "when": "poor",
+    "when": "poor&!journey",
     "text": "Tôi vừa từ nương xuống. Vụ ngô này chẳng được giá, tiền công làm thêm vẫn nằm nguyên trong túi áo. Mẹ dặn phải để dành cho mình một ít. Tôi biết mẹ vừa bán đôi gà định giữ ăn Tết.",
     "speech": "",
     "choices": []
@@ -17,7 +17,7 @@
   {
     "bg": 13,
     "who": "N",
-    "when": "stable",
+    "when": "stable&!journey",
     "text": "Tôi khóa cửa quán nhà mình ở thị trấn, treo lên tấm biển nghỉ Tết. Mẹ đã tính xong chuyện sang năm tôi đứng quầy. Còn tôi, tôi cứ lần lữa chưa dám nói mình muốn học một nghề khác.",
     "speech": "",
     "choices": []
@@ -25,7 +25,7 @@
   {
     "bg": 16,
     "who": "N",
-    "when": "away",
+    "when": "away&!journey",
     "text": "Ba năm đi học rồi đi làm xa, lần nào về tôi cũng chọn ghế cuối. Từ đây có thể nhìn thấy con đường vừa đi qua cho tới khi xe khuất hẳn sau núi.",
     "speech": "",
     "choices": []
@@ -33,15 +33,179 @@
   {
     "bg": 16,
     "who": "N",
-    "when": "away",
+    "when": "away&!journey",
     "text": "Bác tài thả tôi xuống cạnh tấm biển gỗ cũ. Nền đất dưới chân bỗng yên quá. Tôi còn chao người theo nhịp chiếc xe đã đi rồi.",
     "speech": "",
     "choices": []
   },
   {
+    "bg": 6,
+    "who": "9",
+    "when": "bus",
+    "text": "Vừa xuống xe, tôi thấy bố đang ngồi trên va li của mình. Tờ giấy báo xưởng đóng cửa thò ra ngoài khóa kéo. Ba năm xa nhà, tôi chưa bao giờ thấy bố đeo kính để đọc thứ gì ngoài sách thuốc.",
+    "speech": "Bố đọc đến tên con thì dừng. Con muốn bố kể với mẹ thế nào?",
+    "choices": [
+      {
+        "label": "Để con tự nói tối nay",
+        "effects": [
+          "tellhome",
+          "trust+3"
+        ],
+        "result": "Bố gật. “Thế bố ngồi cạnh con. Mẹ hỏi khó thì bố ho.” Ông ho thử một tiếng, lũ gà bên đường bay tán loạn."
+      },
+      {
+        "label": "Bố kể cùng con nhé",
+        "effects": [
+          "together",
+          "family+4"
+        ],
+        "result": "Bố nhích sang một bên. Hai bố con ngồi chung chiếc va li, tập nói câu đầu đến tận khi trời đổ sương."
+      },
+      {
+        "label": "Con muốn học sửa máy dệt",
+        "effects": [
+          "loom",
+          "skill+4"
+        ],
+        "result": "“Máy của tổ dệt cứ đứt sợi bên trái.” Bố lấy bút khoanh mặt sau tờ giấy. “Mai mình sang hỏi xem họ cho học không.”"
+      },
+      {
+        "label": "Cho con nghỉ một hôm đã",
+        "effects": [
+          "restday",
+          "respect+3"
+        ],
+        "result": "“Ừ. Hôm nay con chỉ cần xách cái này.” Bố đưa tôi túi quýt, còn mình kéo chiếc va li đi trước."
+      }
+    ]
+  },
+  {
+    "bg": 2,
+    "who": "10",
+    "when": "vow",
+    "text": "Hai mùa đào trước, tôi hẹn về ném pao với Lù. Cả hai lần tôi đều lỡ hội. Hôm nay em đón tôi ở đầu dốc, tung sang một quả pao khâu bằng những mảnh vải quen mắt.",
+    "speech": "Nhận ra tay áo của ai không? Đừng bảo năm nay lại bận đấy.",
+    "choices": [
+      {
+        "label": "Xin lỗi em vì đã lỡ cả hai lần",
+        "effects": [
+          "sorrypao",
+          "trust+3"
+        ],
+        "result": "“Lần sau bận thì nói sớm. Em mặc áo đẹp đứng đợi, về nhà mẹ cứ tưởng em có người yêu.”"
+      },
+      {
+        "label": "Rủ em chơi ngay ở đầu dốc",
+        "effects": [
+          "playpao",
+          "mood+4"
+        ],
+        "result": "Quả đầu tiên tôi ném trúng cái gùi của bố. Ông cứ thế đi tiếp. Hai đứa đuổi theo ông gần hết con dốc."
+      },
+      {
+        "label": "Quay cho em một đoạn phim nhé?",
+        "effects": [
+          "filmpao",
+          "skill+4"
+        ],
+        "result": "Lù đưa máy cho tôi. Lần đầu tiên tôi thấy em đứng ở phía bên này ống kính, hai tay bỗng chẳng biết để đâu."
+      },
+      {
+        "label": "Để em chọn giờ, lần này tôi đợi",
+        "effects": [
+          "waitpao",
+          "family+4"
+        ],
+        "result": "“Sáng mai, lúc gà gáy.” Em đi được ba bước lại quay đầu. “Chọn con gáy muộn nhất nhé.”"
+      }
+    ]
+  },
+  {
+    "bg": 13,
+    "who": "13",
+    "when": "craft",
+    "text": "Tôi vừa mua vé rời bản sau Tết thì chị Thu gọi với theo. Trên tay chị là mảnh lanh tôi tập vẽ sáp ong, một hàng hoa văn xiên dần về phía mép.",
+    "speech": "Tổ dệt muốn giữ em lại học nghề. Em có muốn xem mảnh này sau khi nhuộm chàm không?",
+    "choices": [
+      {
+        "label": "Em muốn thử làm lại từ đầu",
+        "effects": [
+          "retrywax",
+          "skill+4"
+        ],
+        "result": "Chị đưa tôi cây bút vẽ sáp. Lần này chị chỉ làm mẫu một nét rồi ngồi im cho tôi tự xoay tấm vải."
+      },
+      {
+        "label": "Em vẫn đi. Chị gửi ảnh cho em nhé",
+        "effects": [
+          "gowax",
+          "respect+3"
+        ],
+        "result": "“Phải chụp sát mới thấy tay em run thế nào.” Chị cười, lưu tên tôi vào máy là “Hoa văn đi xa”."
+      },
+      {
+        "label": "Em sợ mình không đủ khéo",
+        "effects": [
+          "fearwax",
+          "trust+3"
+        ],
+        "result": "Chị lật cổ tay áo cho tôi xem. Một hàng nét đứt đoạn. “Bài đầu của chị đấy. Mười năm rồi, vẫn tiếc chẳng dám cắt.”"
+      },
+      {
+        "label": "Cho em mang về khoe mẹ trước",
+        "effects": [
+          "showwax",
+          "family+4"
+        ],
+        "result": "Chị cuộn mảnh lanh vào tờ lịch. “Nhớ bảo mẹ em lần này chị không cầm tay vẽ hộ đâu đấy.”"
+      }
+    ]
+  },
+  {
+    "bg": 3,
+    "who": "9",
+    "when": "envelope",
+    "text": "Dừng chân ở quán đầu bản, tôi khoác áo cho đỡ rét. Trong túi áo chàm cũ, tôi chạm phải một phong thư đề tên mình. Dấu bưu điện đã nhòe, chỉ còn đọc được năm gửi. Hai năm trước. Nét chữ của mẹ.",
+    "speech": "Bố vá túi mới thấy nó lọt vào giữa hai lớp áo. Muốn bố ngồi đây không?",
+    "choices": [
+      {
+        "label": "Bố đọc cùng con đi",
+        "effects": [
+          "readboth",
+          "family+4"
+        ],
+        "result": "Bố đọc được hai chữ “Con à” thì đẩy kính lên. “Con đọc đi. Chữ mẹ con cứ nhòe hết cả.”"
+      },
+      {
+        "label": "Con muốn đọc một mình",
+        "effects": [
+          "readsolo",
+          "respect+3"
+        ],
+        "result": "Bố đi ra, kéo cửa thật khẽ. Tôi lật tờ giấy. Ở góc dưới có hình hai bàn tay đang nối sợi lanh."
+      },
+      {
+        "label": "Con muốn nghe mẹ đọc",
+        "effects": [
+          "readmom",
+          "trust+3"
+        ],
+        "result": "Tôi gọi video. Mẹ nheo mắt nhìn tờ giấy qua màn hình rồi đọc vanh vách. Bấy giờ tôi mới biết mình đang cầm ngược."
+      },
+      {
+        "label": "Con sẽ viết thư trả lời",
+        "effects": [
+          "replyink",
+          "mood+4"
+        ],
+        "result": "Bố xé một trang vở. Tôi đặt hai lá thư cạnh nhau. Nét móc ở chữ đầu tiên của tôi giống hệt của mẹ."
+      }
+    ]
+  },
+  {
     "bg": 0,
     "who": "8",
-    "text": "Điện thoại rung bên ngực trái. Mẹ gọi lần thứ tư từ sáng. Lần này tôi nghe thấy cả tiếng bố nhắc mẹ đừng giục con nữa.",
+    "text": "Điện thoại rung bên ngực trái. Mẹ gọi từ nhà. Lần này tôi nghe thấy cả tiếng bố nhắc mẹ đừng giục con nữa.",
     "speech": "{name} đấy à? Về thẳng nhà hay con còn ghé đâu để mẹ biết đường chờ cơm?",
     "choices": [
       {

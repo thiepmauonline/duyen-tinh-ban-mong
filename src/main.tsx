@@ -16,7 +16,6 @@ import {
   Smartphone,
   Users,
   History,
-  FastForward,
   Pause,
   Heart,
   Lock,
@@ -46,11 +45,11 @@ import {
   format,
   line,
   migrate,
-  roots,
+  openings,
   start,
   status,
   step,
-  traits,
+  begin,
   type Game,
   type Scene,
   type Save,
@@ -134,26 +133,37 @@ const pages = [
   'Thành tựu',
   'Bộ sưu tập kết thúc',
   'Chọn chương',
-  'Lưu và tải',
   'Cài đặt',
   'Trợ giúp',
   'Thông tin',
   'Quyền riêng tư',
 ]
 function App() {
+  useEffect(() => {
+    const viewport = window.visualViewport
+    if (!viewport) return
+    const style = document.documentElement.style
+    const syncHeight = () => {
+      if (viewport.scale === 1) style.setProperty('--visible-height', viewport.height + 'px')
+    }
+    syncHeight()
+    viewport.addEventListener('resize', syncHeight)
+    return () => {
+      viewport.removeEventListener('resize', syncHeight)
+      style.removeProperty('--visible-height')
+    }
+  }, [])
+
   const { save, prefs, collection, error } = useGame(),
     [playing, play] = useState(false),
     [modal, open] = useState(''),
     [name, setName] = useState(''),
     [route, sex] = useState(0),
     [look, style] = useState(0),
-    [origin, root] = useState(0),
-    [trait, setTrait] = useState(0),
     [npc, setNpc] = useState(0),
     [data, setData] = useState<Scene[]>([]),
     [length, type] = useState(0),
     [auto, setAuto] = useState(false),
-    [skip, setSkip] = useState(false),
     [splash, setSplash] = useState(true),
     [tab, setTab] = useState(0),
     [notice, note] = useState(''),
@@ -167,7 +177,7 @@ function App() {
     choice = g.at % 4 === 2,
     msg = g.messages.some((x) => !x.read),
     text = s ? line(g, s) : '',
-    full = choice || length >= text.length || prefs.reduce || skip || !prefs.speed
+    full = choice || length >= text.length || prefs.reduce || !prefs.speed
   const typing = useRef(0),
     lock = useRef(0),
     stamp = useRef(Date.now())
@@ -175,7 +185,6 @@ function App() {
     open(m)
     note('')
     setAuto(false)
-    setSkip(false)
     select(-1)
     setTab(0)
   }
@@ -284,23 +293,22 @@ function App() {
   useEffect(() => {
     type(0)
     if (choice || end) {
-      setSkip(false)
       setAuto(false)
       return
     }
-    if (!prefs.speed || prefs.reduce || skip || !text) return
+    if (!prefs.speed || prefs.reduce || !text) return
     let i = 0
     let t = (typing.current = window.setInterval(() => {
       type(++i)
       if (i >= text.length) clearInterval(t)
     }, prefs.speed))
     return () => clearInterval(t)
-  }, [text, prefs.speed, prefs.reduce, skip, choice, done, end])
+  }, [text, prefs.speed, prefs.reduce, choice, done, end])
   useEffect(() => {
-    if (playing && !modal && !choice && !done && s && full && (auto || skip)) {
+    if (playing && !modal && !choice && !done && s && full && auto) {
       let t = setTimeout(
         () => advance(),
-        skip ? 210 : Math.max(2000, text.length * (prefs.reduce || !prefs.speed ? 55 : 26)),
+        Math.max(2000, text.length * (prefs.reduce || !prefs.speed ? 55 : 26)),
       )
       return () => clearTimeout(t)
     }
@@ -376,7 +384,7 @@ function App() {
       <button onClick={() => configure({ reduce: !prefs.reduce })}>
         Giảm chuyển động {prefs.reduce ? '✓' : '○'}
       </button>
-      {menu(['Lưu và tải', 'Trợ giúp', 'Thông tin', 'Quyền riêng tư'])}
+      {menu(['Sao lưu và khôi phục', 'Trợ giúp', 'Thông tin', 'Quyền riêng tư'])}
       <button
         onClick={() => {
           if (confirm('Xóa toàn bộ tiến trình và bộ sưu tập trên máy này?')) {
@@ -399,10 +407,8 @@ function App() {
             <h3>Lời hẹn dưới hoa đào</h3>
             <p>Tết này, có người đợi bạn ở Bản Mây. Liệu lời hẹn năm xưa còn nguyên vẹn?</p>
             <button className="gold" onClick={() => show('Tạo nhân vật')}>
-              Chọn câu chuyện <ChevronRight />
+              Tạo nhân vật <ChevronRight />
             </button>
-            {save && <p>Lượt mới thay bản tự lưu. Bạn có thể giữ lượt cũ trong ô lưu riêng.</p>}
-            {save && menu(['Lưu và tải'])}
           </>
         )
       case 'Tạo nhân vật':
@@ -440,56 +446,78 @@ function App() {
                 Vui lòng nhập tên nhân vật để tiếp tục.
               </div>
             )}
-            {[
-              [
-                'Kiểu tóc',
-                route ? ['Tóc dài', 'Tóc ngắn'] : ['Tóc ngắn', 'Tóc dài'],
-                look >> 1,
-                (i: number) => style(i * 2 + (look % 2)),
-              ],
-              [
-                'Trang phục',
-                ['Áo chàm', 'Sơ mi'],
-                look % 2,
-                (i: number) => style(look - (look % 2) + i),
-              ],
-              ['Xuất thân', roots, origin, root],
-              ['Tính cách', traits, trait, setTrait],
-            ].map(([title, options, v, set]) => (
-              <label key={String(title)}>
-                {String(title)}
-                <select
-                  value={Number(v)}
-                  onChange={(e) => (set as (v: number) => void)(+e.target.value)}
-                >
-                  {(options as string[]).map((x, i) => (
-                    <option key={x} value={i}>
-                      {x}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            ))}
-            <button
-              className="gold"
-              disabled={!name.trim()}
-              onClick={() => {
-                let a = start(name.trim(), route, avatar, origin, trait)
-                analytics.track('game_started')
-                analytics.track('character_created')
-                resume({ version: 3, g: a, checks: [a] })
-              }}
-            >
-              Vào Bản Mây
+            <details>
+              <summary>Tùy chỉnh ngoại hình</summary>
+              {[
+                [
+                  'Kiểu tóc',
+                  route ? ['Tóc dài', 'Tóc ngắn'] : ['Tóc ngắn', 'Tóc dài'],
+                  look >> 1,
+                  (i: number) => style(i * 2 + (look % 2)),
+                ],
+                [
+                  'Trang phục',
+                  ['Áo chàm', 'Sơ mi'],
+                  look % 2,
+                  (i: number) => style(look - (look % 2) + i),
+                ],
+              ].map(([title, options, v, set]) => (
+                <label key={String(title)}>
+                  {String(title)}
+                  <select
+                    value={Number(v)}
+                    onChange={(e) => (set as (v: number) => void)(+e.target.value)}
+                  >
+                    {(options as string[]).map((x, i) => (
+                      <option key={x} value={i}>
+                        {x}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              ))}
+            </details>
+            <button className="gold" disabled={!name.trim()} onClick={() => show('Chọn mở đầu')}>
+              Tiếp tục <ChevronRight />
             </button>
           </>
         )
+      case 'Chọn mở đầu': {
+        const enter = (entry: (typeof openings)[number]) => {
+          const a = begin(name.trim(), route, avatar, entry)
+          analytics.track('game_started')
+          analytics.track('character_created')
+          resume({ version: 4, g: a, checks: [a] })
+        }
+        return (
+          <>
+            {openings.map((entry) => (
+              <button className="opening" key={entry.key} onClick={() => enter(entry)}>
+                <img alt="" src={'/b' + entry.bg + '.webp'} />
+                <span>
+                  <strong>{entry.title}</strong>
+                  {entry.hint}
+                </span>
+              </button>
+            ))}
+            <div className="row opening-actions">
+              <button onClick={() => show('Tạo nhân vật')}>Sửa nhân vật</button>
+              <button
+                className="gold"
+                onClick={() => enter(openings[Math.floor(Math.random() * openings.length)])}
+              >
+                Tùy duyên
+              </button>
+            </div>
+          </>
+        )
+      }
       case 'Cài đặt':
         return prefsPanel
       case 'Tạm dừng':
         return (
           <>
-            {menu(pages.slice(0, 11))}
+            {menu(pages.slice(0, 10))}
             <button
               onClick={() => {
                 if (confirm('Quay về đầu chương?')) jump(g.ch)
@@ -517,9 +545,7 @@ function App() {
             <h3>
               {g.name} · {age(g)} tuổi
             </h3>
-            <p>
-              {roots[g.origin]} · {traits[g.trait]} · {status(g)}
-            </p>
+            <p>{status(g)}</p>
             <p>
               {['Làm nương', 'Thị trấn', 'Thành phố', 'Học nghề', 'Chủ tiệm'][
                 ['farm', 'town', 'city', 'study', 'shop'].findIndex((x) => f[x])
@@ -710,7 +736,7 @@ function App() {
             {i + 1}. {save?.checks[i] ? title(save.checks[i]) : x}
           </button>
         ))
-      case 'Lưu và tải':
+      case 'Sao lưu và khôi phục':
         return (
           <>
             {[1, 2, 3].map((i) => {
@@ -773,10 +799,12 @@ function App() {
       case 'Trợ giúp':
         return (
           <p>
-            Chạm một lần để hiện cả câu, chạm tiếp để đi tiếp. Dùng phím cách hoặc Enter và phím số khi
-            chọn. Tự động và tua sẽ dừng ở lựa chọn. Điện thoại nhận thư trong truyện. Quan hệ, tiền và
-            ký ức ảnh hưởng đến tương lai. Chương chuyển tự động. Chạm tiêu đề để đọc tiếp ngay. Nhật ký
-            có phần tóm tắt và toàn văn theo chương. Mở ☰ để lưu hoặc quay lại chương cũ.
+            Chạm vào lời thoại hoặc bấm Tiếp theo để hiện cả câu. Bấm lần nữa để đọc câu kế tiếp. Dùng
+            phím cách hoặc Enter và phím số khi chọn. Tự động dừng khi bạn cần lựa chọn. Điện thoại nhận
+            thư trong truyện. Quan hệ, tiền và ký ức ảnh hưởng đến tương lai. Chương chuyển tự động. Chạm
+            tiêu đề để đọc tiếp ngay. Nhật ký có phần tóm tắt và toàn văn theo chương. Game tự nhớ lần
+            chơi gần nhất trên trình duyệt này. Chọn mở đầu mới sẽ thay phiên cũ. Mở ☰ để quay lại
+            chương cũ.
           </p>
         )
       case 'Thông tin':
@@ -915,14 +943,21 @@ function App() {
               </p>
             </div>
             <nav>
-              <button className="gold" onClick={() => show('Hành trình mới')}>
+              {save && (
+                <button className="gold" onClick={() => resume(save)}>
+                  <Play />
+                  <span className="resume-label">
+                    Tiếp tục
+                    <small>
+                      {g.name} · {end ? 'Đã hoàn thành' : 'Chương ' + (g.ch + 1)}
+                    </small>
+                  </span>
+                  <ChevronRight />
+                </button>
+              )}
+              <button className={save ? undefined : 'gold'} onClick={() => show('Hành trình mới')}>
                 <BookOpen />
-                Bắt đầu câu chuyện
-                <ChevronRight />
-              </button>
-              <button disabled={!save} onClick={() => save && resume(save)}>
-                <Play />
-                Tiếp tục hành trình
+                {save ? 'Chơi mới' : 'Bắt đầu câu chuyện'}
                 <ChevronRight />
               </button>
               <div className="mini">
@@ -1058,22 +1093,20 @@ function App() {
                   </button>
                   <button
                     className={auto ? 'active' : ''}
-                    onClick={() => {
-                      setAuto(!auto)
-                      setSkip(false)
-                    }}
+                    aria-pressed={auto}
+                    disabled={choice}
+                    onClick={() => setAuto(!auto)}
                   >
                     {auto ? <Pause /> : <Play />}Tự động
                   </button>
                   <button
-                    className={skip ? 'active' : ''}
+                    disabled={choice}
                     onClick={() => {
-                      setSkip(!skip)
                       setAuto(false)
+                      advance()
                     }}
                   >
-                    <FastForward />
-                    Tua
+                    Tiếp theo <ChevronRight />
                   </button>
                 </footer>
               </motion.div>
@@ -1095,7 +1128,7 @@ function App() {
             role="dialog"
             aria-label={modal}
             key={modal}
-            initial={{ opacity: 0, y: prefs.reduce ? 0 : 10 }}
+            initial={prefs.reduce ? false : { opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
           >
             <div className="top">

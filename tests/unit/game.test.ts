@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest'
 import {
   start,
+  begin,
+  openings,
   chapter,
   apply,
   test,
@@ -92,7 +94,7 @@ describe('Bản Mây', () => {
       configurable: true,
     })
     let provider = new LocalStorageProvider()
-    provider.set('test', { version: 3, g, checks: [] })
+    provider.set('test', { version: 4, g, checks: [] })
     expect(migrate(provider.get('test')).g).toEqual(g)
   })
   it.each(['cancelled', 'failed', 'shown', 'verified'] as const)('quảng cáo %s', async (result) => {
@@ -119,7 +121,7 @@ describe('Truyện liền mạch', () => {
     const first = start('An')
     let g = first
     while (g.at < limit(g)) g = step(g, scenes)
-    const save = nextChapter({ version: 3, g, checks: [first] })
+    const save = nextChapter({ version: 4, g, checks: [first] })
     expect(save.g.ch).toBe(1)
     expect(save.g.at).toBe(0)
     save.g = step(save.g, chapter.parse(festival))
@@ -197,5 +199,58 @@ describe('Tương thích các ngã rẽ ở v2', () => {
   })
   it('chặn tệp trỏ vào lựa chọn trên trang chỉ để đọc', () => {
     expect(() => migrate({ version: 3, g: { ...start('Mây'), at: 2 }, checks: [] })).toThrow()
+  })
+})
+
+import female from '../../src/story/1-0.json'
+import spring from '../../src/story/0-3.json'
+import { recordChoice, settleChapter } from '../../src/engine'
+describe('Mở đầu và ký ức', () => {
+  it.each([0, 1])('bốn mở đầu, mỗi lựa chọn có một ký ức riêng trên tuyến %i', (route) => {
+    const book = chapter.parse(route ? female : data)
+    const memories = new Set<string>()
+    for (const opening of openings) {
+      const first = begin('An', route, 8 + route * 4, opening)
+      let g = first
+      while (g.at % 4 !== 2) g = step(g, book)
+      expect(book[Math.floor(g.at / 4)].when).toBe(opening.key)
+      for (let i = 0; i < 4; i++) {
+        const answer = step(g, book, i)
+        expect(first.scores).toEqual([0, 0, 0, 0, 0])
+        expect(answer.scores.some(Boolean)).toBe(true)
+        expect(migrate(pack({ version: 4, g: answer, checks: [first] })).g).toEqual(answer)
+        expect(book[step(answer, book).at / 4].speech).toContain('chờ cơm')
+        const memory = spring.find((s) => s.when === opening.key)!
+        memories.add(format(answer, memory.text))
+      }
+    }
+    expect(memories.size).toBe(16)
+  })
+  it('giữ phản hồi, mốc chương và kết thúc v3', () => {
+    const old = { ...start('An'), at: 23, pick: 1, scores: undefined }
+    const result = migrate({ version: 3, g: old, checks: [{ ...old, at: 0, log: 0, events: 0 }] })
+    expect(result.g.at).toBe(39)
+    expect(result.g.pick).toBe(1)
+    expect(result.checks[0].at).toBe(0)
+    expect(result.checks[0].scores).toEqual([0, 0, 0, 0, 0])
+    for (const [ch, count] of [
+      [3, 22],
+      [14, 26],
+    ]) {
+      const g = migrate({
+        version: 3,
+        g: { ...old, ch, at: count * 4, flags: { finished: ch === 14 } },
+      }).g
+      expect(g.at).toBe(limit(g))
+    }
+  })
+  it('thay đổi xu hướng qua nhiều chương', () => {
+    const g = begin('An', 0, 8, openings[0])
+    recordChoice(g, ['supper', 'family+6'])
+    settleChapter(g)
+    expect(test(g, 'homely')).toBe(true)
+    recordChoice(g, ['independent'])
+    settleChapter(g)
+    expect(test(g, 'bold')).toBe(true)
   })
 })

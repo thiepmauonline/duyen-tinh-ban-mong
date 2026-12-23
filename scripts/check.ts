@@ -9,6 +9,10 @@ import {
   allowed,
   apply,
   start,
+  begin,
+  openings,
+  recordChoice,
+  settleChapter,
   format,
   limit,
   following,
@@ -62,10 +66,14 @@ const plans = [
 const targets = [22, 23, 5, 21]
 let min = Infinity,
   max = 0
-for (let i = 0; i < 9000; i++) {
-  const g = start('Mây', i % 2, 8 + 4 * (i % 2), i < 4 ? 1 : random(3), random(5))
+for (let i = 0; i < 9010; i++) {
+  const g =
+    i < 9000
+      ? begin('Mây', i % 2, 8 + 4 * (i % 2), openings[Math.floor(i / 2) % 4])
+      : start('Mây', i % 2, 8 + 4 * (i % 2), i % 3, i % 5)
   let total = 0
   for (const [ch, scenes] of books[g.route].entries()) {
+    if (ch) settleChapter(g)
     g.ch = ch
     for (let pos = 0; pos < scenes.length;) {
       const s = scenes[pos]
@@ -87,6 +95,7 @@ for (let i = 0; i < 9000; i++) {
             available[0])
           : available[random(available.length)]
         chosen.add(s.text + c.label)
+        recordChoice(g, c.effects)
         c.effects.forEach((e) => apply(g, e))
       }
       const next = following(g, scenes)
@@ -95,7 +104,7 @@ for (let i = 0; i < 9000; i++) {
     }
   }
   if (plans[i]) assert.equal(ending(g), targets[i], JSON.stringify(g.flags))
-  paths.add(ending(g))
+  if (g.flags.journey) paths.add(ending(g))
   min = Math.min(min, total)
   max = Math.max(max, total)
 }

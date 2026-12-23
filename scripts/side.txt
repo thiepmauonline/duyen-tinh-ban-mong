@@ -81,3 +81,15 @@
 * 16 8 trip Ảnh mẹ và dì Súa đứng ở bến xe tới trước cả tin nhắn báo đã lên đường. Cả hai cùng mặc áo mới. Bố tôi được phân công tưới rau và không được gọi hỏi bao giờ về.
 * 4 N pendant Trong bức ảnh bố vừa gửi, sợi dây da ló ra khỏi cổ áo mẹ. Bố chụp đúng lúc bà đang cười, nhìn trẻ hơn cả ngày tôi còn bé.
 * 4 N earrings Mẹ gửi ảnh chụp một bên tai. Tôi phải gọi lại hỏi mới biết hôm nay là lần đầu bà đeo đôi khuyên mới đi chợ. Bà muốn tôi là người đầu tiên trông thấy.
+
+@4.4
+* 4 N bus Mẹ lôi từ sổ chi tiêu ra tờ báo đóng cửa xưởng. Mặt sau là hình bố vẽ hai người ngồi trên một chiếc va li. {busmemory}
+* 1 N vow Lù chỉ cho tôi đường chỉ bên hông quả pao. “Tay áo của cả hai đứa đấy. Mỗi năm ở nhà em khâu thêm một miếng.” {paomemory}
+* 13 N craft Chị Thu trải tấm lanh lên bàn. Chị đã nhuộm chàm, đun cho tan sáp rồi phơi khô. Giữa nền xanh, hàng nét nghiêng của tôi hiện lên trắng ngà. {waxmemory}
+* 12 N envelope Trong thư, mẹ vẽ cách nối hai đầu sợi lanh. Dưới hình vẽ chỉ có một dòng. “Hôm con đi, mẹ giận nên chưa kịp chỉ nốt. Bao giờ về, mẹ chờ con làm thử.” {inkmemory}
+@15.4
+* 4 N bus Trên vách bếp, bức vẽ hai người ngồi trên va li đã ngả vàng. Bố vừa vẽ thêm hai cặp kính. “Giờ đến lượt con phải đeo rồi.”
+* 1 N vow Lù tung quả pao cũ sang cho tôi. Lần này em khâu thêm một miếng vải bé xíu từ tay áo của bố. Ông đứng ở giữa, dang tay đòi đến lượt mình.
+* 12 N craft Tôi nhận ra hàng nét xiên của mình trên chiếc túi chị Thu mang đến buổi chiếu. “Chị cắt mãi mới tránh được chỗ này. Cắt mất thì còn gì để nhận ra em?”
+* 4 N envelope Tôi luồn lá thư vào túi áo chàm cũ. Bố đã khâu kín chỗ rách từ lâu. Tôi lần theo đường chỉ đều tăm tắp, chợt nhớ hôm ấy tay ông run thế nào.
+* 4 10 journey “Em vừa xem lại phim cũ. Mười năm rồi, có một điều em vẫn nhận ra ngay.” {luvoice}
