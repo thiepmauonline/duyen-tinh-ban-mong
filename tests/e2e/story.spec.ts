@@ -116,12 +116,12 @@ for (const [width, height] of [
       } else if (kind !== 'end') await button.evaluate((b) => (b as HTMLButtonElement).click())
       return kind
     }
-    for (let i = 0; i < 3; i++) expect(await readNext()).toBe('read')
+    for (let i = 0; i < 2; i++) expect(await readNext()).toBe('read')
     await expect(page.locator('.dialog > button')).toHaveCount(4)
     await expect(button('Tiếp theo')).toBeDisabled()
     await expect(button('Tự động')).toBeDisabled()
     expect(await readNext()).toBe('choose')
-    for (let i = 0; i < 3; i++) expect(await readNext()).toBe('read')
+    for (let i = 0; i < 2; i++) expect(await readNext()).toBe('read')
     expect(await readNext()).toBe('choose')
     await expect(talk).toContainText('nhóm lửa')
     await click('Điện thoại')
@@ -162,7 +162,7 @@ for (const [width, height] of [
             await page.getByLabel('Đọc lại chương').selectOption('0')
             await expect(page.locator('.journal')).toContainText('Con về ăn với bố mẹ')
             await click('Toàn văn')
-            await expect(page.locator('.journal')).toContainText('nền trời')
+            await expect(page.locator('.journal')).toContainText('cánh đào')
             await click('Đóng')
             await click('Điện thoại')
             await page.locator('section button').first().click()
@@ -198,19 +198,19 @@ test('Chạm hiện cả câu, chọn một lần và khôi phục ô lưu', asy
   const talk = page.locator('.talk')
   await click('Tiếp theo')
   await page.waitForTimeout(350)
-  await expect(talk).toContainText('nền trời')
-  for (let i = 0; i < 3; i++) {
+  await expect(talk).toContainText('cánh đào')
+  for (let i = 0; i < 2; i++) {
     await click('Tiếp theo')
     await page.waitForTimeout(190)
-    if (i !== 2) await talk.click()
+    if (i !== 1) await talk.click()
   }
   await click('Để con tự nói tối nay')
   await page.waitForTimeout(190)
   await talk.click()
-  for (let i = 0; i < 3; i++) {
+  for (let i = 0; i < 2; i++) {
     await talk.click()
     await page.waitForTimeout(190)
-    if (i !== 2) await talk.click()
+    if (i !== 1) await talk.click()
   }
   await page.getByRole('button', { name: /Con muốn đi vòng/ }).click()
   await expect(talk).toBeVisible()

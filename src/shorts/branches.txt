@@ -1,0 +1,332 @@
+# 0
+0 start 1p “{name}, khoan ném trả! Tớ khâu một thứ vào quả pao đấy.”|Giấu pao sau lưng~play|Hỏi có gì bên trong~open|Rủ chơi thêm một lượt~bet
+1 play 1p “Muốn giữ thì nói tớ nghe. Hai năm trước cậu hẹn ai ở cầu?”|Chỉ vào cậu~letter|Bắt cậu đoán~game
+1 open 2p “Một lá thư. Cậu có chắc muốn mở giữa hội không?”|Ra gốc đào đọc riêng~letter|Nhờ cậu đọc luôn~read
+1 bet 1p “Được. Ai bắt hụt phải kể một bí mật.”|Ném cao qua đầu~game|Cố tình để rơi~read
+2 letter 2p “Còn nhớ lần gửi nhầm thư cho tớ không?” {p} rút mảnh giấy gấp tư.|Tớ gửi đúng người đấy~wait|Sao cậu không đến?~bridge
+2 read 1p “Hết hội, gặp nhau ở cầu.” {p} đọc đúng nét chữ tôi từng viết.|Hỏi cậu đợi ở đâu~bridge|Thú nhận mình đã chờ~wait
+2 game 1n {p} bắt hụt. Thay lời thú nhận, cậu ấy giơ bức ảnh hai năm trước, một mình trên cầu mới.|Tớ ở cầu cũ mà~bridge|Cho xem ảnh mình đứng chờ~wait
+3 wait 2p “Tớ cũng đợi. Đến lúc người ta dỡ quầy cuối cùng.”|So lại vị trí hai cây cầu~wrong|Hỏi giờ còn muốn gặp không~now
+3 bridge 5p “Tớ đứng ngay chỗ này. Sao cậu lại đi tìm tớ phía bên kia đồi?”|Chỉ lối cầu cũ~wrong|Hẹn lại ngay bây giờ~now
+4 wrong 5p “Hai cây cầu, hai đứa ngốc. Giờ chỉ còn một cây thôi.”|Nắm bàn tay đang chìa ra~close|Đi song song thôi~far|Xin viết lại lời hẹn~note
+4 now 5p “Có. Nhưng mai tớ lại xuống phố. Cậu sợ phải đợi nữa không?”|Tớ muốn đi cùng~close|Tớ sợ thật~far|Hẹn một ngày cụ thể~note
+5 close 5p “Nếu sáng mai tớ chừa một ghế cạnh cửa sổ thì sao?”|Ghi số xe vào thư~paper|Xin thêm thời gian~slow
+5 far 2p “Mỗi tuần một lá thư được không? Lần này tớ ghi đủ địa chỉ.”|Viết thử lá đầu tiên~slow|Xin tờ giấy cũ~paper
+5 note 12p “Tờ giấy này còn chỗ. Cậu muốn ghi gì?”|Vẽ lại đường đi~paper|Ghi ngày hội năm tới~slow
+6 paper 12p “Viết thêm một dòng đi, {name}.”|Ghi số điện thoại~bus|Vẽ sơ đồ hai đầu cầu~meet|Để cậu viết trước~quiet
+6 slow 2p “Nếu thư đến muộn thì lần sau mình tìm nhau ở đâu?”|Dưới gốc đào hôm nay~quiet|Ngay bến xe~bus
+7 bus 6p “Ngày mai mình lên xe với tư cách gì?”|Một đôi nhé~0|Tìm hiểu từ từ~1|Tớ ở lại, giữ kỷ niệm thôi~2
+7 meet 5p “Có hai trái tim mỗi đầu cầu. Mai mình đứng bên nào?”|Cùng đi chuyến xe sớm~0|Viết thư hẹn sau~1|Dừng ở đêm nay~2|Mỗi đứa đi từ một đầu~3
+7 quiet 2p “Còn quả pao này, tớ nên giữ đến bao giờ?”|Đến lá thư đầu tiên~1|Ném trả tớ lần cuối~2
+# 1
+0 start 13n Qua kính mờ, người mặc áo chàm đang hôn ai đó giống hệt {p}, người yêu tôi. Tôi chỉ chắc một nửa.|Gọi cho {p}~phone|Đứng lại nhìn kỹ~glass|Nhắn hỏi {q} trong quán~friend
+1 phone 13p “Sao cậu thở dốc thế? Mình vừa tan ca.”|Nói mình đang ghen~tell|Hỏi xem cậu ở đâu~check
+1 glass 13n Người ấy cầm chiếc ô đỏ tôi từng tặng {p}. Một chiếc xe chắn ngang tầm mắt.|Vào quán~umbrella|Gọi hỏi người yêu~tell
+1 friend 3q “Đừng vội kết luận. Tớ cũng nhìn nhầm lúc mới vào.”|Hỏi về ô đỏ~umbrella|Nhờ gọi {p} đến~check
+2 tell 13p “Cậu tưởng mình hôn người khác sao? Mình đến ngay.”|Nhận là mình sợ mất cậu~honest|Hẹn đối mặt trong quán~proof
+2 check 3p “Mình ở đầu dốc. Cậu cần mình chứng minh à?”|Xin lỗi vì dò xét~honest|Muốn thấy tận mắt~proof
+2 umbrella 3q “Người đó lạ mà. Tớ thấy {p} cho mượn ô lúc mưa.”|Tự nói chuyện với {p}~honest|Đợi người kia quay lại~proof
+3 honest 3p “Người mặc áo chàm kia là khách ở xưởng. Mình cho mượn ô. Cậu tin không?”|Tin. Tớ xin lỗi~trust|Tớ vẫn còn sợ~fear
+3 proof 3n Người lạ quay lại trả ô, bế theo em bé. {p} đứng bên tôi, mắt đỏ hoe.|Thú nhận mình đã nghi oan~fear|Hỏi sao cho mượn quà mình tặng~hurt
+4 trust 3p “Cảm ơn vì đã nói thẳng. Nhưng điều gì khiến cậu sợ đến vậy?”|Kể chuyện từng bị phản bội~tea|Xin ngồi yên cạnh nhau~walk
+4 fear 13p “Mình cũng từng bị lừa. Mình sợ mỗi ngày phải chứng minh mình vô tội.”|Hỏi cậu có muốn nghỉ một lát~rest|Rủ cùng trú mưa~walk
+4 hurt 13p “Trời mưa, họ bế con nhỏ. Điều làm mình buồn là cậu đã tra hỏi mình.”|Xin lỗi vì quá lời~walk|Đề nghị đi riêng một đoạn~rest
+5 tea 3p “Lần đầu gặp nhau cũng mưa thế này. Mình ngồi đúng bàn kia.”|Gọi hai cốc trà như cũ~reset|Hẹn một tín hiệu khi ghen~signal
+5 walk 13p “Ô nhỏ lắm. Cậu còn muốn đi chung chứ?”|Bước lại gần~signal|Để cậu về trước~alone
+5 rest 5p “Mình ngồi đây một lát. Lúc nãy mình đã nghĩ đến chia tay.”|Xin nói hết một lần~alone|Hỏi còn cách nào khác~signal
+6 reset 3p “Nếu được gặp lại lần đầu, cậu sẽ làm gì?”|Đưa tay chào như hai người lạ~new|Kể thẳng nỗi sợ~talk
+6 signal 13p “Khi thấy bất an, gửi mình hình chiếc ô nhé?”|Gửi thử ngay~talk|Tớ cần bình tâm đã~pause
+6 alone 5n Mưa đã tạnh. Tôi vẫn cầm chiếc chìa khóa phòng của {p}.|Quay lại hỏi cậu còn muốn tiếp tục không~pause|Gọi nói mình muốn thay đổi~talk
+7 new 3p “Chào cậu. Chỗ này có ai ngồi chưa?”|Xin lỗi và hẹn lại từ đầu~3|Ngồi xuống, hứa sẽ hỏi trước~0
+7 talk 13p “Nếu lần tới cậu cũng chỉ chắc một nửa?”|Mình sẽ hỏi cậu trước~0|Mình cần một chút thời gian~1
+7 pause 5p “Cậu muốn mình đợi hay muốn trả lại chìa khóa?”|Đợi mình đi dạo một vòng~1|Mình dừng lại thôi~2
+# 2
+0 start 1p Người yêu tôi, {q}, vừa về trước. {p} hỏi “Nếu cậu độc thân, tớ có cơ hội không?”|Thú nhận có rung động~spark|Nhắc rằng mình đang yêu~stop|Hỏi từ bao giờ~when
+1 spark 1p “Tớ đã mong cậu nói thế. Qua đồi đào với tớ một lát nhé?”|Đi cùng~ask|Dừng ở đây~friend
+1 stop 1p “Xin lỗi. Tớ có nên tránh gặp cậu ở chợ không?”|Vẫn có thể làm bạn~friend|Tớ muốn giữ khoảng cách~away
+1 when 1p “Từ phiên chợ đầu tiên. Còn cậu?”|Tớ cũng từng nghĩ đến hai đứa~ask|Tớ chỉ xem cậu là bạn~friend
+2 ask 2p “Tớ muốn hôn cậu. Cậu có muốn không?”|Có. Cùng nghiêng lại gần~kiss|Không. Mình dừng ở đây~home
+2 friend 1p “Tớ sẽ không nhắc lại. Giúp tớ dọn nốt quầy nhé?”|Dọn cùng rồi về~market|Xin phép về trước~home
+2 away 1n Tôi lùi lại. {p} gật đầu rồi rời đi. Xe của {q} vừa quay về.|Ra đón ngay~home|Ngồi đợi bên quầy~market
+3 kiss 2n Môi vừa chạm nhau, tôi nghe tiếng chìa khóa rơi. {q} đứng dưới gốc đào.|Đến bên {q}~seen|Để {q} có khoảng riêng~gone
+3 market 1q “Mình quay lại lấy chìa khóa. Sao trông cậu buồn thế?”|Kể về lời tỏ tình~clear|Xin nói lúc về~late
+3 home 0q “Cậu về sớm thế? Mình tưởng cậu còn giúp dọn chợ.”|Kể ngay chuyện vừa xảy ra~clear|Rủ ra suối nói chuyện~late
+4 seen 2q “Mình thấy nụ hôn ấy rồi. Còn điều gì mình chưa biết?”|Thú nhận đã rung động~wound|Xin lỗi và lắng nghe~pain
+4 gone 12q “Đừng đến nhà. Mình cứ thấy lại cảnh hai người hôn nhau.”|Nhắn xin lỗi, không ép gặp~pain|Kể rõ tình cảm của mình~wound
+4 clear 0q “Cảm ơn cậu đã dừng lại. Nhưng cậu có muốn ở bên mình nữa không?”|Có, tớ vẫn chọn cậu~us|Tớ chưa biết~doubt
+4 late 5q “Cậu nói đã từ chối. Vậy điều gì làm cậu khó nói thế?”|Tớ sợ cậu buồn~us|Tớ cũng bối rối vì lời ấy~doubt
+5 wound 12q “Nếu mình không quay lại, cậu có tự kể không?”|Có. Tớ đã sai~reckon|Tớ không dám chắc~split
+5 pain 12q “Cho mình một tuần. Đừng hứa thay mình rằng mọi thứ sẽ ổn.”|Đợi đến ngày hẹn~reckon|Chấp nhận nếu phải xa nhau~split
+5 us 5q “Tớ tin cậu. Chỉ là lâu rồi mình chẳng còn đi chợ cùng nhau.”|Hẹn cùng đi lần tới~date|Hỏi điều cậu nhớ nhất~time
+5 doubt 5q “Đừng ở lại chỉ vì áy náy.”|Xin thời gian nghĩ~time|Thừa nhận mình muốn tự do~space
+6 reckon 5q “Mình sẵn lòng nghe. Nhưng cậu có chịu được câu trả lời của mình không?”|Có, tớ sẽ nghe hết~truth|Tớ chưa đủ can đảm~loss
+6 split 5n {q} hẹn tôi ra suối trả mũ. Chiếc quai đứt đã được khâu lại.|Xin nói hết trước khi về~truth|Đặt mũ xuống~loss
+6 date 1q “Phiên sau đi với mình nhé? Hay cậu cần thêm thời gian?”|Đề nghị bắt đầu lại chậm thôi~choice|Xin một khoảng riêng~break
+6 time 5q “Mình nhớ những sáng cùng dọn hàng. Cậu còn nhớ không?”|Muốn cùng thử lại~choice|Nhớ nhưng vẫn muốn xa một thời gian~break
+6 space 5n Chúng tôi chia lại đồ. Hai chiếc mũ vẫn đặt cạnh nhau.|Trả mũ~break|Xin ngồi lại bàn về hai đứa~choice
+7 truth 5q “Cậu mong điều gì sau chuyện tối ấy?”|Xin cơ hội gây dựng lại niềm tin~0|Kết thúc trước khi yêu ai khác~1|Tạm xa nhau~2|Kể hết và chấp nhận lời từ chối~3
+7 loss 5q “Mình chưa thể tha thứ. Cậu có muốn đợi không?”|Tôn trọng quyết định của cậu~3|Để cả hai bước tiếp~1
+7 choice 5q “Phiên chợ tới, mình gặp nhau thế nào?”|Xin hẹn lại từ đầu~0|Dừng mối tình này~1|Tạm xa một mùa~2
+7 break 5q “Mình tạm nghỉ hay chào nhau lần cuối?”|Chỉ tạm nghỉ thôi~2|Chào nhau ở đây~1
+# 3
+0 start 6p Ba năm yêu xa. Tôi vừa xuống xe thì {p} nhắn “Đừng về bất ngờ, {name}.”|Gọi ngay~call|Tìm ở quán cũ~cafe|Hỏi người đang kéo va li~case
+1 call 6p “Mình vừa mua vé lên phố sống với cậu. Cậu đang ở đâu?”|Thú nhận đã trả phòng~rent|Ra cổng đón cậu~gate
+1 cafe 3n Ảnh đôi trên tường biến mất. Chủ quán đưa tôi chìa khóa gian bếp.|Hỏi ai gửi~key|Ra bến tìm {p}~gate
+1 case 6q “Hai va li này của {p}. Cậu ấy bảo tớ giữ kín đến lúc lên xe.”|Xin gặp {p} ngay~gate|Kể mình đã nghỉ việc~rent
+2 rent 6p “Cậu nghỉ việc để về bản? Mình cũng vừa bàn giao xong.”|Nói về tiền dành dụm~cost|Hỏi cậu muốn sống ở đâu~dream
+2 gate 6p “Tớ mua vé một chiều rồi. Sao cậu cũng mang hết đồ về?”|Kể mình định ở lại bản~dream|Tính lại tiền thuê phòng~cost
+2 key 3p “Cô chủ muốn cho thuê nửa quán. Mình định từ chối để lên phố với cậu.”|Xin xem bếp~kitchen|Cho xem giấy nghỉ việc~cost
+3 cost 6n Đủ tiền thuê phòng một tháng trên phố hoặc ở bản đến mùa đào.|Tìm việc ngay tại bản~job|Gọi lại chỗ làm cũ~city
+3 dream 6p “Mình nhớ bữa sáng cùng nhau hơn nhớ phố. Còn cậu?”|Tớ muốn mở quán như ngày xưa~cook|Tớ vẫn thích nghề trên phố~city
+3 kitchen 3n Trên kệ là ảnh hai đứa nấu bữa sáng đầu tiên. Bên dưới có bảng giá thuê.|Rủ cậu cùng bán cháo~cook|Xem việc ở hợp tác xã~job
+4 job 0p “Hợp tác xã cần hai người, nhưng lương ít hơn một nửa.”|Thử tính chi phí ở bản~local|Xem còn vé lên phố không~seat
+4 city 6p “Xưởng cũ nhận lại cậu. Mình thì chưa có việc ở đó.”|Cùng hỏi phòng trọ~seat|Đề nghị mỗi người thử việc riêng~apart
+4 cook 3p “Cô chủ sắp nghỉ bán cháo ở bến. Hay mình thuê lại nửa quán?”|Hỏi thuê nửa quán~stall|Sợ rủi ro quá~local
+5 local 0p “Nếu ở lại, mình sẽ phải bỏ chuyến xe hôm nay.”|Đề nghị đổi vé~village|Giữ vé cho cậu~part
+5 seat 6n Xe còn một chỗ cạnh {p}. Xưởng hẹn tôi sáng mai.|Hỏi cậu có muốn đi cùng~town|Để cậu tự chọn~part
+5 apart 6p “Thêm ba tháng xa nhau nữa, cậu chịu được chứ?”|Lập lịch gặp nhau~part|Tìm thêm một vé~town
+5 stall 3p “Cô cho thử bán một tuần. Nhưng ai dậy từ bốn giờ?”|Tớ nhóm bếp, cậu đón khách~shop|Cùng cân nhắc việc ở bản~village
+6 village 0p “Hai suất ở hợp tác xã vẫn còn. Cậu muốn nộp mấy đơn?”|Cả hai~stay|Một thôi, đừng bỏ ước mơ~separate
+6 town 6p “Một vé cuối. Mình lên cùng nhau chứ?”|Bàn lại chuyện thuê phòng~go|Xin hoãn ba tháng~separate
+6 part 6p “Cậu chọn ở đâu nếu không phải lo cho mình?”|Tớ vẫn muốn về bản~stay|Tớ nhớ phố~go
+6 shop 3p “Treo lại ảnh hai đứa ở bếp hay mang về?”|Treo cạnh thực đơn~breakfast|Mang về nhà~stay
+7 stay 0p “Thử sống ở bản cùng nhau nhé?”|Ừ, cùng xin việc~0|Để mỗi người thử sức riêng~2
+7 go 6p “Xe sắp chạy rồi, cậu lên chứ?”|Cùng lên phố~1|Hẹn gặp sau ba tháng~2
+7 separate 6p “Nếu đổi ý, mình còn kịp về bản.”|Giữ dự định riêng~2|Ở lại bản cùng nhau~0
+7 breakfast 3p “Chốt tiền thuê hay nộp đơn xin việc?”|Mở quầy ăn sáng~3|Chọn việc ổn định ở bản~0
+# 4
+0 start 8p “Còn nhớ lời hứa năm hai mươi không?” Người cũ đưa tôi máy ảnh ngay trong ngày cưới.|Nhận chụp ảnh~shoot|Xin được làm khách thôi~guest|Hỏi người sắp cưới có biết không~ask
+1 shoot 8n Trong máy còn tấm hình cuối của hai đứa. Tay áo tôi có một dòng chữ.|Phóng to xem~past|Chuyển sang chụp lễ cưới~pair
+1 guest 8p “Được. Mình đã nhờ thợ rồi. Nhưng có tấm ảnh này muốn trả cậu.”|Nhận ảnh~past|Xin ngồi với bạn cũ~table
+1 ask 8q “Chính tớ nhờ cậu ấy hỏi đấy. Chỉ cậu mới biết cách làm người này cười.”|Nhận máy~pair|Giới thiệu bạn chụp thay~table
+2 past 8n “Tớ sẽ chụp ảnh cưới cho cậu.” Tôi từng nghĩ người đứng cạnh {p} sẽ là mình.|Cất riêng tấm ảnh~heart|Xin chụp cho hai người một tấm~pairing
+2 pair 8q “Cứ thấy ống kính là {p} lại nghiêm mặt. Cậu có bí quyết gì không?”|Nhắc lần ngã xuống ruộng~pairing|Để hai người tự nói chuyện~quiet
+2 table 8n Bạn bè để dành ghế cho tôi cạnh cửa. Từ đây nhìn rõ hai người trao nhẫn.|Ra ngoài hít thở~outside|Nâng cốc cùng nhóm~group
+3 heart 2p “Ngày ấy cậu có từng nghĩ mình sẽ cưới nhau?”|Từng. Nhưng là chuyện đã qua~promise|Tớ muốn giữ câu trả lời~alone
+3 pairing 8n Tấm đầu hơi rung. Tấm thứ hai vừa lúc {p} nhìn người bên cạnh mà cười.|In ngay tấm thứ hai~print|Xin cả nhóm vào hình~party
+3 quiet 8n {q} sửa cổ áo cho {p}. Một nụ cười tôi chưa từng thấy hiện ra trong kính ngắm.|Bấm máy~print|Nhờ bạn chụp tiếp~alone
+3 outside 2p “Cậu muốn mình gọi bạn ra ngồi cùng không?”|Muốn gặp cả nhóm~party|Muốn yên một mình~alone
+3 group 8q “Lại đây chụp chung đi. Tớ để máy hẹn giờ rồi.”|Đứng giữa bạn bè~party|Đứng ngoài khung hình~alone
+4 promise 2n Mặt sau ảnh cũ còn chỗ trống. Tôi mượn được một cây bút.|Viết điều chưa nói~ink|Để ảnh vào túi~leave
+4 print 8q “Tụi mình muốn giữ tấm này trên bàn cưới. Cậu đồng ý chứ?”|Tặng luôn bản in~gift|Xin gửi bản đẹp hơn sau~leave
+4 party 8n Một người nhắc lần tôi ngã xuống ruộng. Cả bàn cười, tôi cũng cười được.|Hẹn hội xuân tới~again|Xin về trước~leave
+4 alone 2n Từ ngoài sân, tôi nghe bạn gọi mình vào ăn. Đĩa bánh vẫn để phần tôi.|Quay lại cùng bạn~again|Nhắn xin về~leave
+5 ink 12n Tôi viết được hai chữ “Đã từng” thì bút hết mực.|Mượn bút khác~letter|Khép sổ ảnh~bye
+5 gift 8p “Cảm ơn cậu. Lần sau đến bản cho mình mời cơm nhé?”|Hẹn đi cùng cả nhóm~invite|Chắc tớ cần thời gian~bye
+5 again 8q “Năm sau tụi mình có được đến buổi họp nhóm không?”|Rủ cả hai~invite|Hẹn trả lời sau~bye
+5 leave 12p “Mình có thể nhắn cho cậu sau hôm nay không?”|Đề nghị chỉ gặp khi đông người~invite|Xin tạm xa nhau~bye
+6 letter 12n Tôi có muốn đọc lại lời hứa một lần cuối?|Lật mặt sau tấm ảnh~note|Cất đi rồi ra về~distance
+6 invite 8n Tấm ảnh nhóm vừa được gửi vào điện thoại. {p} nhắn cảm ơn.|Xin chụp thêm tấm ảnh cưới~friends|Tắt thông báo một lúc~distance
+6 bye 12n Tiệc tan. Hai người đứng cạnh cổng, chờ chào tôi.|Xin chụp hai người một tấm~friends|Nhắn sau khi về nhà~distance
+7 note 12n Tấm hình đặt cạnh ngăn kéo. Tôi còn nợ mình một câu thật lòng.|Viết nốt rồi cất riêng~3|Để trống, xin ngừng liên lạc~1
+7 friends 8p “Cảm ơn cậu đã chụp giúp. Hẹn gặp lại nhé?”|Hẹn cả nhóm mùa xuân tới~2|Chúc phúc và gửi tặng tấm ảnh~0
+7 distance 12n Tôi muốn giữ khoảng cách đến bao giờ?|Xin đừng liên lạc một thời gian~1|Đến buổi gặp cả nhóm~2
+# 5
+0 start 12n Máy tôi hết pin. Lúc 00:03, {p} nhận ảnh chụp tin “Nhớ cậu quá” từ số của tôi.|Xem kỹ ảnh~photo|Hỏi {p} đang nghĩ gì~talk|Gọi người gửi ảnh~ring
+1 photo 12n Góc ảnh có ngày tháng ba năm trước và hai chữ “xe đêm”.|Tìm lại vé xe~bus|Hỏi {q} đi cùng hôm ấy~borrow
+1 talk 12p “Mai mình đi đặt nhẫn. Có điều gì cậu còn giấu không?”|Kể chuyện từng cho mượn máy~borrow|Hỏi vì sao cậu khóc~miss
+1 ring 12q “Xin lỗi. Tớ chuyển nhầm ảnh chụp tin ngày xưa. Cho tớ nói với {p} nhé?”|Bật loa khi cả hai đồng ý~borrow|Nhờ gửi đủ ngày tháng~bus
+2 bus 7n Tôi nhận ra ghế số 12. Đêm ấy {q} mượn máy tôi nhắn cho người yêu cũ.|Nhờ {q} xác nhận~explain|Cho {p} xem vé và kể lại~memory
+2 borrow 12q “Tin ấy tớ gửi từ máy cậu trên xe đêm. Tớ tìm lại vì hôm nay vừa chia tay.”|Hỏi có cần người nghe không~friend|Nhờ giải thích với {p}~explain
+2 miss 12p “Tớ nhận ra ngày trên ảnh rồi. Tớ chỉ ghen vì chưa từng được cậu nhắn nhớ như thế.”|Nói mình cũng nhớ~feel|Mở hộp thư nháp~unsent
+3 feel 12p “Cậu nhớ mình lúc nào nhất?”|Lúc đi xe một mình~voice|Những đêm viết tin rồi xóa~draft
+3 unsent 12n Tên {p} đứng đầu danh sách. Tôi đặt ngón tay lên màn hình.|Đọc cho cậu nghe~voice|Đưa cậu xem~draft
+3 explain 12p “{q} kể hết rồi. Nhưng mình ước có lần cậu viết như thế cho mình.”|Thử nói ngay~voice|Thú nhận hay viết rồi xóa~draft
+3 memory 12p “Hôm ấy cậu về thăm mình. Ba năm rồi, sao mình vẫn phải đoán cậu nghĩ gì?”|Mở những tin chưa gửi~draft|Hỏi điều cậu cần nghe~voice
+3 friend 12q “Cảm ơn cậu. Tớ giải thích với {p} rồi. Đừng như tớ, đến lúc chia tay mới dám nói nhớ.”|Đặt máy xuống cạnh {p}~voice|Tìm lá thư cũ~draft
+4 voice 12p “Mình nghe đây. Cậu muốn nói gì trước khi đi đặt nhẫn?”|Tớ muốn cưới cậu~ready|Tớ sợ mình chưa sẵn sàng~wait
+4 draft 12n Trong máy là mười bảy lời nhớ thương tôi chưa từng gửi.|Chép một câu ra giấy~write|Đọc cho {p} nghe~ready
+5 ready 4p “Cậu cầu hôn vì muốn hay vì sợ mình giận?”|Kể lúc đã chọn nhẫn~yes|Xin một tháng suy nghĩ~month
+5 wait 4p “Mình có thể hoãn. Cậu sợ điều gì nhất?”|Sợ mất cậu~month|Sợ phải hứa quá sớm~cancel
+5 write 4n {p} ngồi xuống cạnh tôi và đẩy sang một tờ giấy trắng.|Viết câu hỏi quan trọng nhất~letter|Thú nhận mình còn do dự~month
+6 yes 4p “Mai mình vẫn đến tiệm chứ?”|Cùng chọn ngày khắc~ring|Muốn hỏi lại lúc tỉnh táo~delay
+6 month 4p “Nếu có thêm một tháng, cậu muốn thay đổi gì?”|Tập nói điều mình nghĩ~delay|Quyết định chuyện cưới sau~stop
+6 cancel 4n Tiệm nhắn xác nhận giờ. Tôi nhìn bàn tay đang chờ bên cạnh.|Đề nghị hủy hẹn~stop|Xin lùi lịch~delay
+6 letter 4n Tôi viết “Cậu có muốn cùng tớ già đi không?” rồi ký tên.|Đưa cả tờ giấy~paper|Đọc thành tiếng~ring
+7 ring 4p “Mình muốn. Còn cậu?”|Cùng đi đặt nhẫn~0|Đợi thêm một tháng~1
+7 delay 4p “Mình dời lịch hay bỏ hẳn ngày hẹn?”|Dời một tháng~1|Hủy hẹn, khi nào sẵn sàng sẽ tính~2
+7 stop 4n Tôi muốn nói gì với tiệm nhẫn?|Xin hủy lịch~2|Xin hẹn lại tháng tới~1
+7 paper 4p “Để mình viết câu trả lời nhé?”|Đưa bút cho cậu~3|Xin nghe rồi cùng đi đặt nhẫn~0
+# 6
+0 start 11n Áo chàm {p} may cho tôi lại thêu tên {q}. Trong túi còn mẩu giấy “Đừng để {name} biết.”|Hỏi người may~sew|Đem trả {q}~give|Thử áo trước~try
+1 sew 11p “Cậu thấy tên rồi à? Mở ngăn tủ bên trái giúp tớ.”|Mở tủ~rack|Hỏi có phải quà cho {q}~jealous
+1 give 13q “Ơ, tớ đang mặc áo tên cậu đây. Đổi lại chứ?”|Đổi áo~swap|Hỏi về mảnh giấy~secret
+1 try 11n Tay áo dài quá một gang. Ngoài hiên, {q} đang xắn tay chiếc áo ngắn cũn.|Ra so hai chiếc~swap|Vào tìm áo đúng cỡ~rack
+2 rack 11n Cả nhóm đặt áo chụp ảnh. Duy nhất chiếc mang tên tôi còn một đường khâu dở.|Tìm kim chỉ~needle|Hỏi sao áo tớ làm cuối~shy
+2 jealous 11p “Cả lớp đều có. Sao lúc nhắc tên {q} cậu buồn thế?”|Vì tớ ghen~shy|Vì tớ tưởng cậu quên áo tớ~needle
+2 swap 13q “Vừa rồi. Riêng áo cậu có túi nhỏ bên trong đấy.”|Xem trong túi~photo|Nhờ khâu lại đường viền~needle
+2 secret 13q “Tớ chỉ biết {p} giữ tấm ảnh hồi học nghề trong túi áo cậu.”|Xin xem ảnh~photo|Hỏi thẳng {p}~shy
+3 needle 11p “Tớ tháo ra ba lần rồi. Cứ đến chỗ thêu tên cậu là run.”|Hỏi cậu thích mình à~say|Xin được tự khâu~seam
+3 shy 11p “Tớ đã định tỏ tình sau buổi chụp. Cậu muốn nghe luôn không?”|Muốn nghe lúc chỉ có hai đứa~say|Tớ vẫn thấy ngại~group
+3 photo 2n Mặt sau ảnh là nét chữ của {p}. “Đừng để {name} biết trước khi mình tỏ tình.”|Cầm ảnh đi tìm {p}~say|Giữ kín đến khi chụp xong~group
+4 say 2p “Tớ thích cậu từ buổi học đầu tiên. Cậu đừng trả lời chỉ vì ngại nhé.”|Tớ cũng thích cậu~pair|Cho tớ nghĩ đã~wait
+4 seam 11p “Cậu thích chỉ trắng hay xanh? Để tớ xỏ kim.”|Trắng, tớ muốn thêu một hình~heart|Xanh như cả lớp~wait
+4 group 2q “Mọi người xếp hàng rồi. Cậu đứng cạnh ai?”|Đứng cạnh {p}~pair|Đứng cùng nhóm bạn~wait
+5 pair 2p “Chụp riêng một tấm được không?”|Được, tớ cũng muốn~two|Đợi cả nhóm về nhé~late
+5 wait 2p “Tớ có thể giữ chỗ cạnh cậu cho lần sau không?”|Hẹn gặp cuối tuần~late|Mình chụp cả lớp thôi~class
+5 heart 11n Tôi khâu được nửa trái tim. {p} đứng ngoài cửa đợi.|Mời vào xem~stitch|Tháo ra, hẹn khâu tiếp~late
+6 two 2p “Máy hẹn giờ rồi. Cho tớ nắm tay cậu nhé?”|Đưa tay ra~love|Để buổi hẹn đầu tiên nhé~friends
+6 late 2p “Cuối tuần cậu muốn gặp riêng hay gọi cả lớp?”|Gặp riêng~love|Chưa chắc, để tớ nghĩ~friends
+6 class 2n Ảnh đã rửa xong. {p} để phần tôi hai bản.|Rủ đi treo ảnh~friends|Xin chụp riêng lần khác~love
+6 stitch 11p “Còn nửa bên kia, cậu có muốn tớ khâu cùng không?”|Đưa kim cho cậu~thread|Để tớ tự nói~love
+7 love 2p “Vậy từ hôm nay, mình là gì của nhau?”|Một đôi, nếu cậu đồng ý~0|Hẹn một buổi trước đã~1
+7 friends 2p “Cậu muốn tớ đợi không?”|Thử hẹn cuối tuần~1|Tớ chỉ muốn làm bạn~2
+7 thread 11n Đường chỉ trắng còn vừa đủ một vòng nhỏ.|Khâu nốt trái tim trả lời cậu~3|Ướm áo rồi hẹn cuối tuần~1
+# 7
+0 start 20n Tôi lỡ nhận hai lời hẹn lúc tám giờ. {p} rủ ngắm hoa mận. {q} mời xem phim.|Gọi {p} trước~plum|Gọi {q} trước~movie|Nhắn thật cho cả hai~both
+1 plum 20p “Cậu đang trên đường tới vườn chưa?”|Kể về vé xem phim~garden|Xin hủy hẹn hôm nay~cancelP
+1 movie 23q “Tớ mua ghế đôi rồi. Cậu ăn bỏng không?”|Thú nhận trùng lịch~ticket|Xin lỗi và trả vé~cancelQ
+1 both 20n Cả hai gửi ảnh từ cùng một chỗ. Rạp ngoài trời nằm giữa vườn mận.|Xin đến nói chuyện~arrive|Xin phép không đến~skip
+2 arrive 23q “Tụi tớ đều biết rồi. Cậu muốn gặp ai trước?”|Gặp cả hai~meet|Xin lỗi và chỉ gặp {q}~onlyQ
+2 skip 12p “Tớ hiểu. Nhưng đừng vì ngại mà tránh cả hai nhé.”|Đề nghị vẫn gặp ở rạp~meet|Hẹn hôm khác~alone
+2 garden 20p “Phim chiếu ngay ở vườn mà. Cậu định chạy qua chạy lại à?”|Xin gặp cả hai~meet|Hủy hẹn với {q} trước khi đến~onlyP
+2 ticket 23q “{p} cũng đứng trước rạp đây. Cậu muốn tụi tớ đợi không?”|Có, tớ sẽ giải thích~meet|Xin nói với {p} để trả lời rõ~onlyQ
+2 cancelP 20p “Tớ buồn đấy. Tối nay tớ sẽ đi cùng bạn khác.”|Kể hết với {q}~onlyQ|Ở nhà, xin lỗi cả hai~alone
+2 cancelQ 23q “Tớ chuyển vé cho bạn rồi. Cảm ơn cậu báo sớm.”|Nói rõ với {p}~onlyP|Hủy cả hai cuộc hẹn~alone
+3 onlyP 20p “Cậu đến vì thật sự thích tớ hay vì ngại từ chối?”|Tớ muốn gặp riêng cậu~blossom|Tớ cần nghĩ thêm~solo
+3 onlyQ 23q “Nếu không có chiếc vé này, cậu có còn muốn gặp tớ không?”|Có. Tớ thích cậu~seat|Tớ chưa rõ nữa~solo
+3 meet 23n Hai người ngồi cách nhau một ghế. Nhạc phim sắp nổi lên.|Xin nói riêng với {p}~blossom|Xin nói riêng với {q}~seat|Xin lỗi và ngồi hàng sau~club
+3 alone 12n Tôi nhắn xin lỗi. Trong nhóm bản, rạp đang tìm người phụ chiếu phim cuối tuần.|Đăng ký phụ rạp~club|Tắt máy suy nghĩ~solo
+4 blossom 20p “Tớ không muốn là người được chọn vì cậu sợ mất lòng.”|Nói lý do tớ thích cậu~pdate|Xin hẹn sau khi bình tâm~pause
+4 seat 23q “Tớ thích cậu. Nhưng tớ không muốn phải tranh một chỗ.”|Đề nghị một buổi hẹn khác~qdate|Xin thời gian nghĩ~pause
+4 club 23q “Rạp thiếu người. Có muốn giúp bọn tớ treo lại màn không?”|Giúp với tư cách bạn bè~work|Xin về trước~pause
+4 solo 12n Tôi cứ nhìn hai lời mời cũ. Điều tôi nhớ nhất là cảm giác được chờ đợi.|Thú nhận mình chưa muốn yêu~pause|Hỏi nhóm phụ rạp còn thiếu ai~work
+5 pdate 20p “Cậu đã nói rõ với {q} chưa?”|Nhắn xác nhận lại~pclear|Chưa muốn hứa gì~free
+5 qdate 23q “Lần sau chính cậu sẽ mua vé chứ?”|Chọn suất chiếu hôm khác~qclear|Chưa nên đặt vội~free
+5 work 23n Sau buổi chiếu, chủ rạp đưa tôi chùm chìa khóa dự phòng.|Rủ nhóm làm lịch chiếu~team|Xin trả sau cuối tuần~free
+5 pause 12n Tôi viết lời xin lỗi riêng cho từng người. Còn một ô trống trên lịch cuối tuần.|Để trống~free|Dành cho nhóm chiếu phim~team
+6 pclear 20p “Lần sau chỉ có hai đứa, cậu còn muốn đi không?”|Hỏi ngày cậu rảnh~pEnd|Tạm dừng hẹn hò~single
+6 qclear 23q “Tớ sợ đến lúc đó lại phải ngồi đợi.”|Đề nghị cùng chọn giờ~qEnd|Xin lỗi vì làm cậu lo~single
+6 team 23n Nhóm chat đã có ba người. Mọi người hỏi ai sẽ giữ chìa khóa.|Tình nguyện giữ~clubEnd|Tớ chỉ giúp một buổi~single
+6 free 12n Tin cuối của nhóm là lời mời họp rạp. Tôi có muốn gặp cả hai nữa không?|Chỉ trong nhóm bạn~clubEnd|Muốn ở một mình~single
+7 pEnd 20n Hoa mận còn nở đến cuối tuần. Tôi mở lịch.|Xin hẹn riêng {p}~0|Xin lỗi và dừng lại~2
+7 qEnd 23n Hai ghế cạnh nhau ở suất sau vẫn còn trống.|Mời {q} xem cùng~1|Thôi không hẹn ai~2
+7 clubEnd 23n Tôi nên làm gì với lịch chiếu tháng tới?|Lập câu lạc bộ phim~3|Trả chìa khóa, xin rút~2
+7 single 12n Sáng hôm sau, cả hai đồng ý tạm làm bạn. Nhóm rạp vẫn đợi tôi trả lời.|Ở một mình một thời gian~2|Chỉ gặp trong câu lạc bộ phim~3
+# 8
+0 start 0p Sau ba mùa đào, {p} đứng ngoài cổng. “Cho mình xin lại cuốn sổ xanh.”|Mời cậu vào~come|Bảo chờ ngoài cổng~gate|Hỏi sao giờ mới tìm~why
+1 come 12p “Cậu còn giữ cả nửa chiếc khăn bọc sổ à?”|Hỏi về nửa còn lại~scarf|Đưa lại sổ chưa mở~closed
+1 gate 0n Tôi thấy phong bì đề tên mình kẹp ngoài sổ. Tem đã ngả vàng.|Hỏi có được đọc không~letter|Trả nguyên cả hai~closed
+1 why 0p “Mình sắp học lại. Mọi bản vẽ hồi đó đều ở trong sổ.”|Hỏi về kỳ thi năm ấy~letter|Xin xem bản vẽ~drawing
+2 scarf 12p “Mình mang theo suốt. Cả ngày đỗ trường nghề, mình tìm cậu để khoe.”|Hỏi vì sao không gọi~silence|Hỏi còn đi học không~class
+2 closed 0p “Cảm ơn vì đã giữ kín. Mình có thể kể chuyện hôm chia tay không?”|Nghe một lần~silence|Hôm nay thôi nhé~leave
+2 letter 12p “Được. Giấy báo đỗ ở trong đấy. Lúc ấy mình sợ cậu sẽ bảo mình ở lại.”|Nói mình từng muốn đi cùng~silence|Hỏi giờ còn muốn học không~class
+2 drawing 12n Hai bàn học cạnh nhau, một bàn ghi tên tôi. Ở góc giấy là địa chỉ đầu bản.|Hỏi lớp còn nhận người không~class|Khép sổ trao lại~leave
+3 silence 2p “Mình chọn đi mà không hỏi cậu. Mình xin lỗi.”|Tha thứ nhưng chưa muốn yêu lại~peace|Nói mình vẫn còn thương~old|Tớ vẫn còn đau~space
+3 class 2p “Lớp buổi tối mở ngay đầu bản. Hồi ấy cậu cũng thích học vẽ mà.”|Đi xem cùng cậu~school|Tớ không muốn ôn chuyện cũ~space
+3 leave 0p “Mình chuyển về nhà đối diện rồi. Nếu gặp ngoài ngõ, mình có nên chào không?”|Cứ chào như hàng xóm~peace|Cho tớ thêm thời gian~space
+4 peace 0n Chiều sau, {p} gõ cổng trả chiếc khăn đã khâu liền hai nửa.|Nhận và mời trà~tea|Cảm ơn rồi khép cổng~rest
+4 old 2p “Mình còn thương cậu. Nhưng chẳng thể quay lại đúng năm ấy.”|Thử làm quen lại từ đầu~tea|Giữ lại điều đẹp nhất thôi~rest
+4 space 0n Một tuần qua, {p} luôn đi đường vòng khi thấy tôi ngoài cổng.|Chủ động chào~hello|Trả lại nửa khăn~rest
+4 school 2n Lớp còn hai bàn gần cửa sổ. Trên bàn là hai mẫu đăng ký.|Xin hai tờ~study|Chỉ lấy cho {p}~hello
+5 tea 12p “Mình có thể quay lại uống trà ngày mai không?”|Hẹn sáng sớm~chance|Chỉ khi có mấy người hàng xóm~neighbor
+5 rest 0n Cuốn sổ đã về đúng chủ. Tôi có muốn giữ số điện thoại ấy không?|Xóa khỏi danh bạ~end|Giữ để liên lạc khi cần~neighbor
+5 hello 0p “Chào cậu. Mình thấy nhẹ cả người khi cậu cười.”|Rủ đi bộ cùng~chance|Chào xong rồi về~neighbor
+5 study 2p “Nếu cùng lớp, mình có khiến cậu khó xử không?”|Tớ muốn thử ngồi cạnh cậu~desks|Tớ muốn học riêng~neighbor
+6 chance 0p “Mai cậu muốn gặp người cũ hay một người mới?”|Xin cậu giới thiệu lại~fresh|Gặp như hàng xóm~street
+6 neighbor 0n Cổng hai nhà cùng mở lúc bảy giờ.|Mỉm cười chào~street|Cần thêm khoảng cách~goodbye
+6 end 0n Tôi chợt nhớ mình không còn phải chờ ai ở cổng.|Khép cổng tối nay~goodbye|Để sáng mai chào nhau~street
+6 desks 2n Cô giáo đưa danh sách đăng ký cho tôi ký trước.|Chuyển bút cho {p}~learn|Hẹn nói chuyện sau giờ học~fresh
+7 fresh 0p “Ngày mai mình bắt đầu lại được không?”|Hẹn như hai người mới gặp~0|Chỉ làm hàng xóm~1
+7 street 0p “Từ mai mình đi đường này nhé?”|Ừ, chào nhau mỗi sáng~1|Tớ vẫn cần khép lại~2
+7 goodbye 0n Lần cuối nhìn sang cánh cổng ấy, tôi muốn gì?|Buông lời hẹn cũ~2|Giữ một lời chào hàng xóm~1
+7 learn 2p “Ghi tên hai đứa cạnh nhau nhé?”|Đăng ký lớp tối cùng nhau~3|Thử hẹn nhau trước đã~0
+# 9
+0 start 3n Tôi gửi nhầm “Mình vẫn còn yêu cậu” cho người cũ {p}. Người yêu hiện tại, {q}, ngồi đối diện.|Nói với {q} ngay~tell|Đính chính với {p}~correct|Chờ xem {p} trả lời gì~wait
+1 tell 3q “Cậu nhắn cho người cũ rồi tự đưa máy cho mình. Cậu mong mình hiểu sao đây?”|Nói câu ấy dành cho cậu~now|Thú nhận tớ cũng đang rối~mixed
+1 correct 3p “Tớ hiểu là gửi nhầm. Nhưng sao tên tớ vẫn trong danh sách yêu thích?”|Gỡ tên rồi nói với {q}~now|Hỏi cậu còn nhớ chuyện cũ không~photo
+1 wait 3p “Tớ ở quán bên. Ra đây một lát được không?”|Từ chối và kể với {q}~now|Hỏi cậu muốn gặp vì sao~photo|Thú nhận chuyện tin nhắn với {q}~mixed
+2 now 3q “Hôm qua mình hỏi cậu hết yêu mình rồi sao. Đấy là câu trả lời à?”|Nhìn thẳng và nói lại~truth|Xin giải thích bằng thư~write
+2 mixed 3q “Mình có phải người thay thế không?”|Tớ chưa từng nghĩ vậy~truth|Tớ chưa quên hết~past
+2 photo 12p “Tớ muốn trả cậu ảnh cũ. Đừng sang nếu người bên cạnh chưa biết.”|Xin gửi lại sau và nói với {q}~past|Không nhận, xin dừng liên lạc~cut
+3 truth 3q “Lần cuối cậu nói yêu mình mà không nhìn điện thoại là bao giờ?”|Đặt máy xuống~stay|Xin viết một điều khó nói~paper
+3 write 3n Tôi viết tên {q} lên khăn giấy. Phía dưới chỉ còn chỗ cho một câu.|Viết lý do tớ yêu cậu~paper|Viết điều mình sợ~fear
+3 past 3q “Cậu còn muốn gặp lại {p} không? Mình cần nghe sự thật.”|Có, tớ vẫn nhớ người ấy~old|Tớ chưa biết~fear
+3 cut 3p “Tớ sẽ giữ ảnh. Hãy nói thật với người đang đợi cậu.”|Kể với {q} mình vừa dừng liên lạc~stay|Thú nhận đã có lúc muốn sang~fear
+4 stay 3q “Mình từng ngồi đây cả tối đợi cậu nói câu đó.”|Xin một cơ hội để sửa~fix|Hỏi cậu cần bao lâu~time
+4 paper 3q “Mình có thể viết bên cạnh không?”|Đẩy bút sang~letters|Tớ muốn nghe cậu nói~fix
+4 fear 3q “Mình sợ cậu chọn mình chỉ vì ngồi gần hơn.”|Xin một tuần nghĩ lại~time|Nhận mình chưa buông được người cũ~oldlove
+4 old 3q “Nếu mình đứng dậy, cậu sẽ chạy sang bên kia chứ?”|Không. Tớ cần ở một mình~time|Tớ vẫn còn yêu người ấy~oldlove
+5 fix 3q “Thử nói tên mình trước đi.”|Gọi tên {q} và nói lời yêu~us|Xin chậm lại~pause
+5 letters 3n Dưới dòng chữ của tôi, {q} viết “Tớ còn đây”.|Gấp thư cất vào ví~ink|Đọc thành tiếng cho cậu nghe~us
+5 time 12n Tôi bước ra hiên. Quán bên đã tắt đèn.|Quay lại bàn nói rõ lòng mình~pause|Xin phép đi về một mình~alone
+5 oldlove 3q “Mình không muốn tranh với một ký ức nữa.”|Xin lỗi, không níu kéo~alone|Đề nghị gặp lại khi bình tĩnh~pause
+6 us 3q “Cậu sẽ làm gì để lần tới mình không phải đoán nữa?”|Tập nói yêu trực tiếp~repair|Xin một tuần suy nghĩ~waitEnd
+6 ink 3q “Ngày mai mình viết tiếp được không?”|Mỗi tối một lá thư~mail|Ngày mai tớ muốn nói trực tiếp~repair
+6 pause 3n Cốc trà trước mặt nguội lạnh. {q} vẫn chờ một câu trả lời.|Tớ cần thời gian một mình~waitEnd|Tớ vẫn còn tình cảm cũ~leave
+6 alone 3q “Cậu muốn mình chờ một tuần hay muốn chia tay?”|Đừng chờ tớ~leave|Hẹn một tuần sau~waitEnd
+7 repair 3q “Mình có thể tin câu ấy là dành cho mình chứ?”|Ừ, cùng sửa lại nhé~0|Cho mình thêm một tuần~1
+7 mail 3n Tôi mở trang giấy mới. Dòng đầu tiên nên là gì?|Mình cùng viết lại từ đầu~3|Ngày mai mình gặp nhau nhé~0
+7 waitEnd 3n Tôi đã sẵn sàng trả lời ngay lúc này chưa?|Xin một tuần ở một mình~1|Tớ chưa thể quên người cũ~2
+7 leave 3q “Cậu có chắc mình muốn kết thúc ở đây?”|Thú nhận vẫn yêu người cũ~2|Xin ở một mình trước khi quyết định~1
+# 10
+0 start 23p {p} nhờ tôi tập tỏ tình. “{name}, tớ thích cậu…” Sao lại là tên tôi?|Đóng vai thật nhập tâm~p:“Cậu đừng nhìn thế. Tớ quên lời rồi.”~film|Hỏi sao dùng tên mình~p:“Cho dễ tập.” Tai đỏ bừng.~secret|Đề nghị đổi vai~p:“Được, cậu nói trước đi.”~turn
+1 film 23n Tôi nhắm mắt chờ câu tiếp. Máy chiếu bật lên. Trên màn vải, tôi đang ném pao ở hội xuân.|Tìm người đón pao~n:Ống kính quay ngoắt về phía {p}.~catch|Xin tắt máy chiếu~n:Rạp tối om. Có tiếng ai đó ngoài cửa.~dark
+1 secret 23q Điện thoại {p} sáng lên. {q} nhắn “Cậu nói chưa? Không thì để tớ nói.”|Hỏi có phải cậu thích {q}~p:“Cậu nghĩ tớ nhờ người mình thích đi nhắc bài à?”~rival|Gọi {q} vào luôn~n:{q} bước vào với hai bó hoa giống hệt nhau.~flowers
+1 turn 23p {p} ngồi hàng đầu, đặt quả pao vào tay tôi làm micro. “Tớ nghe đây.”|Tớ thích cậu thật đấy~n:Nụ cười trên môi {p} tắt hẳn.~leave|Nếu mai tớ đi xa thì sao?~p:“Sao cậu biết?” {p} rút một tấm vé xe.~ticket
+2 catch 23p Trong phim, {p} bắt hụt pao vì mải nhìn tôi. Có tiếng thì thầm “Đừng cho cậu ấy xem đoạn này.”|Tua lại nghe cho rõ~p:“Tớ xấu hổ chết mất.”~voice|Hỏi còn giữ quả pao không~n:{p} lục túi áo. Một đường chỉ xanh đã bung.~thread
+2 dark 23q {q} hé cửa. “Mai chiếu đoạn ấy cho cả bản xem được chưa?”|Tớ muốn giữ riêng~q:“Được. Tớ gỡ khỏi chương trình ngay.”~private|Cho tớ nghe cả tiếng đã~n:{q} đẩy cần âm lượng lên.~voice
+2 rival 23p “Chính {q} cũng thích cậu. Tớ đã hứa sẽ nhường.”|Từ bao giờ tớ thành phần thưởng?~p:{p} cúi đầu. “Tớ sai rồi.”~deal|Tớ muốn nghe {q} nói~n:{p} mở cửa. {q} vẫn chờ ngoài hiên.~truth
+2 flowers 23q {q} đưa cả hai bó cho tôi. “Một bó của tớ. Một bó của người hẹn tớ tung đồng xu.”|Hỏi ai thắng~q:“Chưa tung. Tớ không muốn chơi nữa.”~deal|Trả hoa, xin nghe lời thật~n:{q} đặt hoa lên bậc cửa.~truth
+2 leave 23p “Tớ chờ câu ấy suốt mùa đông. Sao lại đúng đêm cuối?” Sáng mai {p} xuống phố học may.|Hỏi ngày về~p:“Hết một năm học. Nếu tớ không bỏ giữa chừng.”~year|Cậu định đi mà không nói à?~p:“Tớ sợ cậu bảo ở lại.”~fear
+2 ticket 23p Vé đi chuyến sáu giờ sáng. “Tớ được nhận vào lớp may rồi. Câu vừa rồi là tập thôi à?”|Tớ muốn biết cậu có nhớ tớ không~p:“Tớ còn chưa đi mà đã nhớ.”~year|Sao giấu cả bạn thân?~p:“Vì tớ chẳng coi cậu là bạn thân từ lâu rồi.”~fear
+3 voice 23p Tiếng {p} lẫn trong tiếng khèn. “Ước gì người đón được pao cũng được cậu ấy thích.”|Thu âm câu trả lời~n:{p} đưa tôi chiếc máy ghi âm.~record|Hỏi sao giờ mới dám nói~p:“Vì mai đoạn này sẽ bị cắt.”~cut
+3 thread 23p “Tớ định khâu lại, nhưng trong lớp vải có tên ai ấy.” Đó là tên ở nhà của tôi.|Kể ai đã khâu nó~p:“Vậy là chính tay cậu làm cho tớ?”~stitch|Xin ghi lại chuyện quả pao~n:Đèn đỏ trên máy thu bật sáng.~record
+3 private 23p {p} tháo thẻ nhớ đưa tôi. “Cậu khó chịu vì bị quay hay vì đứng cạnh tớ?”|Tớ sợ cả bản trêu hai đứa~p:“Vậy giữ riêng cho mình thôi.”~cut|Vì đoạn sau tớ nói thích cậu~p:“Thế mà tớ tưởng mình nghe nhầm.”~record
+3 deal 20p “Bọn tớ sợ mất tình bạn cả ba.” Đồng xu vẫn nằm giữa hai cốc trà.|Bảo cả hai nghe mình nói~n:{q} kéo ghế cho tôi.~table|Xin về một mình~n:Tôi đi hết dốc mới mở điện thoại.~alone
+3 truth 20q “Tớ thích cậu,” {q} nói. “Nhưng người cậu cứ nhìn từ nãy là ai?”|Nhìn thẳng vào {p}~p:{p} đặt cốc xuống. “Tớ cũng thích cậu.”~table|Tớ cần ra ngoài một lát~n:Gió lạnh làm tôi tỉnh hẳn.~alone
+3 year 20p “Mỗi tháng tớ chỉ về được một lần. Cậu có muốn gặp tớ không?”|Mở lịch phiên chợ~n:Hai đứa cùng khoanh một ngày.~calendar|Tớ từng yêu xa và rất đau~p:“Vậy mình nói thật về chuyện đó đi.”~hurt
+3 fear 20p “Nếu tớ nói thích cậu rồi đi, có phải tớ ích kỷ quá không?”|Cứ đi. Tớ muốn nghe cậu kể về lớp học~n:{p} mở sổ vẽ mẫu áo.~cloth|Điều làm tớ buồn là bị giấu~p:“Ừ. Tớ xin lỗi.”~hurt
+4 record 23p Máy vẫn chạy. {p} hỏi “Trong phim mình là gì của nhau?”|Người tớ muốn hẹn hò~p:“Cho tớ giữ câu này nhé?”~screen|Hai đứa bạn vụng về~p:“Vậy mình giữ đoạn này làm kỷ niệm.”~box
+4 cut 23p “Cắt rồi thì còn gì để nhớ tối nay?” {p} đưa tôi cuộn vé trắng.|Viết vé hẹn riêng~n:Tôi xé hai vé, ghi cùng một giờ.~screen|Gấp vé thành hai con chim~n:Chúng nằm cạnh nhau trong lòng bàn tay.~box
+4 stitch 23p {p} xỏ mãi không qua lỗ kim. “Ngồi gần tớ một chút được không?”|Ngồi cạnh, cùng khâu~n:Mũi cuối cùng lệch hẳn sang một bên.~box|Hẹn mai dạy khâu sau buổi chiếu~p:“Một buổi hẹn à?”~screen
+4 table 20q {q} hỏi “Nếu tớ về trước, hai cậu có điều gì muốn nói riêng không?”|Có. Tớ muốn ở lại với {p}~n:{q} gật đầu rồi chào cả hai.~pair|Muốn cả ba thôi đoán ý nhau~q:“Ừ. Từ giờ ai thích ai tự nói.”~space
+4 alone 5p Hai tin nhắn cùng đến. {q} xin lỗi. {p} hỏi “Tớ ra cầu gặp cậu được không?”|Được, tớ chờ ở đây~n:{p} đến một mình, hai tay bỏ túi.~pair|Tối nay tớ muốn yên một chút~p:“Ừ. Khi nào muốn nói, cứ gọi tớ.”~space
+4 calendar 20n Ngày ấy trùng buổi thi đầu tiên. {p} cầm bút, chần chừ.|Để tớ xuống thăm~p:“Tớ sẽ đón cậu ở bến.”~visit|Đừng hẹn khi chưa chắc~n:{p} tẩy vòng tròn đi.~free
+4 cloth 20p Ở góc bản vẽ áo chàm là dáng tôi đang ngủ gật. “Tớ vẽ lúc cậu chờ tớ tan ca.”|Xin làm người thử áo~p:“Phải xuống phố thử hai lần đấy.”~visit|Xin bức vẽ làm kỷ niệm~n:{p} xé trang giấy, nắn nót ký tên.~free
+4 hurt 20p “Tớ có thể gọi mỗi tối.” Tôi nhớ những đêm ôm điện thoại chờ người cũ.|Chỉ gọi khi cả hai đều muốn~p:“Ừ, không điểm danh.”~free|Tớ muốn gặp trực tiếp hơn~p:“Cậu đến xem buổi thi của tớ nhé?”~visit
+5 screen 23p “Nếu chỉ có hai khán giả, cậu muốn xem lại đoạn nào?”|Lúc cậu nhìn tớ~n:{p} bấm dừng ngay lúc hai ánh mắt gặp nhau.~close|Lúc mình còn vô tư~n:Trên màn vải, hai đứa cười lăn trên cỏ.~seats
+5 box 23p {p} đặt kỷ vật vào hộp vé. “Mùa xuân sau mở cùng nhau nhé?”|Tớ còn muốn gặp trước mùa xuân~p:“Ngay tối mai được không?”~close|Hứa vẫn ngồi ghế cũ~p:“Tớ giữ chỗ cạnh cửa cho cậu.”~seats
+5 pair 20p “Không còn ai để đổ lỗi nữa. Tớ thích cậu, {name}.”|Tớ cũng thích cậu, nhưng còn giận~p:“Tớ sẽ không quyết thay cậu nữa.”~repair|Tớ cần biết mình có còn tin cậu~p:“Tớ hiểu. Cậu cứ nghĩ kỹ.”~apart
+5 space 12p Ba hôm sau, {p} nhắn “Tớ nhớ cả những lần cậu gọi chỉ để hỏi ăn gì.”|Gọi hỏi ăn gì~n:Đầu dây bên kia bật cười rồi im bặt.~repair|Nhắn rằng tớ vẫn chưa hết buồn~p:“Tớ chờ được.”~apart
+5 visit 6p Sáng sớm, {p} gửi địa chỉ lớp. “Ghi tên cậu vào danh sách khách là gì đây?”|Người cậu thích~p:“Sao biết hay thế?”~bus|Bạn thân lên cổ vũ~p:“Tớ dành ghế đầu nhé.”~road
+5 free 6p Xe sắp chạy. {p} dặn “Đừng vì tớ mà bỏ lỡ ai ở bản.”|Nhưng người tớ thích đang lên xe~n:{p} quay phắt lại.~bus|Tớ cũng mong cậu được tự do~p:“Nghe sao mà buồn thế.”~road
+6 close 23p {p} chìa tay. “Ra cầu đi dạo với tớ nhé?”|Nắm tay cùng đi~n:Đến giữa cầu, cả hai vẫn chưa buông tay.~bridge|Tớ muốn ở lại rạp~n:Đèn hàng ghế cuối bật sáng.~date
+6 seats 23p {p} để trống ghế giữa hai đứa. “Xa thế này đủ chưa?”|Mời cậu ngồi sát lại~p:“Tớ tưởng cậu sẽ chẳng bao giờ hỏi.”~date|Vừa đủ để tớ suy nghĩ~n:Hết phim, {p} chờ tôi ở cửa.~friends
+6 repair 20p “Nếu được làm lại, tớ sẽ hỏi thẳng. Cậu có muốn đi chơi riêng với tớ không?”|Có, để tớ chọn chỗ~p:“Lần này tớ nghe cậu.”~choose|Cho tớ thêm một tuần~n:Đúng một tuần sau, {p} mới hỏi lại.~slow
+6 apart 12n Một tuần không gặp. Tôi gõ “Tớ nhớ cậu” rồi ngập ngừng.|Gửi đi~p:“Tớ cũng thế. Ra quán trà cũ nhé?”~slow|Rủ cả nhóm đi xem phim~n:Tan buổi, {p} ở lại xếp ghế cùng tôi.~group
+6 bus 6p “Tớ thích cậu. Nhưng mình bắt đầu được bao lâu thì phải xa nhau đây?”|Từ hôm nay, nếu cậu muốn~p:“Tớ muốn.” Xe còn năm phút nữa mới đi.~promise|Gặp lại rồi tính nhé~n:Một tháng sau, tôi có mặt ở buổi thi.~show
+6 road 6p Một tháng trôi qua. {p} gọi từ phòng may. “Hôm nay tớ được nghỉ!”|Rủ về bản xem phim~n:Chiều đó chúng tôi gặp lại ở rạp.~return|Báo mình đang đứng ngoài lớp~n:{p} chạy ra, thước dây còn vắt trên vai.~show
+7 bridge 5p “Hết tập rồi nhé. Giờ cậu muốn gì?”|Hỏi xin một nụ hôn~3|Nói mình muốn thành một đôi~0|Tớ chỉ muốn làm bạn~2
+7 date 23p “Nếu tối mai vẫn còn hai chỗ này, mình gọi nhau là gì?”|Người yêu, nếu cậu đồng ý~0|Hai người đi hẹn lần đầu~1|Vẫn là bạn thân~2
+7 friends 23p “Tớ có nên giữ ghế cho cậu tối mai không?”|Giữ cho một người bạn~2|Để tớ mời cậu đi hẹn ở nơi khác~1
+7 choose 20p “Cậu muốn buổi tối của riêng mình bắt đầu ở đâu?”|Ở đây, bằng lời yêu thật lòng~0|Ở một rạp chưa ai quen hai đứa~1
+7 slow 20p “Mình có thể bắt đầu lại mà không phải hứa gì trước không?”|Thử một buổi hẹn~1|Tớ nhớ tình bạn của mình hơn~2
+7 group 23p “Tớ nhớ hồi hai đứa chẳng có gì phải giấu. Còn cậu?”|Tớ muốn lại làm bạn như xưa~2|Tớ muốn thử gặp riêng cậu một lần~1
+7 promise 6p “Vậy khi về bản, tớ được giới thiệu cậu với mọi người thế nào?”|Là người yêu của cậu~0|Cứ hẹn hò trước đã nhé~1
+7 show 6p Trên chiếc áo dự thi, {p} đính một quả pao nhỏ xíu. “Nhớ lúc cậu tập tỏ tình không?”|Lần này tớ mời cậu đi hẹn thật~1|Tớ chỉ muốn làm bạn thân thôi~2|Tớ yêu cậu. Mình thử yêu xa nhé?~0
+7 return 23p {p} cười. “Lần này cậu còn muốn đổi vai nữa không?”|Không. Tớ thích làm bạn của cậu~2|Có. Hôm nay để tớ mời cậu đi hẹn~1
+# 11
+0 start 5n Chiếc lon dưới cầu giấu thư hẹn tôi tối nay. Chữ {p}, đề ngày này hai năm trước. Cậu ấy đang ở cách đây ba trăm cây số.|Gọi cho {p}~call|Tìm quanh bờ suối~stones|Hỏi {q} về chiếc lon~guide
+1 call 5p “Cậu tìm ra rồi à? Đếm thử xem trong lon còn mấy viên cuội.”|Hai viên, sao vậy?~two|Hỏi cậu đang ở đâu~road
+1 stones 5n Trong thư vẽ ba viên đá. Trong lon chỉ còn hai viên và sợi chỉ đỏ.|Lần theo sợi chỉ~hill|Chụp ảnh gửi {p}~two
+1 guide 5q “Tớ chỉ được phép đưa cậu đến đầu dốc. Đi không?”|Đi theo~hill|Nhờ gọi {p} về cầu~road
+2 two 5p “Viên cuối ở chỗ tớ. Cậu muốn lấy lại không?”|Hẹn ngay tại suối~water|Hỏi chỗ gặp gần nhất~station
+2 road 5p “Xe vừa qua đèo. Tớ đang về bản. Cậu còn muốn gặp không?”|Đợi ở cầu~water|Chạy ra đón~station
+2 hill 22q “Dưới biển gỗ có một túi giấy. Cậu ấy dặn tớ giữ hai năm rồi.”|Mở túi~old|Nghe tiếng xe, ra bến~station
+3 water 5p {p} đặt viên thứ ba lên thành cầu. “Hồi đó tớ đến muộn ba phút. Cậu đã đi rồi.”|Hỏi sao không gọi lại~late|Xin cậu kể về viên đá~wish
+3 station 6p {p} xuống xe, chìa viên cuội thứ ba. “Lần này tớ đến kịp chứ?”|Vẫn sớm ba phút~wish|Tớ từng chờ cậu cả mùa hè~late
+3 old 22n Trong túi là vé xe cũ. Ghế bên cạnh tôi năm ấy đã được đặt tên {p}.|Gọi hỏi vì sao bỏ chuyến~late|Đem vé về chờ dưới cầu~meet
+4 late 5p “Tớ lỡ chuyến. Rồi càng để lâu càng sợ cậu không còn muốn nghe.”|Nói mình đã buồn thế nào~hurt|Hỏi giờ cậu còn muốn đi cùng không~again
+4 wish 5p “Mỗi viên giữ một điều ước. Tớ giữ viên cuối để xin được gặp lại cậu.”|Kể điều ước của mình~again|Hỏi gặp rồi cậu lại đi à~hurt
+4 meet 5p {p} đến bên suối, mở tay cho tôi thấy viên cuội còn thiếu. “Giữ giúp tớ lần nữa nhé?”|Đề nghị viết giấy hẹn mới~write|Tớ không muốn chờ nữa~hurt
+5 again 5p “Mai tớ đi tiếp. Nếu có lời hẹn rõ ràng, cậu có còn tin không?”|Xin viết ra giấy~writeNew|Hỏi ngày về hẳn~shop
+5 hurt 5p “Cậu không nợ tớ hai năm đã mất. Tớ cũng đang tính về mở tiệm.”|Muốn nghe về cửa tiệm~shop|Tớ cần khép lại~end
+5 write 5n Tôi lật mặt sau tấm vé cũ. Vẫn còn đủ chỗ cho một ngày hẹn.|Ghi ngày này năm tới~writeNew|Cất vé, hỏi kế hoạch ở bản~shop
+6 writeNew 5p “Nếu lần này lỡ hẹn, mình làm gì?”|Cùng ký lời hứa sẽ báo trước~letter|Gọi nhau mỗi tuần~distance
+6 shop 5p “Tớ định thuê căn nhà đầu dốc. Nhưng tớ muốn biết cậu có muốn tớ về không.”|Vì tớ, nếu cậu muốn~distance|Hãy tự quyết cho mình~home
+6 end 5n Ba viên cuội nằm cạnh nhau trên tay tôi. Tôi còn muốn giữ viên nào không?|Trả về suối~release|Đưa lại cho {p}~home
+7 letter 5p “Chiếc lon này còn chỗ cho thư mới. Mình cùng viết chứ?”|Viết chung và hẹn ngày mở~3|Giữ mỗi người một viên, thử yêu xa~0
+7 distance 5p “Ngày mai mình sẽ gọi nhau là gì?”|Người yêu ở xa~0|Cứ về vì chính cậu đã~1
+7 home 5p “Nếu tớ về mở tiệm, cậu có ghé qua không?”|Có, cứ về vì bản thân nhé~1|Tớ muốn dừng lời hẹn ở đây~2
+7 release 5p “Tớ giữ lại chiếc lon được không?”|Ừ, mình khép lại thôi~2|Giữ làm kỷ niệm khi cậu về mở tiệm~1

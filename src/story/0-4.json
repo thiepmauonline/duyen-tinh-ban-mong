@@ -2,7 +2,7 @@
   {
     "bg": 0,
     "who": "N",
-    "text": "Sang tháng Ba, mưa phùn bám lên tóc trắng như bụi. Bố muốn mời {focus} sang ăn cơm. Trước bữa ấy tôi ghé thăm nhà {first}, mang trả cái nồi mẹ mượn từ Tết.",
+    "text": "Tháng Ba. Trước bữa cơm với {focus}, tôi ghé nhà {first} trả nồi.",
     "speech": "",
     "choices": []
   },
@@ -262,38 +262,47 @@
     "bg": 4,
     "who": "N",
     "when": "!date",
-    "text": "Tôi nhắc bố rằng bữa cơm này chỉ là bữa cơm giữa những người quen. Bố bảo biết rồi, nhưng vẫn thay chiếc áo sơ mi mới trước khi ra mở cửa.",
+    "text": "Tôi nhắc bố, hôm nay chỉ là bữa cơm bạn bè. Ông vẫn thay áo mới.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 4,
-    "who": "9",
-    "text": "Bố đặt thêm bát bên bếp cho {focus}. Bữa cơm đầu tiên đông đủ bỗng giống buổi phỏng vấn.",
-    "speech": "Hai đứa tính sống bằng gì? Bố hỏi vì bố từng phải bán cả trâu để trả nợ.",
+    "who": "F",
+    "text": "{focus} ngồi bên tôi. Dưới gầm bàn, hai bàn tay suýt chạm.",
+    "speech": "Nếu nhà cậu hỏi, mình là gì của nhau?",
     "choices": [
       {
-        "label": "Trình bày kế hoạch làm nghề",
+        "label": "Cứ nói thật chuyện hai đứa",
         "effects": [
           "family+8",
           "approval+8"
         ],
-        "result": "Bố hỏi thêm hai câu rồi lấy bút giúp tôi sửa phần tiền thuê."
+        "result": "Tôi nói trước. {focus} tiếp lời, giọng bớt run."
       },
       {
-        "label": "Xin thêm thời gian",
+        "label": "Để cậu tự giới thiệu nhé",
         "effects": [
           "respect+5"
         ],
-        "result": "“Được. Ăn đi, cơm nguội.” Bố xới cho khách bát đầy nhất."
+        "result": "“Cháu là người được mời ăn cơm ạ.” Cả bàn bật cười."
       },
       {
-        "label": "Xin phép ra ngoài",
+        "label": "Ra hiên với mình một lát",
         "effects": [
           "approval-6",
           "mood+4"
         ],
-        "result": "Ngoài hiên, tôi mới thở được một hơi dài."
+        "result": "Gió mát lạnh. Tôi nghe cả tiếng người ấy thở phào."
+      },
+      {
+        "label": "Cho mình nắm tay cậu nhé?",
+        "effects": [
+          "holdhands",
+          "affection+5"
+        ],
+        "when": "date",
+        "result": "“Ừ.” Ngón tay út móc lấy tay tôi dưới bàn."
       }
     ]
   },
@@ -301,7 +310,7 @@
     "bg": 4,
     "who": "8",
     "when": "seed",
-    "text": "Mẹ mang bát rau đầu vụ lên. Hạt giống hai mẹ con mua hôm Tết đã thành cả một luống xanh. Bố gắp cho khách, khoe lấy được mối bỏ rau ở chợ huyện.",
+    "text": "Rau từ hạt giống hôm Tết đã lên xanh.",
     "speech": "Mẹ đang cần người đứng ra nhận đơn mỗi tuần. Con muốn thử không?",
     "choices": [
       {
@@ -325,7 +334,7 @@
   {
     "bg": 4,
     "who": "N",
-    "text": "Cuối bữa, bác Lý mang sang hộp ảnh cũ để Lù chọn tư liệu làm phim. Tấm trên cùng chụp một nhóm người đứng dưới mái chợ. Bác chợt bảo tôi gọi {focus} lại.",
+    "text": "Bác Lý nhìn tấm ảnh chợ cũ rồi gọi {focus} lại.",
     "speech": "",
     "choices": []
   },
@@ -356,7 +365,7 @@
   {
     "bg": 12,
     "who": "N",
-    "text": "“Họ bên bố của hai đứa thì bác biết rõ, khác dòng họ. Còn bên mẹ, bác phải hỏi lại.” Tôi lật tấm ảnh. Hai chữ “anh em” viết sát nhau, chữ sau đã nhòe mất nửa. Trước khi về, bác dặn đừng để một câu hỏi thành chuyện đồn khắp chợ.",
+    "text": "Bác Lý chỉ vào hai chữ đã nhòe. “Khác họ bên bố. Bên mẹ thì phải hỏi lại.”",
     "speech": "",
     "choices": []
   }

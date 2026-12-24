@@ -2,7 +2,7 @@
   {
     "bg": 21,
     "who": "N",
-    "text": "Cuối tháng Năm, mưa xuống. Bố khơi mương dẫn nước từ khe về. Tôi lấy bùn đắp lại chỗ bờ bị rò, ngồi đợi đến khi nước tràn qua cửa nhỏ xuống thửa dưới mới dám đứng lên. Điện thoại báo tiền công tháng cuối cùng vừa về.",
+    "text": "Cuối tháng Năm, vừa be xong bờ ruộng thì tiền công đợt cuối về.",
     "speech": "",
     "choices": []
   },
@@ -10,7 +10,7 @@
     "bg": 4,
     "who": "8",
     "when": "garden",
-    "text": "Sổ rau đã đủ dày để mẹ phải buộc dây. Mối dưới thị trấn hứa lấy hàng cả mùa nếu có người chịu giao trước sáu giờ.",
+    "text": "Mẹ có mối giao rau trước sáu giờ sáng.",
     "speech": "Hay hai mẹ con thuê chung xe với mấy nhà bên cạnh?",
     "choices": [
       {
@@ -35,7 +35,7 @@
   {
     "bg": 6,
     "who": "N",
-    "text": "Tiền công tháng cuối chỉ đủ cho tôi vài tháng để tìm hướng đi. Chị Thu, chủ tiệm quen dưới thị trấn, bảo cứ xuống bến, có việc cho người chịu học.",
+    "text": "Tiền chỉ đủ vài tháng. Chị Thu hẹn tôi ra bến.",
     "speech": "",
     "choices": []
   },
@@ -65,7 +65,7 @@
   {
     "bg": 14,
     "who": "N",
-    "text": "A Dế chỉ cho tôi tấm cửa kính bên đường. Ngày trước nơi đó là phòng thu đám cưới. Giờ chủ tiệm cần một người vừa có thể trông quầy vừa dám thử sửa những thứ đã hỏng từ lâu.",
+    "text": "A Dế chỉ phòng thu cũ. Chị Thu đang tìm người biết sửa đồ.",
     "speech": "",
     "choices": []
   },
@@ -96,7 +96,7 @@
     "bg": 6,
     "who": "F",
     "when": "date",
-    "text": "Tôi đã viết sẵn một tin nhắn nhờ {focus} chọn hộ. Đến khi gặp nhau ở bến tôi lại xóa đi. Người ấy mang theo cả lịch làm việc của mình.",
+    "text": "Tôi xóa tin nhắn nhờ {focus} quyết định hộ. Người ấy đã tới bến.",
     "speech": "Nếu hai đứa đều bận thì lúc nào mình gặp nhau?",
     "choices": [
       {
@@ -114,6 +114,14 @@
           "respect+6"
         ],
         "result": "Chúng tôi gấp tờ lịch làm đôi. Mỗi người mang về một nửa trắng tinh."
+      },
+      {
+        "label": "Để dành tiền gặp nhau bất ngờ",
+        "effects": [
+          "surprise",
+          "affection+4"
+        ],
+        "result": "“Bất ngờ thì được, nhưng nhớ hỏi trước mình có nhà không nhé.”"
       }
     ]
   },
@@ -121,15 +129,15 @@
     "bg": 6,
     "who": "N",
     "when": "kin",
-    "text": "Bến đông đến nỗi tôi suýt gọi tên một người có chiếc áo giống hệt {focus}. Tôi rút tay về. Với tôi, đi đâu lúc này cũng dễ hơn ở lại chỗ cũ.",
+    "text": "Ai đó mặc áo giống {focus}. Tôi suýt gọi.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 6,
     "who": "8",
-    "text": "Cấy xong thửa ruộng cuối cùng, tôi lại lôi vali ra. Mẹ đặt năm mẩu giấy trên nắp vali.",
-    "speech": "Con gấp mẩu nào bỏ vào túi thì nhớ tự chịu cả cái vui lẫn cái mệt nhé.",
+    "text": "Trên nắp va li là năm mẩu giấy.",
+    "speech": "Con muốn đi đâu?",
     "choices": [
       {
         "label": "Ở bản làm ruộng và chăm nương",
@@ -183,7 +191,7 @@
     "bg": 9,
     "who": "9",
     "when": "farm",
-    "text": "Mấy người bạn gửi ảnh phòng trọ mới. Tôi gửi lại tấm hình hai ống quần dính bùn. Bố cúi xuống nắm đất, bóp thử rồi đưa cho tôi.",
+    "text": "Tôi gửi bạn bè tấm ảnh hai ống quần lấm bùn.",
     "speech": "Còn khoảnh nương trên dốc, hai bố con mình xoay xở thế nào?",
     "choices": [
       {
@@ -327,7 +335,7 @@
     "bg": 17,
     "who": "10",
     "when": "library",
-    "text": "Lù đặt ba viên đá lên bệ cửa làm lịch trực. Mỗi đứa trẻ mượn sách xong phải úp một viên xuống để cô biết đã có người ghé. Chỉ đến trưa thì cả ba viên đều bị lật.",
+    "text": "Ba viên đá đánh dấu lượt mượn sách. Chưa tới trưa, cả ba đã lật.",
     "speech": "",
     "choices": []
   },
@@ -335,7 +343,7 @@
     "bg": 6,
     "who": "5",
     "when": "lastbus&driver",
-    "text": "Bố A Vàng xin xem bản nháp. Tới đoạn nhắc chuyện chạy bộ, ông cười to đến nỗi con trai phải tua lại mới nghe được câu tiếp. “Hồi ấy bố chạy nhanh hơn con bây giờ nhiều.”",
+    "text": "Xem bản nháp, bố A Vàng cười. “Hồi ấy bố chạy nhanh hơn con nhiều.”",
     "speech": "",
     "choices": []
   },
@@ -351,7 +359,7 @@
     "bg": 14,
     "who": "10",
     "when": "tape&permission",
-    "text": "Lù lập danh sách những nhà cho phép dùng giọng trong phim. Người không đồng ý đầu tiên cũng là người giúp em nhiều nhất. Bác cho mượn phòng để thu lời kể, rồi lặng lẽ đi ra.",
+    "text": "Có người cho Lù mượn cả phòng thu, chỉ xin đừng dùng giọng mình.",
     "speech": "",
     "choices": []
   },

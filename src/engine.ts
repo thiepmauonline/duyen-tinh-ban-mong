@@ -175,6 +175,10 @@ export function begin(name: string, route: number, look: number, opening: (typeo
 // so a decision cannot trigger a second mutually exclusive scene in the same chapter.
 const tendencies = [
   [
+    'askmist',
+    'earlytruth',
+    'lonely',
+    'conflicted',
     'tellhome',
     'sorrypao',
     'fearwax',
@@ -211,6 +215,11 @@ const tendencies = [
     'nextgen',
   ],
   [
+    'flirt',
+    'photocrush',
+    'firstkiss',
+    'weddingkiss',
+    'holdhands',
     'playpao',
     'replyink',
     'promise',
@@ -228,6 +237,8 @@ const tendencies = [
     'remember',
   ],
   [
+    'boldask',
+    'letgo',
     'restday',
     'gowax',
     'readsolo',
@@ -437,6 +448,8 @@ export function actor(g: Game, s: Scene) {
 export function format(g: Game, str: string) {
   let f = g.flags,
     b = g.route * 4
+  const focus = String(cast[g.focus][0])
+  const other = String(cast[b + ((g.focus + 1) % 4)][0])
   let a: Record<string, string> = {
     luvoice: [
       '“Cứ đến đoạn khó nói nhất là nhìn thẳng vào máy. Em chẳng bao giờ phải quay lại lần hai.”',
@@ -475,29 +488,62 @@ export function format(g: Game, str: string) {
           : 'Mẹ lấy lá thư trả lời của tôi ra. Chỗ tôi viết “Con cũng hết giận rồi”, giấy đã mềm vì gấp mở.',
     name: g.name,
     adult: g.route ? 'cô' : 'chú',
-    focus: String(cast[g.focus][0]),
+    focus,
     first: String(cast[b][0]),
     second: String(cast[b + 1][0]),
     third: String(cast[b + 2][0]),
     ex: String(cast[b + 3][0]),
-    other: String(cast[b + ((g.focus + 1) % 4)][0]),
+    other,
     proof: f.verified ? 'Những cái tên dần tách bạch.' : 'Vẫn còn hai khoảng trống.',
     memory: f.promise
       ? 'Lời hẹn buổi đầu năm chợt trở về, rõ như tiếng gõ cửa.'
       : 'Tôi chợt nhớ sự vụng về của mình ngày ấy.',
-    reveal:
-      f.lie || f.secret || f.cheat
-        ? 'Cuộc gặp giấu kín năm ấy cuối cùng cũng lộ ra.'
-        : 'Chúng tôi đã kể về lời mời ấy, nhưng vẫn tránh nói mình đã mong điều gì.',
-    recall: f.cheat
-      ? '“Tôi biết chuyện hai người rồi.”'
-      : f.forgot
-        ? '“Tôi vẫn nhớ hôm chờ đến nửa đêm.”'
-        : f.kept
-          ? '“Cảm ơn cuộc gọi đêm ấy.”'
-          : f.replied
-            ? '“Tôi vẫn giữ tin nhắn cậu gửi.”'
-            : 'Người ấy cười rất khẽ.',
+    schedule: f.married
+      ? 'Điện thoại của ' + focus + ' sáng lên. Lại úp xuống.'
+      : 'Lịch trực lại thay đổi. Tôi và người ấy đều mệt.',
+    invite: f.conflicted
+      ? other + ' lại nhắn. Tôi vẫn rung động. “Đi riêng với mình nhé?”'
+      : other + ' nhắn “Tối nay, chỉ hai đứa thôi nhé?”',
+    mist: f.checkmist
+      ? 'Lúc gặp lại, tôi mới để ý hai người chỉ giống nhau ở nụ cười.'
+      : f.askmist
+        ? 'Trong ảnh vừa gửi, người tôi nhìn nhầm đứng ngay cạnh ' + focus + '.'
+        : f.hidemist
+          ? 'Lù gửi ảnh đôi khách lạ vừa nãy. Tôi đoán sai. Suýt nữa thì giận oan cả ngày.'
+          : f.jealouscall
+            ? 'Lù gọi từ phòng dựng. ' + focus + ' ngồi cạnh em, mắt đỏ hoe.'
+            : 'Mưa đã tạnh.',
+    reveal: f.stolenkiss
+      ? 'Chiếc ô vẫn nằm ngoài cửa quán. ' + focus + ' đã thấy chúng tôi hôn nhau.'
+      : f.confess
+        ? 'Tôi kể hết cuộc hẹn giấu kín. Đầu dây bên kia rất lâu không có tiếng trả lời.'
+        : f.doublelie
+          ? '“Mình chia tay rồi à?” ' + focus + ' đưa tôi xem tin nhắn của ' + other + '.'
+          : f.lie || f.secret || f.cheat
+            ? 'Cuộc gặp giấu kín cuối cùng cũng lộ ra.'
+            : 'Chúng tôi vẫn tránh nói điều mình thực sự muốn.',
+    confront: f.stolenkiss
+      ? 'Nếu lúc đó mình không tới, cậu có định kể không?'
+      : f.cheat || f.lie
+        ? 'Còn điều gì mình phải nghe từ người khác nữa không?'
+        : 'Có bao giờ cậu muốn chọn người khác không?',
+    afterdate: f.stolenkiss
+      ? 'Đêm ấy, tôi phơi chiếc ô bên bếp. Sáng ra vẫn chẳng có ai đến lấy.'
+      : 'Đêm đó không ai chúc tôi ngủ ngon.',
+    bowls: f.peace
+      ? 'Tôi gói một chiếc gửi người cũ. Chúc cả hai ăn ngon, ở hai mái nhà.'
+      : 'Để hôm nào có bạn tới chơi.',
+    recall: f.stolenkiss
+      ? '“Cứ nhắm mắt là mình lại thấy hai người.”'
+      : f.cheat
+        ? '“Mình vẫn chưa quên bữa tối ấy.”'
+        : f.forgot
+          ? '“Tôi vẫn nhớ hôm chờ đến nửa đêm.”'
+          : f.kept
+            ? '“Cảm ơn cuộc gọi đêm ấy.”'
+            : f.replied
+              ? '“Tôi vẫn giữ tin nhắn cậu gửi.”'
+              : 'Người ấy cười rất khẽ.',
     status: f.date ? 'Chúng tôi vẫn đang yêu.' : 'Tôi đến với tư cách một người bạn.',
     answer: f.engaged
       ? 'Tôi cứ mỉm cười trên đường về.'
@@ -606,7 +652,10 @@ export function step(g: Game, scenes: Scene[], i = 0) {
   }
   const speech = part === 1 || (part === 0 && !s.choices.length && who >= 0 && s.text.startsWith('“'))
   a.log.push((speech ? cast[who][0] + ' · ' : '') + line(g, s))
-  if (part === 1) {
+  // Show the question with its answers. Older saves can still resume on the speech beat.
+  const prompt = part === 0 && s.choices.length > 0
+  if (prompt) a.log.push(cast[who][0] + ' · ' + format(g, s.speech))
+  if (prompt || part === 1) {
     a.r[who].familiarity = Math.min(100, a.r[who].familiarity + 2)
     if (s.mail) {
       const content = s.reminder ? 'Nhớ hẹn xem ảnh lúc tám giờ nhé.' : mail[g.ch][0]
@@ -632,7 +681,7 @@ export function step(g: Game, scenes: Scene[], i = 0) {
     recordChoice(a, c.effects)
     for (const e of c.effects) apply(a, e)
   }
-  a.at = !s.choices.length || part === 3 ? following(a, scenes) * 4 : g.at + 1
+  a.at = !s.choices.length || part === 3 ? following(a, scenes) * 4 : g.at + (prompt ? 2 : 1)
   return a
 }
 export function badges(g: Game) {
@@ -655,6 +704,7 @@ export function badges(g: Game) {
 
 function response(g: Game, c: Scene['choices'][number]) {
   if (c.effects.includes('date') && !g.flags.date) return g.answer
-  if (c.effects.includes('repair') || c.effects.includes('propose')) return c.result + ' ' + g.answer
-  return c.result
+  const result = format(g, c.result)
+  if (c.effects.includes('repair') || c.effects.includes('propose')) return result + ' ' + g.answer
+  return result
 }

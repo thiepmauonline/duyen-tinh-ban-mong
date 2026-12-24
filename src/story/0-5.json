@@ -2,7 +2,7 @@
   {
     "bg": 22,
     "who": "N",
-    "text": "Suốt tuần sau tôi mang theo một cuốn sổ nhỏ, kẻ hai cột. Bên trái là những điều có người tận mắt chứng kiến. Bên phải là những chuyện nghe kể lại. Cột thứ hai dài hơn nhiều.",
+    "text": "Một tuần rồi. Trong sổ tôi vẫn còn một cột đầy những lời đồn.",
     "speech": "",
     "choices": []
   },
@@ -58,7 +58,7 @@
     "bg": 4,
     "who": "N",
     "when": "empty",
-    "text": "Lúc bác Lý hỏi về ảnh họ hàng, tôi đã hiểu vì sao mẹ muốn ghi tên đằng sau mỗi tấm. Có những chuyện mình nhớ bằng tay, bằng mắt, đến lúc người khác hỏi thì chỉ nhớ được một nửa.",
+    "text": "Giờ tôi hiểu vì sao mẹ cứ ghi tên sau mỗi tấm ảnh.",
     "speech": "",
     "choices": []
   },
@@ -113,7 +113,7 @@
     "bg": 5,
     "who": "F",
     "when": "date",
-    "text": "Tôi định giấu {focus} những gì mình chưa kiểm chứng được. Đến đầu cầu, tôi thấy người ấy đang cầm một cuốn sổ kẻ hai cột giống hệt của mình.",
+    "text": "Đầu cầu, {focus} cũng cầm một cuốn sổ kẻ hai cột như tôi.",
     "speech": "Mấy hôm nay cậu có ngủ được không?",
     "choices": [
       {
@@ -131,6 +131,14 @@
           "respect+6"
         ],
         "result": "Người ấy mở sổ. Trang đầu tiên chẳng có tên ai, chỉ có một hàng chữ. Phải hỏi xem người kia có ổn không."
+      },
+      {
+        "label": "Mình sợ phải buông tay cậu",
+        "effects": [
+          "vulnerable",
+          "mood-3"
+        ],
+        "result": "“Mình cũng sợ. Cứ đợi hai nhà hỏi rõ đã nhé.”"
       }
     ]
   },
@@ -138,7 +146,7 @@
     "bg": 5,
     "who": "N",
     "when": "!date",
-    "text": "Tôi đã nghĩ chuyện này chẳng ảnh hưởng gì vì chúng tôi có phải người yêu đâu. Vậy mà khi nghe dì Súa kể lại một phiên bản hoàn toàn khác, tôi cũng phải xin dì dừng lại.",
+    "text": "Miệng bảo chỉ là bạn. Vậy mà nghe thêm một lời đồn, tôi vẫn mất ngủ.",
     "speech": "",
     "choices": []
   },
@@ -217,24 +225,32 @@
   },
   {
     "bg": 5,
-    "who": "9",
-    "text": "Bố ngồi mài dao tới khuya.",
-    "speech": "Bố cứ nghĩ con sẽ hỏi bố nên làm gì.",
+    "who": "F",
+    "text": "Tôi tắt màn hình rồi lại mở. {focus} vẫn đang trực tuyến.",
+    "speech": "Cậu chưa ngủ à?",
     "choices": [
       {
-        "label": "Con muốn bố nghe thôi",
+        "label": "Mình chỉ muốn có người nghe",
         "effects": [
-          "family+9"
+          "respect+5"
         ],
-        "result": "Tiếng đá mài im hẳn."
+        "result": "“Nói đi. Mình cắm sạc rồi.”"
       },
       {
-        "label": "Rủ bố mai lên nương",
+        "label": "Mai mình phải lên nương sớm",
         "effects": [
           "money+1",
           "health-3"
         ],
-        "result": "Sáng ấy hai bố con cuốc xong cả luống dài."
+        "result": "Sáng ra tôi vừa nhận tiền công vừa ngáp."
+      },
+      {
+        "label": "Mình nhớ cậu",
+        "effects": [
+          "mood-2"
+        ],
+        "when": "clear&date",
+        "result": "“Mình cũng thế.” Lần đầu hai đứa biết một câu có thể làm đau."
       }
     ],
     "mail": true
@@ -243,7 +259,7 @@
     "bg": 22,
     "who": "N",
     "when": "kin",
-    "text": "Tối đó tôi xóa lời nhắc sinh nhật rồi lại đặt lại. Việc thôi mong đợi một người không có nghĩa là quên được ngày họ chào đời. Ngoài sân, chuyến xe đêm nhấn còi hai tiếng.",
+    "text": "Tôi xóa lời nhắc sinh nhật rồi lại đặt lại.",
     "speech": "",
     "choices": []
   },
@@ -251,7 +267,7 @@
     "bg": 12,
     "who": "F",
     "when": "hold",
-    "text": "Một tháng sau, bác Lý vẫn chưa gặp được người đứng cạnh ông. {focus} nhờ tôi trả lại chiếc ô đã mượn từ hồi đầu xuân.",
+    "text": "Một tháng vẫn chưa rõ chuyện họ hàng. {focus} đưa trả chiếc ô.",
     "speech": "Nếu tới lúc mọi chuyện rõ ràng mà một trong hai đã có người mới thì sao?",
     "choices": [
       {
@@ -276,7 +292,7 @@
     "bg": 12,
     "who": "N",
     "when": "clear",
-    "text": "Bác Lý mang trả ảnh. Lần này sau mỗi tấm có ghi đủ họ tên và nơi chụp. Tôi thở phào rồi chợt thấy sợ. Từ giờ nếu không đi cùng nhau nữa, chúng tôi sẽ phải tự nói ra lý do.",
+    "text": "Hai nhà đã rõ chuyện. Từ nay nếu chia tay, chúng tôi chẳng còn cớ nào để vin vào.",
     "speech": "",
     "choices": []
   }

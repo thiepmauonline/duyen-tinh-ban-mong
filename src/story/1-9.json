@@ -2,7 +2,7 @@
   {
     "bg": 24,
     "who": "N",
-    "text": "Đầu ngõ giờ có một mái che cho trẻ đợi xe đi học. Chỗ vũng nước tôi từng đánh rơi dép đã được lát đá. Tôi rẽ nhầm vào một lối mới rồi đứng ngây ra trước nhà mình.",
+    "text": "Đầu ngõ đã có mái che. Tôi vẫn đứng dưới mưa đợi một người.",
     "speech": "",
     "choices": []
   },
@@ -35,7 +35,7 @@
     "bg": 23,
     "who": "10",
     "when": "wave",
-    "text": "Lù ghép cảnh tôi vẫy tay trên cầu với cảnh cả nhà vẫy lại ở sân. Giữa hai cảnh là hai mùa mưa. Người xem chẳng ai nhận ra, trừ mẹ. Bà chỉ mái tóc mình, bảo cảnh sau bạc hơn nhiều.",
+    "text": "Hai cái vẫy tay cách nhau hai mùa mưa. Chỉ mẹ nhận ra nhờ mái tóc mình đã bạc.",
     "speech": "",
     "choices": []
   },
@@ -43,7 +43,7 @@
     "bg": 23,
     "who": "6",
     "when": "door",
-    "text": "Cả sân tối đi. Tiếng ô cửa mở ra từ đôi loa, sau đó là bóng tôi trên màn hình. Người ngồi ghế sau hỏi nhau cảnh này quay ở đâu. Tôi thấy mình mỉm cười trước cả khi Tủa kịp trả lời.",
+    "text": "Tiếng cửa sổ vang khắp sân. Trên màn ảnh của Tủa, tôi vẫn đang vẫy tay.",
     "speech": "",
     "choices": []
   },
@@ -123,7 +123,7 @@
     "bg": 16,
     "who": "5",
     "when": "lastbus",
-    "text": "Trong buổi chiếu, bố A Vàng đứng lên đính chính một chuyện. Người xin bác đợi không phải cô Hoa. Chính mẹ anh gọi từ bệnh viện, bảo bác cứ trừ buổi công hôm ấy vào tiền bà kiếm được.",
+    "text": "Bố A Vàng đứng lên đính chính. Người gọi xin đợi xe từ bệnh viện là mẹ anh, không phải cô Hoa.",
     "speech": "Cả đời bố bảo hôm đó ông tự quyết. Em có định sửa đoạn phim không?",
     "choices": [
       {
@@ -197,7 +197,7 @@
     "bg": 4,
     "who": "12",
     "when": "hold",
-    "text": "Bác Lý đặt hai tấm ảnh cạnh nhau. Hai nhà đã ngồi với các ông bà, lần lại từng nhánh họ. Người đứng cạnh ông ngoại vừa về thăm quê. Ông kể hai người từng dựng chợ cùng nhau, thân đến mức ai cũng gọi là anh em. Ông chỉ trùng tên với người nhà bên kia.",
+    "text": "Bác Lý đặt hai tấm ảnh cạnh nhau. Hai nhà đã hỏi rõ chuyện họ hàng.",
     "speech": "Bây giờ hai đứa tính sao thì tự nói với nhau nhé. Bác không đứng giữa nữa.",
     "choices": [
       {
@@ -223,7 +223,7 @@
     "bg": 5,
     "who": "F",
     "when": "cheat&admit",
-    "text": "Chúng tôi gặp bên suối. {focus} mang theo một mảnh giấy. Trên đó là những câu đã định hỏi tôi trong mấy đêm mất ngủ.",
+    "text": "Bên suối, {focus} mở tờ giấy ghi kín những câu hỏi.",
     "speech": "Tôi có thể tha thứ hoặc không. Dù thế nào cậu cũng phải để tôi tự chọn lúc trả lời.",
     "choices": [
       {
@@ -247,7 +247,7 @@
     "bg": 2,
     "who": "F",
     "when": "!date",
-    "text": "Chúng tôi đi tới gốc đào cùng lúc. {focus} hỏi dạo này tôi có gặp ai không. Tôi hỏi lại câu ấy. Cả hai nhìn nhau cười vì nhận ra mình vẫn chẳng giỏi mở đầu câu chuyện.",
+    "text": "Tới gốc đào, cả hai cùng hỏi “Có ai mới chưa?”",
     "speech": "Giữa hai đứa có còn điều gì chưa nói xong không?",
     "choices": [
       {
@@ -282,7 +282,7 @@
     "bg": 2,
     "who": "F",
     "when": "date&!rekindle",
-    "text": "{recall} Hoa đã rụng gần hết. Một khoảng đất trống vừa đủ cho hai người ngồi.",
+    "text": "{recall}",
     "speech": "Còn điều gì xứng đáng để mình thử lại không?",
     "choices": [
       {
@@ -293,13 +293,23 @@
         "result": "Tôi ngồi yên nghe câu trả lời đến tận chữ cuối."
       },
       {
-        "label": "Để mọi chuyện qua đi",
+        "label": "Chia tay trong im lặng",
         "effects": [
           "single",
           "apart",
           "mood+5"
         ],
         "result": "Hai người bước xuống dốc theo hai lối, lần này không ai ngoảnh lại."
+      },
+      {
+        "label": "Mình dừng lại. Đừng đợi mình nữa",
+        "effects": [
+          "single",
+          "apart",
+          "letgo"
+        ],
+        "when": "cheat",
+        "result": "Tôi không xin thêm một lần cuối. Người ấy cất điện thoại, bước qua tôi."
       }
     ]
   },
@@ -307,7 +317,7 @@
     "bg": 2,
     "who": "F",
     "when": "forgiven",
-    "text": "Một tháng sau chúng tôi mới dám ngồi cạnh nhau trên bậc đá. {focus} đã đem theo danh sách những điều cả hai cần thay đổi, có cả những ngày muốn ở một mình.",
+    "text": "Một tháng sau, hai đứa mới ngồi sát nhau trên bậc đá.",
     "speech": "Nếu lại có chuyện, lần này cậu sẽ làm gì?",
     "choices": [
       {
@@ -325,6 +335,14 @@
           "trust+6"
         ],
         "result": "Tuần đầu tiên, lời hứa chỉ là tới ăn sáng đúng giờ. Tôi tới sớm năm phút, ngồi đợi ở ngoài."
+      },
+      {
+        "label": "Cùng đặt giới hạn với người cũ",
+        "effects": [
+          "limits",
+          "respect+7"
+        ],
+        "result": "“Không cần đưa mật khẩu. Chỉ cần đừng bắt mình đoán.”"
       }
     ]
   },
@@ -332,7 +350,7 @@
     "bg": 5,
     "who": "N",
     "when": "apart",
-    "text": "Trên đường về, tôi cứ đưa tay định nhắn rằng mình đã xuống đến suối. Phải mất một lúc tôi mới hiểu từ nay tôi có thể về muộn mà không làm ai sốt ruột. Tôi chẳng biết có nên vui hay không.",
+    "text": "Tới suối, tôi suýt nhắn “Mình về rồi”.",
     "speech": "",
     "choices": []
   },
@@ -340,29 +358,38 @@
     "bg": 5,
     "who": "N",
     "when": "cheat&!date",
-    "text": "Tôi mang những lời giải thích đã tập từ tối hôm trước đi hết con đường ven suối. Khi tới đầu bản, tôi đã thôi tìm cách kể câu chuyện sao cho mình bớt có lỗi.",
+    "text": "Đi hết đường ven suối, tôi thôi tìm lời bào chữa.",
     "speech": "",
     "choices": []
   },
   {
-    "bg": 17,
-    "who": "8",
-    "text": "Mẹ đứng ngoài cổng trường chờ tôi với hai cái áo mưa.",
-    "speech": "Con bé Lù muốn bỏ học để đi quay đám cưới.",
+    "bg": 5,
+    "who": "F",
+    "text": "Tới ngã rẽ, {focus} bỗng dừng lại.",
+    "speech": "Cậu còn giữ ảnh hồi hội xuân không?",
     "choices": [
       {
-        "label": "Hỏi em muốn học nghề gì",
+        "label": "Giữ cả tấm cậu nhắm mắt",
         "effects": [
-          "family+10"
+          "photo",
+          "mood+4"
         ],
-        "result": "Em mở một danh sách trường đã lưu từ lâu."
+        "result": "“Tấm đó mình cười thật nhất.”"
       },
       {
-        "label": "Cho em thử làm phụ máy",
+        "label": "Có lúc mình suýt xóa hết",
         "effects": [
-          "rep+6"
+          "respect+4"
         ],
-        "result": "Lù về nhà với đôi chân đau và thẻ nhớ đầy."
+        "result": "“Mình cũng thế. Rồi sáng mai lại tìm trong thùng rác.”"
+      },
+      {
+        "label": "Gửi lại tấm hai đứa nhìn nhau",
+        "effects": [
+          "affection+5"
+        ],
+        "when": "date",
+        "result": "Người ấy đổi ngay hình nền điện thoại."
       }
     ],
     "mail": true
@@ -370,7 +397,7 @@
   {
     "bg": 4,
     "who": "N",
-    "text": "Bên bếp, bố mở ngăn kéo tìm tiền lẻ. Tôi nhìn thấy cuốn sổ chi tiêu mấy năm nay. Ở trang nào cũng có một khoản gạch dưới bằng mực xanh, dành cho con học nghề.",
+    "text": "Sổ của bố, trang nào cũng gạch dưới một dòng. “Tiền con học nghề.”",
     "speech": "",
     "choices": []
   }

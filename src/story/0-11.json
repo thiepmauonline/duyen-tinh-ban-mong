@@ -2,7 +2,7 @@
   {
     "bg": 20,
     "who": "N",
-    "text": "Mùa mận năm tôi hai mươi lăm tuổi, bưu tá đến nhà hai lần trong một tuần. Lần đầu đem thiệp cưới của Minh. Lần sau đem một chiếc hộp nhỏ chính tôi đã gửi cho mình.",
+    "text": "Năm tôi hai mươi lăm, thiệp cưới của Minh và chiếc hộp tôi từng gửi đi cùng tới.",
     "speech": "",
     "choices": []
   },
@@ -10,7 +10,7 @@
     "bg": 20,
     "who": "N",
     "when": "date",
-    "text": "Bên trong là hai bức ảnh chụp cùng một góc sân ở hai thời điểm khác nhau. Có lần chúng tôi đứng cạnh nhau. Có lần giữa hai đứa là cả một hàng người. Tôi đang định hỏi {focus} về năm năm tới.",
+    "text": "Hai tấm ảnh cùng góc sân. Tấm đầu chúng tôi cách nhau cả hàng người. Tấm sau, chẳng còn chỗ chen một ngón tay.",
     "speech": "",
     "choices": []
   },
@@ -18,7 +18,7 @@
     "bg": 20,
     "who": "N",
     "when": "!date",
-    "text": "Trong hộp là những mẩu giấy ghi điều tôi muốn làm trước tuổi ba mươi. Ngay đầu trang là chữ “cưới”, nét bút đậm đến thủng giấy. Tôi lật sang trang sau. Phía ấy còn rất rộng.",
+    "text": "Trước tuổi ba mươi phải cưới. Tôi từng viết đậm đến thủng giấy. Trang sau vẫn trắng.",
     "speech": "",
     "choices": []
   },
@@ -49,7 +49,7 @@
     "bg": 12,
     "who": "N",
     "when": "camera",
-    "text": "Cầm chiếc máy quá lâu mới thấy cổ tay em trai tôi đã phải chịu đựng những gì. Tôi hạ máy xuống, phát hiện bố đứng trước mặt từ lúc nào, trên tay cầm cái giá ba chân đóng bằng gỗ.",
+    "text": "Tôi vừa mỏi tay thì bố mang ra chân máy tự đóng.",
     "speech": "",
     "choices": []
   },
@@ -57,7 +57,7 @@
     "bg": 12,
     "who": "N",
     "when": "circle",
-    "text": "Lọ đựng thẻ nhớ dần đầy. Một thẻ chỉ có bảy giây trời mưa trên mái hiên. Một thẻ dài hai tiếng quay bữa cơm từ góc nhìn của cái nồi. Đố ai nhìn mà đoán được người quay.",
+    "text": "Một thẻ quay bảy giây mưa. Thẻ khác quay hai tiếng ăn cơm từ góc nhìn của cái nồi.",
     "speech": "",
     "choices": []
   },
@@ -65,7 +65,7 @@
     "bg": 12,
     "who": "N",
     "when": "letters",
-    "text": "Thư thứ sáu của Lù chỉ vỏn vẹn một dòng. “Ở đây ai cũng giỏi, em muốn về.” Tôi bỏ lá thư trả lời đầu tiên vào bếp lửa vì nó có quá nhiều lời khuyên. Lá thứ hai tôi chỉ hỏi mấy giờ xe đến.",
+    "text": "Lù viết “Em muốn về.” Tôi đốt lá thư đầy lời khuyên, chỉ hỏi mấy giờ xe tới.",
     "speech": "",
     "choices": []
   },
@@ -219,7 +219,7 @@
     "bg": 2,
     "who": "F",
     "when": "!date",
-    "text": "Tôi mang hộp giấy lên đồi đào, tính ngồi đọc một mình. {focus} ghé qua chào rồi rút từ trong túi ra mảnh thư viết dở. Cả hai đã có những điều định gửi đi mà cuối cùng lại cất lại.",
+    "text": "Trên đồi đào, {focus} cũng mang theo một lá thư viết dở.",
     "speech": "Cậu có muốn biết lúc ấy tôi định viết gì không?",
     "choices": [
       {
@@ -254,7 +254,7 @@
     "bg": 2,
     "who": "F",
     "when": "date&!afterletter",
-    "text": "{status} Dưới gốc cây cũ, tôi mang theo câu hỏi đã tập cả tháng.",
+    "text": "{status} Tôi chạm vào vết khắc trên gốc đào.",
     "speech": "Năm năm nữa, cậu muốn sáng dậy nhìn thấy gì?",
     "choices": [
       {
@@ -346,23 +346,30 @@
   },
   {
     "bg": 12,
-    "who": "9",
-    "text": "{answer} Bố ngồi ngoài thềm, tay vẫn cầm chiếc đèn pin đã hết điện.",
-    "speech": "Bố không hỏi đâu. Con muốn ngồi đây hay đi một vòng?",
+    "who": "F",
+    "text": "{answer} Một tin nhắn tới khi tôi vừa tắt đèn.",
+    "speech": "Hồi mới quen, cậu thích điều gì ở mình?",
     "choices": [
       {
-        "label": "Ngồi tựa vai bố",
+        "label": "Cách cậu nhìn mình",
         "effects": [
-          "family+8"
+          "affection+4"
         ],
-        "result": "Ông dịch sang bên, chừa đúng chỗ tôi vẫn ngồi hồi bé."
+        "result": "“Mình tưởng giấu kỹ lắm rồi.”"
       },
       {
-        "label": "Đi một vòng",
+        "label": "Cái tật nhắn tin lúc khuya",
         "effects": [
-          "health+6"
+          "mood+4"
         ],
-        "result": "Tôi thuộc lòng từng khúc quanh, kể cả trong tối."
+        "result": "“Vậy mai mình nhắn sớm hơn. Một phút.”"
+      },
+      {
+        "label": "Có những chuyện mình muốn giữ riêng",
+        "effects": [
+          "respect+3"
+        ],
+        "result": "“Ừ. Ngủ ngon nhé.”"
       }
     ],
     "mail": true
@@ -371,7 +378,7 @@
     "bg": 12,
     "who": "N",
     "when": "engaged",
-    "text": "Chúng tôi thống nhất chờ thêm một mùa gặt. Chừng ấy thời gian đủ để dành dụm, sắp xếp công việc và thử sống với những thói quen người kia vẫn giấu rất khéo trong buổi hẹn.",
+    "text": "Chúng tôi hẹn cưới sau một mùa gặt nữa.",
     "speech": "",
     "choices": []
   },

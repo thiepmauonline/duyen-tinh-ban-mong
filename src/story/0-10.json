@@ -2,7 +2,7 @@
   {
     "bg": 4,
     "who": "N",
-    "text": "Tôi quyết định ở lại thêm một vụ để tính chuyện lâu dài. Từ ngày tự kiếm ra tiền tôi vẫn nghĩ đồng nào mình kiếm được cũng là của mình. Giờ ngồi trước cuốn sổ của bố, tôi không còn chắc nữa.",
+    "text": "Tôi ở lại thêm một vụ. Kiếm được tiền rồi, tôi muốn chia sẻ với ai?",
     "speech": "",
     "choices": []
   },
@@ -69,7 +69,7 @@
     "bg": 13,
     "who": "N",
     "when": "ledger",
-    "text": "Tôi nhận ra tiền hàng chẳng hề thiếu. Vấn đề là hàng chục món nợ nhỏ chưa đến hạn cùng nằm trên một trang sổ. Khi tôi chỉ ra điều ấy, chị Thu giao luôn cho tôi việc chốt sổ cuối tháng.",
+    "text": "Sổ khớp từng đồng. Chị Thu giao tôi chốt sổ cuối tháng.",
     "speech": "",
     "choices": []
   },
@@ -124,7 +124,7 @@
   {
     "bg": 4,
     "who": "8",
-    "text": "Mẹ đặt cuốn sổ trước mặt tôi. Những con số không còn nhỏ như ngày Tết năm ấy.",
+    "text": "Mẹ mở sổ. Lần đầu tôi có tiền dư.",
     "speech": "Có tiền dư rồi, con muốn dành cho điều gì nhất?",
     "choices": [
       {
@@ -207,7 +207,7 @@
     "bg": 13,
     "who": "N",
     "when": "invest",
-    "text": "Tối hôm nhận thiết bị mới, tôi ngồi một mình giữa những thùng giấy. Lần đầu sau nhiều năm tôi thật sự thấy sợ khi nhìn xuống hai bàn tay. Từ giờ, cả tiền vốn lẫn hy vọng của tôi đều trông vào chúng.",
+    "text": "Ngồi giữa đống thiết bị mới, tôi chợt sợ mình đã liều quá.",
     "speech": "",
     "choices": []
   },
@@ -215,7 +215,7 @@
     "bg": 12,
     "who": "N",
     "when": "ring",
-    "text": "Tôi cất phong bì vào hòm. Chuẩn bị cho một đám cưới hóa ra dễ hơn nhiều so với hỏi một người xem họ mong chờ điều gì ở cuộc sống sau đó.",
+    "text": "Phong bì tiền cưới đã cất kỹ. Câu hỏi quan trọng nhất tôi vẫn chưa dám mở lời.",
     "speech": "",
     "choices": []
   },
@@ -248,7 +248,7 @@
     "bg": 16,
     "who": "N",
     "when": "far",
-    "text": "Đêm cuối của đợt đi xa, tôi nhớ lại sáu ngày đã khoanh trong lịch. Tôi chỉ về được hai. Những ngày còn lại, tôi gửi tiền, rồi tự thuyết phục mình rằng như vậy cũng gần giống có mặt.",
+    "text": "Sáu ngày khoanh trên lịch. Tôi chỉ về được hai.",
     "speech": "",
     "choices": []
   },
@@ -256,7 +256,7 @@
     "bg": 12,
     "who": "N",
     "when": "!far",
-    "text": "Suốt nửa năm ấy tôi hầu như ăn tối ở nhà. Bố thôi hỏi tôi bao giờ đi nữa. Thay vào đó ông hỏi đã có ai muốn dọn về ở gần đây chưa.",
+    "text": "Sáu tháng ăn cơm ở nhà. Tôi vẫn để trống chiếc ghế bên cạnh.",
     "speech": "",
     "choices": []
   },

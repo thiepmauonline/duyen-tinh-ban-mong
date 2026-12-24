@@ -1,69 +1,69 @@
 # Bốn hướng cho bộ phim của Lù
 @2.2
-* 1 10 - Trong lúc cả nhóm đợi đến lượt ném pao, Lù kéo tôi ra sau gian hàng. Phim dự thi của em chỉ được kể về một chuyện. Trên tay em là bốn tấm ảnh chụp bằng chiếc điện thoại mượn của mẹ.|Nếu chỉ còn đủ pin quay một cảnh, mình quay gì bây giờ?|Cái ghế trống trong tấm ảnh gia đình~empty,family+5~Ảnh nào của nhà tôi cũng thiếu một người. Lù bảo tại bố toàn đứng sau máy. Tôi nhìn lại. Có bức bố vẫn đứng đấy, mà ghế thì trống.|Cửa lớp học khóa trái ngày hội~library,skill+5~Bên kia cửa kính có một con thuyền gấp bằng trang sách. Lù áp tay lên kính chắn nắng để tôi nhìn rõ cái tên viết trên cánh buồm.|Chuyến xe cuối đợi mãi chưa chạy~lastbus,rep+5~Người lái xe cứ nhìn lên lối xuống núi. Trên ghế đầu là một chiếc hộp bọc khăn, không có ai trông.|Một cuộn băng bị rối trên sạp đồ cũ~tape,mood+5~Tôi nhặt chiếc bút chì cụt, thử xoay lõi băng. Bà bán hàng chặn tay tôi lại. “Đừng quay ngược. Hỏng mất tiếng người ta.”
+* 1 10 - Lù chìa bốn tấm ảnh. Phim dự thi chỉ đủ chỗ cho một câu chuyện.|Nếu chỉ còn đủ pin quay một cảnh, mình quay gì bây giờ?|Cái ghế trống trong tấm ảnh gia đình~empty,family+5~Ảnh nào của nhà tôi cũng thiếu một người. Lù bảo tại bố toàn đứng sau máy. Tôi nhìn lại. Có bức bố vẫn đứng đấy, mà ghế thì trống.|Cửa lớp học khóa trái ngày hội~library,skill+5~Bên kia cửa kính có một con thuyền gấp bằng trang sách. Lù áp tay lên kính chắn nắng để tôi nhìn rõ cái tên viết trên cánh buồm.|Chuyến xe cuối đợi mãi chưa chạy~lastbus,rep+5~Người lái xe cứ nhìn lên lối xuống núi. Trên ghế đầu là một chiếc hộp bọc khăn, không có ai trông.|Một cuộn băng bị rối trên sạp đồ cũ~tape,mood+5~Tôi nhặt chiếc bút chì cụt, thử xoay lõi băng. Bà bán hàng chặn tay tôi lại. “Đừng quay ngược. Hỏng mất tiếng người ta.”
 @3.0
 * 4 9 empty Bố bày những tấm ảnh Tết lên chiếu. Lạ một điều, ảnh nào cũng có cái ghế thấp cạnh hòm gỗ, kể cả tấm chỉ có ông bà. Năm nhà còn chưa có máy ảnh riêng cũng vậy.|Ai mà nhớ nổi chuyện từ thời ấy. Con thử hỏi mẹ xem?|Xin bố ngồi chụp đúng chỗ trống~sit,family+4~Bố ngồi xuống rồi đứng bật lên. “Cái ghế này thấp quá.” Ông bê nó vào buồng mẹ, quên mất ngoài sân còn ba cái y hệt.|Lật xem ngày chụp từng bức~dates,skill+5~Hầu hết đều chụp vào chiều cuối năm. Riêng tấm đầu tiên chụp giữa tháng Bảy. Mặt sau ghi “ngày nhận việc”.
 * 17 10 library Cô giáo mở cửa lớp. Trên cánh buồm giấy là tên cô hồi bé, trong lòng thuyền có ghi hai chữ “đã trả”. Cô kể hồi trước cả trường chỉ có một tủ sách chuyền tay.|Hay mình tìm những người đã đọc cuốn sách này?|Chép danh sách tên ở bìa cuối~names,skill+5~Tôi nhận ra tên mẹ mình. Bên cạnh có một dấu hỏi bằng bút đỏ, chỗ người khác được đóng dấu trả sách.|Sửa lại cái tủ trước đã~shelves,rep+6~Mặt sau tủ có một khe hẹp. Từ đó rơi ra ba thẻ mượn sách và một lá thư chưa bóc.
 * 16 5 lastbus A Vàng nhận ra ngay bức hình. Anh bảo hôm ấy nhà xe phải đợi thêm bốn mươi phút. Một người khách không có tên trong sổ đã đặt chỗ qua điện thoại.|Em muốn biết trong hộp có gì hay vì sao cả xe chịu đợi?|Vì sao không ai giục bác tài?~waiters,respect+5~“Ban đầu ai cũng giục. Đến khi biết người cần đi là ai thì cả xe xuống phụ tìm.” Anh đề nghị tôi hỏi cô Hoa ở chợ rau.|Chiếc hộp ấy của ai?~parcel,skill+5~“Của mẹ tôi. Bà đem theo từ bệnh viện dưới tỉnh.” A Vàng vẽ lại nút buộc bằng hai vòng dây dù.
 * 13 13 tape Chị Thu là người duy nhất ở thị trấn còn giữ một đầu đọc băng chạy được. Chị nghe tên bà bán hàng rồi ngồi nắn lại từng nếp nhăn trên dải băng nâu.|Băng mỏng lắm rồi. Mình chỉ nên cho chạy một lần.|Thu lại cả hai mặt với sự đồng ý của chủ băng~copy,skill+6~Bà bán hàng gật đầu với điều kiện bà được nghe đầu tiên. Đến phút thứ ba, bà nắm chặt bàn tay tôi.|Để bà nghe riêng bằng tai nghe~privacy,respect+8~Khi trả tai nghe bà hỏi tôi có biết người thợ mộc hay làm cửa sổ ở Bản Mây không.
 @4.4
-* 12 8 empty&sit Tôi bắt gặp mẹ trên chiếc ghế thấp. Bà ngồi sát sàn, hai bàn chân giữ căng một miếng vải. Mẹ khâu được một đoạn dài mới ngẩng lên. “Không ai mất đâu con. Hôm nhận việc, mẹ mải chụp cho mọi người nên quên ngồi vào. Từ đấy cứ chụp ảnh Tết là ông lại bê ghế ra trêu mẹ.”
-* 12 8 empty&dates Mẹ bảo ngày nhận việc ấy, bà vừa được chọn đi học nghề ở huyện. Nhà chụp ảnh mừng. Tối đó người chụp mới nhận ra ghế mẫu vẫn để trống vì mẹ nhất quyết tự bấm máy.
+* 12 8 empty&sit Mẹ ngồi xuống ghế. “Hôm ấy mẹ mải chụp ảnh nên quên ngồi. Ông cứ giữ ghế trống để trêu mẹ.”
+* 12 8 empty&dates Ảnh mừng mẹ được đi học nghề. Ghế trống vì mẹ nhất quyết tự bấm máy.
 * 12 8 empty Mẹ lấy một chiếc thước dây đã nứt trong hòm. Bà từng đo áo cho cả nhà bằng nó. Bố không nhớ hết chuyện ấy vì khi đó hai người còn chưa quen nhau.|Mẹ cứ nghĩ rồi sẽ có lúc học tiếp. Nháy mắt một cái đã đến lượt các con đi học.|Hỏi mẹ còn muốn học gì~pattern,family+7~Mẹ lôi ra một xấp mẫu áo cắt từ báo. Hình như mẹ đã đợi câu hỏi này rất lâu.|Nhờ mẹ kể lại trước máy quay của Lù~interview,rep+5~Mẹ đổi ý ba lần mới chịu ngồi xuống. Câu đầu tiên bà nói là nhắc Lù chỉnh lại tóc cho bà.
-* 17 8 library&names Mẹ nhận ra dấu hỏi. Ngày ấy mẹ mượn một cuốn truyện đem theo lúc xuống huyện học nghề. Mẹ đã gửi trả qua xe khách, nhưng từ đó chẳng ai thấy cuốn sách đâu nữa.
+* 17 8 library&names Mẹ đã trả sách qua xe khách. Từ đó chẳng ai thấy nó nữa.
 * 17 8 library&shelves Nét chữ trên thư rất giống chữ mẹ. Tôi đem về hỏi. Mẹ nhận ra tên người gửi là bạn cùng phòng trọ cũ, nhờ tôi đưa nguyên thư cho cô giáo.
 * 17 10 library Cô giáo gọi báo thư viện huyện sắp thanh lý một lô sách. Nếu kịp đến lấy trước thứ sáu, lớp học có thể giữ lại những cuốn còn lành.|Hay mình xin về làm một góc đọc ở bản?|Đặt xe chung với chuyến hàng của mẹ~books,money-1,rep+8~Sách về giữa một buổi chiều mưa. Cả nhà phải chăng dây phơi kín dưới mái để cứu những trang bị ướt.|Xin mỗi nhà một cuốn đọc xong~donate,rep+6~Đi hết bản được mười chín cuốn. Sáu cuốn cùng một tựa, nhưng mỗi nhà viết một lời nhắn khác nhau ngoài bìa.
 * 1 15 lastbus Cô Hoa chỉ tôi chiếc quang gánh hôm ấy. Người mọi người tìm là cô. Cô đi đón em gái mới sinh ở bệnh viện về, nhưng hai người lỡ nhau ở hai đầu chợ.|Cái thằng lái xe cứ tưởng cô bỏ quên con bé. Chính nó chạy bộ đi tìm.|Xin cô kể về người lái xe~driver,rep+7~Cô chỉ sang bố A Vàng đang ngồi ăn bánh. “Cái ông ấy chứ còn ai. Giờ thấy cô là đòi tiền chạy bộ.”|Thế còn cái hộp trên ghế?~box,skill+6~Cô cười. “Áo trẻ con cả đấy. Bà nhà xe gom về cho những ai vội quá không kịp mang.” 
-* 10 4 tape A Sùng, thợ mộc cùng bản, nghe mô tả rồi đi tìm bố. Bác thợ mộc đang mài đục ngoài sân. Bác bảo hồi trẻ từng cùng bà bán hàng góp tiền mua máy ghi âm để thu tiếng những người đi làm xa gửi về.|Bố tớ bảo cuộn đó là thư chung. Nhiều giọng lắm, muốn cho ai nghe phải hỏi từng nhà.|Gõ cửa từng nhà cùng bác~permission,family+7~Bác ghi tên bằng bút mực, ai chưa đồng ý để trống. Tới nhà thứ tư, chúng tôi gặp một người xin được ghi lời đáp.|Chỉ quay cách bác sửa chiếc máy cũ~machine,skill+7~Bác chỉ tôi cách chỉnh đầu từ. Tới lúc băng chạy êm, bác lại ngồi lặng, tay vẫn giữ chặt nút dừng.
+* 10 4 tape Bố A Sùng và bà bán hàng từng mua chung máy ghi âm để người đi xa gửi lời về bản.|Bố tớ bảo cuộn đó là thư chung. Nhiều giọng lắm, muốn cho ai nghe phải hỏi từng nhà.|Gõ cửa từng nhà cùng bác~permission,family+7~Bác ghi tên bằng bút mực, ai chưa đồng ý để trống. Tới nhà thứ tư, chúng tôi gặp một người xin được ghi lời đáp.|Chỉ quay cách bác sửa chiếc máy cũ~machine,skill+7~Bác chỉ tôi cách chỉnh đầu từ. Tới lúc băng chạy êm, bác lại ngồi lặng, tay vẫn giữ chặt nút dừng.
 @6.1
-* 4 N empty Lúc bác Lý hỏi về ảnh họ hàng, tôi đã hiểu vì sao mẹ muốn ghi tên đằng sau mỗi tấm. Có những chuyện mình nhớ bằng tay, bằng mắt, đến lúc người khác hỏi thì chỉ nhớ được một nửa.
+* 4 N empty Giờ tôi hiểu vì sao mẹ cứ ghi tên sau mỗi tấm ảnh.
 * 4 N library Trong lúc đợi bác tìm cuốn sổ, tôi đóng dấu những cuốn sách vừa gom. Tôi để cạnh mỗi tên người mượn một dòng cho họ viết điều muốn nhắn đến người đọc sau.
 * 16 N lastbus Lù gọi từ bến. Em đã xin phép được quay một vòng xe. Tôi nhắc em đừng để mải tìm nhân vật trong phim mà quên hỏi người ta có muốn xuất hiện hay không.
 * 10 N tape Từ hôm nghe chuyện thư ghi âm, tôi hay để ý khoảng trống sau mỗi lời nói. Có những cái tên khó đọc thành tiếng. Người kể phải dừng lại một lúc mới có thể kể tiếp.
 @7.3
 * 11 8 pattern Mẹ đặt xấp mẫu áo vào vali của tôi, nhờ hỏi giúp chỗ bán giấy rập. Trong những ngày tôi bận chọn đường đi, mẹ cũng đã âm thầm chọn cho mình một lối mới.
 * 4 10 interview Đoạn mẹ kể chuyện được Lù dựng thử thành ba phút. Mẹ chê mình nói dài, bắt em cắt. Xem đến bản ngắn, mẹ lại tiếc nhất câu từng bắt bỏ.
-* 17 10 library Lù đặt ba viên đá lên bệ cửa làm lịch trực. Mỗi đứa trẻ mượn sách xong phải úp một viên xuống để cô biết đã có người ghé. Chỉ đến trưa thì cả ba viên đều bị lật.
-* 6 5 lastbus&driver Bố A Vàng xin xem bản nháp. Tới đoạn nhắc chuyện chạy bộ, ông cười to đến nỗi con trai phải tua lại mới nghe được câu tiếp. “Hồi ấy bố chạy nhanh hơn con bây giờ nhiều.”
+* 17 10 library Ba viên đá đánh dấu lượt mượn sách. Chưa tới trưa, cả ba đã lật.
+* 6 5 lastbus&driver Xem bản nháp, bố A Vàng cười. “Hồi ấy bố chạy nhanh hơn con nhiều.”
 * 6 5 lastbus&box Lúc sang xe, A Vàng cho tôi xem ngăn đồ dự phòng dưới ghế đầu. Trong đó vẫn có một bộ áo trẻ mới giặt. Mẹ anh thay mỗi tuần dù chẳng mấy khi có người dùng.
-* 14 10 tape&permission Lù lập danh sách những nhà cho phép dùng giọng trong phim. Người không đồng ý đầu tiên cũng là người giúp em nhiều nhất. Bác cho mượn phòng để thu lời kể, rồi lặng lẽ đi ra.
+* 14 10 tape&permission Có người cho Lù mượn cả phòng thu, chỉ xin đừng dùng giọng mình.
 * 14 10 tape&machine Bản dựng của em chỉ có tiếng bánh răng và bàn tay bác thợ. Tôi ngạc nhiên vì dù không nghe một câu nào, mình vẫn nhận ra đúng chỗ bác suýt khóc.
 @8.1
-* 12 10 - Lù gọi điện lúc tôi vừa xong việc. Phim đã qua vòng chọn đầu tiên. Để đi tiếp, em cần nộp một bản dựng có phụ đề và lên huyện trả lời phỏng vấn đúng ngày nhà mình thu ngô.|Em bỏ vòng này cũng được. Năm sau còn thi được mà, phải không?|Gửi tiền thuê người phụ bố mẹ~sponsor,money-1,family+8~Lù hứa trả lại khi có tiền. Tôi nhắc em đem theo áo khoác, trên huyện sáng sớm nhiều sương.|Cùng em xin đổi lịch phỏng vấn~appeal,rep+5~Chúng tôi soạn thư suốt một tối. Câu khó nhất là câu nhờ người ta thông cảm mà không thấy mình nhỏ đi.|Hỏi xem chính em muốn gì~decide,respect+6~“Em muốn đi. Nhưng em muốn tự tìm cách.” Tôi để em nói tiếp. Lù đã hỏi được một nhóm bạn muốn đổi ngày công.
+* 12 10 - Phim của Lù qua vòng đầu. Lịch phỏng vấn trùng ngày thu ngô.|Em bỏ vòng này cũng được. Năm sau còn thi được mà, phải không?|Gửi tiền thuê người phụ bố mẹ~sponsor,money-1,family+8~Lù hứa trả lại khi có tiền. Tôi nhắc em đem theo áo khoác, trên huyện sáng sớm nhiều sương.|Cùng em xin đổi lịch phỏng vấn~appeal,rep+5~Chúng tôi soạn thư suốt một tối. Câu khó nhất là câu nhờ người ta thông cảm mà không thấy mình nhỏ đi.|Hỏi xem chính em muốn gì~decide,respect+6~“Em muốn đi. Nhưng em muốn tự tìm cách.” Tôi để em nói tiếp. Lù đã hỏi được một nhóm bạn muốn đổi ngày công.
 @9.0
-* 13 10 appeal Ban tổ chức trả lời sau ba hôm. Họ cho Lù phỏng vấn qua cuộc gọi hình ảnh. Em chọn đứng giữa nương để người ta thấy luôn vì sao mình không thể đến đúng ngày.
-* 13 10 sponsor Lù mang về một tấm thẻ đeo có in tên em và hai chữ “tác giả”. Thẻ được cất trong túi bóng sạch sẽ, còn tấm vé xe em ghim vào sổ nợ của tôi.
-* 13 10 decide Lù cho tôi xem ảnh đám bạn đang cõng ngô xuống dốc. Một đứa mặc áo trái, một đứa mất dép. Ai cũng đang cười đến nhắm tịt mắt.
+* 13 10 appeal Lù được phỏng vấn trực tuyến. Em chọn đứng giữa nương.
+* 13 10 sponsor Lù khoe thẻ “Tác giả”. Vé xe thì em ghim vào sổ nợ của tôi.
+* 13 10 decide Trong ảnh Lù khoe, cả nhóm cõng ngô xuống dốc, cười nghiêng ngả.
 @10.1
 * 23 10 empty Trong phim của Lù, chiếc ghế thấp đi qua ba căn nhà. Cảnh cuối quay đúng chỗ mẹ ngồi may. Bà ngồi ở hàng đầu, nắm tay bố, bàn chân vẫn nhịp như đang đạp máy.|Mẹ muốn em kết phim ở lúc mẹ đứng dậy hay lúc mẹ ngồi xuống nhỉ?|Để mẹ tự chọn đoạn cuối~cut,family+7~Mẹ chọn cảnh xách ghế sang nhà hàng xóm. “Ngồi yên mãi thế mẹ đau lưng.”|Xin quay thêm cảnh mẹ bước vào lớp~newstart,rep+7~Hôm ấy mẹ chưa đăng ký học. Vì muốn giúp Lù quay xong cảnh, bà điền thật cả mẫu đơn.
 * 17 10 library Một em bé đến trả cuốn truyện đã mất bìa. Dòng chữ ở trang cuối là tên mẹ. Cuốn sách gửi nhờ xe năm nào đã đi qua ba lớp học trước khi trở lại đây.|Giờ có nên đóng dấu trả sách muộn không nhỉ?|Đóng dấu ngày hôm nay, đem khoe mẹ~stamp,family+7~Mẹ đọc ngày rồi cười. “Nếu thư viện tính lãi, chắc phải bán cả nhà.”|Viết thư cho người giữ sách cuối cùng~penpal,rep+8~Một tuần sau em bé mang đến lá thư đáp dài ba trang, trong đó có lời mời mở thêm tủ sách ở bản bên.
-* 16 5 lastbus Trong buổi chiếu, bố A Vàng đứng lên đính chính một chuyện. Người xin bác đợi không phải cô Hoa. Chính mẹ anh gọi từ bệnh viện, bảo bác cứ trừ buổi công hôm ấy vào tiền bà kiếm được.|Cả đời bố bảo hôm đó ông tự quyết. Em có định sửa đoạn phim không?|Mời hai bác kể lại cùng nhau~twovoices,rep+9~Hai người tranh nhau nói đến khi máy hết pin. Cuối cùng bà bảo ông đợi thêm chút nữa, bà chưa kể xong.|Ghi thêm lời của mẹ ở cuối phim~credit,family+7~Bà không chịu ghi tên thật, chỉ nhận bốn chữ “người gọi chuyến cuối”. Lần này ông không tranh phần.
+* 16 5 lastbus Bố A Vàng đứng lên đính chính. Người gọi xin đợi xe từ bệnh viện là mẹ anh, không phải cô Hoa.|Cả đời bố bảo hôm đó ông tự quyết. Em có định sửa đoạn phim không?|Mời hai bác kể lại cùng nhau~twovoices,rep+9~Hai người tranh nhau nói đến khi máy hết pin. Cuối cùng bà bảo ông đợi thêm chút nữa, bà chưa kể xong.|Ghi thêm lời của mẹ ở cuối phim~credit,family+7~Bà không chịu ghi tên thật, chỉ nhận bốn chữ “người gọi chuyến cuối”. Lần này ông không tranh phần.
 * 14 13 tape Cuộn băng cũ trở về tay bà chủ sạp trong một cái hộp mới. Bà lôi từ đáy quầy ra cuộn thứ hai, trên nhãn có ghi “Để trống cho người về”.|Bà muốn gửi thư ngược lại, nhưng mấy người trong băng có người đã chuyển đi rồi.|Giúp bà tìm qua những nhà đồng ý liên lạc~post,rep+8~Chúng tôi tìm được ba địa chỉ. Bà tập nói câu chào tới năm lần, lần thứ sáu lại chỉ cười.|Dành buổi thu cho con cháu trong nhà bà~heir,family+8~Đứa cháu nhỏ cứ chờ máy trả lời. Bà giải thích phải đợi mười năm nữa, đến lúc tự nó nghe lại.
 @11.4
 * 4 10 - Một phong bì gửi từ huyện đến đúng lúc cả nhà đang chia tiền chợ. Lù không được giải nhất. Em được mời theo một đoàn phim nhỏ sáu tháng, tự lo tiền ăn ở tháng đầu.|Nếu em đi, ai sẽ quay nốt những chuyện ở đây?|Nhận cầm máy thay em~camera,skill+8~Lù mất hai tối dạy tôi lấy nét. Em dặn khi không biết quay gì thì cứ đợi người trong khung hình quay lưng.|Tập hợp mấy người từng xuất hiện trong phim~circle,rep+8~Mỗi người nhận quay một ngày. Bố xin quay ngày mưa, vì hôm ấy ông không phải ra đồng.|Gợi ý em vừa học vừa viết thư về~letters,family+8~Lù bảo tôi hứa phải trả lời bằng giấy. Tôi đi mua mười hai chiếc phong bì, đủ cho mỗi đứa sáu lần.
 @12.1
-* 12 N camera Cầm chiếc máy quá lâu mới thấy cổ tay em trai tôi đã phải chịu đựng những gì. Tôi hạ máy xuống, phát hiện bố đứng trước mặt từ lúc nào, trên tay cầm cái giá ba chân đóng bằng gỗ.
-* 12 N circle Lọ đựng thẻ nhớ dần đầy. Một thẻ chỉ có bảy giây trời mưa trên mái hiên. Một thẻ dài hai tiếng quay bữa cơm từ góc nhìn của cái nồi. Đố ai nhìn mà đoán được người quay.
-* 12 N letters Thư thứ sáu của Lù chỉ vỏn vẹn một dòng. “Ở đây ai cũng giỏi, em muốn về.” Tôi bỏ lá thư trả lời đầu tiên vào bếp lửa vì nó có quá nhiều lời khuyên. Lá thứ hai tôi chỉ hỏi mấy giờ xe đến.
+* 12 N camera Tôi vừa mỏi tay thì bố mang ra chân máy tự đóng.
+* 12 N circle Một thẻ quay bảy giây mưa. Thẻ khác quay hai tiếng ăn cơm từ góc nhìn của cái nồi.
+* 12 N letters Lù viết “Em muốn về.” Tôi đốt lá thư đầy lời khuyên, chỉ hỏi mấy giờ xe tới.
 @14.1
 * 23 10 - Lù về bản sau khi làm hết hợp đồng. Em gầy đi, nói ít hẳn. Lần đầu tiên đặt máy xuống giữa hai đứa, em xoay ống kính về chính mình.|Hồi đi, em cứ muốn quay cho người ta biết nhà mình đẹp. Sao về rồi em chỉ muốn quay những lúc nhà mình cãi nhau?|Có lẽ vì em đã thôi sợ bị người ngoài chê~real,trust+4~“Cũng có thể vì em nhớ cả lúc bị mắng.” Lù gạt tóc khỏi trán. Tôi suýt giơ tay vuốt như hồi em còn bé.|Hỏi mọi người có sẵn lòng kể phần khó nói không~respectfilm,rep+6~Bố nhận kể đầu tiên, với điều kiện mẹ không được ngắt lời. Mẹ bảo thế thì quay đến sang năm.|Có chuyện mình chỉ cần kể cho nhau nghe~homefilm,family+7~Em tắt máy. Tôi nghe lần đầu về một ngày trên trường quay mà suốt hai năm qua em không dám kể với ai.
 @15.1
 * 23 N empty&cut Trên màn chiếu, mẹ xách chiếc ghế nhỏ đi qua hàng rào. Bà mẹ của mười năm sau đang ngồi đúng chiếc ghế ấy ở hàng đầu. Vẫn hai bàn chân giữ căng một tấm vải.
 * 23 N empty&newstart Từ ngày quay cảnh bước vào lớp, mẹ chưa từng bỏ buổi nào. Lù phải sửa dòng giới thiệu nhân vật trong phim. Sau tên mẹ giờ có thêm hai chữ “thợ may”.
-* 17 N library&stamp Tấm thẻ mượn sách của mẹ được ép kính cạnh cửa lớp. Trẻ con đếm số năm quá hạn rồi rủ nhau tìm một cuốn có thể phá kỷ lục ấy. Cô giáo vội nhắc cho rõ là phải trả sách đúng ngày.
-* 17 N library&penpal Chiếc xe chở sách đầu tiên đến bản bên khi tôi vừa bước xuống sân. Cô bé viết cho tôi ba trang thư ngày ấy giờ đã cao hơn tôi. Em chìa tay đòi thư, đúng như đã hẹn.
+* 17 N library&stamp Bọn trẻ thi tìm cuốn sách quá hạn lâu hơn cuốn của mẹ. Cô giáo hốt hoảng.
+* 17 N library&penpal Xe sách vừa đến, cô bé viết cho tôi ba trang thư đã chìa tay đòi thư trả lời.
 * 16 N lastbus&twovoices Trong phim, bác tài đợi vợ kể hết. Lần đầu tiên người ta thấy hai người ngồi cạnh nhau trên cùng một chuyến xe, không ai bận thu vé hay đếm khách.
 * 16 N lastbus&credit Người gọi chuyến cuối có mặt ở hàng đầu, lần này không giấu tên nữa. Lù mời bà đứng lên. Bà bảo mọi người cứ ngồi yên, bà còn phải đếm cho đủ khách.
-* 14 N tape&post Bà bán hàng mang đến ba lá thư. Một bức gửi từ rất xa, chữ viết nghiêng xuống vì người gửi tì lên đầu gối trên chuyến tàu về quê. Bà đọc chậm từng dòng để máy thu kịp.
+* 14 N tape&post Bà bán hàng đọc ba lá thư. Từng chữ một, để máy thu kịp.
 * 14 N tape&heir Đứa bé trong cuộn băng đã đủ lớn để tự bấm nút phát. Nghe tiếng mình hỏi sao máy không trả lời, nó cúi xuống sát micro, đáp rõ to. “Tớ đây. Tớ nhớ cậu.”
 
 # Độc thoại và cơ hội từ tính cách ban đầu
 @3.1
-* 5 N sincere Từ bé tôi đã có một tật. Cứ nói dối là tôi phải nhìn đi nơi khác. Thế nên khi Lù hỏi tôi có thích {focus} không, tôi đã nhìn thẳng vào mắt em và nói điều thật nhất lúc ấy. Tôi sợ mất một người bạn.
-* 5 N driven Trong cuốn sổ mang về bản, tôi dành hẳn ba trang để tính xem muốn mở một cửa hàng thì mỗi tháng phải để dành bao nhiêu. Không có trang nào tính đến chuyện tôi lại muốn ở gần một người.
-* 5 N romantic Trong túi áo tôi vẫn còn mẩu giấy gói bánh hôm đi hội. Bên trong là một cánh đào tôi nhặt được khi đứng cạnh {focus}. Tôi bật cười khi nghĩ nếu ai lục túi mình, họ sẽ chỉ thấy rác.
-* 5 N bold Tôi có thể một mình bắt xe đi xa, có thể đứng giữa chợ mặc cả cả buổi. Vậy mà muốn hỏi {focus} một câu, tôi phải đi tới đi lui hết cây cầu này ba lượt.
-* 5 N homely Lúc gọi về, tôi chỉ định hỏi mẹ cần mua gì. Rốt cuộc tôi đứng bên bờ suối nghe mẹ kể chuyện lần đầu bố dắt mẹ về nhà. Bố đã đi nhanh quá, đến cổng rồi mới biết mẹ còn ở tận đầu ngõ.
+* 5 N sincere Lù hỏi tôi có thích {focus} không. Tôi nhìn thẳng vào mắt em. “Sợ mất một người bạn lắm.”
+* 5 N driven Tôi dành ba trang sổ để tính vốn mở tiệm. Chưa trang nào tính đến chuyện muốn ở gần {focus}.
+* 5 N romantic Trong giấy gói bánh là cánh đào tôi nhặt bên {focus}. Ai lục túi chắc tưởng rác.
+* 5 N bold Tôi dám bắt xe đi xa một mình. Muốn hỏi {focus} một câu lại đi đi về về ba lượt cầu.
+* 5 N homely Mẹ kể lần đầu bố đưa mẹ về ra mắt. Đến cổng bố mới biết mẹ vẫn ở tận đầu ngõ.
 @5.1
 * 0 10 sincere Lù cầm máy chạy theo tôi. Em muốn phỏng vấn một người lớn xem từng có chuyện gì phải giấu bố mẹ không. Tôi bảo em chọn đúng người mà sai giờ rồi.|Có một lần thôi cũng được. Em hứa cho xem trước khi dựng.|Kể lần đầu lĩnh lương mình đã tiêu hết~firstpay,family+6~Nửa tiền mua quà cho nhà, nửa còn lại để trả tiền xe. Lù cười suốt vì hồi ấy nó tưởng tôi giàu lắm.|Thú nhận có lúc mình muốn chuyển nghề~changejob,skill+5~Tôi nói xong mới nhận ra bố đứng bên kia hàng rào. Ông hỏi tôi thích nghề gì, giọng chẳng hề giận.
 * 13 13 driven Chị Thu đưa tôi xem ba căn nhà cho thuê, dặn đừng vội hỏi giá. “Đứng ngoài này một tiếng xem có bao nhiêu người đi qua đã.”|Theo em, chỗ nào đáng thuê nhất?|Căn ngay chỗ xe dừng~footfall,skill+7~Chị cho tôi đứng thử bán ô giữa cơn mưa. Khách cần nhất lúc xuống xe lại là người chỉ đường.|Căn khuất có chỗ cho khách ngồi lâu~workroom,rep+6~Chúng tôi kê thử một cái bàn. Có bác hàng xóm ghé vào xin chơi cờ, thế là có vị khách đầu.
@@ -71,22 +71,22 @@
 * 1 11 bold Dì Súa gọi với theo tôi giữa chợ, hỏi bao giờ mới có chuyện vui. Mấy người quanh đó chợt ngừng tay. Ngày thường tôi hay giả vờ không nghe thấy.|Dì chỉ hỏi để còn dành phần quà thôi mà.|Đề nghị dì đừng hỏi chuyện riêng giữa chợ~boundary,respect+7~Dì phẩy tay. Nhưng bữa sau có người hỏi thế, chính dì bảo người ta ra mua rau đi cho đỡ rảnh.|Hỏi lại dì có muốn đi chơi xa cùng mẹ không~trip,family+6~Dì quay ngoắt sang mẹ. “Chị nói gì với nó rồi?” Hóa ra hai bà đã bàn chuyện đi chơi từ năm ngoái.
 * 4 8 homely Mẹ mở cái hộp thiếc đựng nút áo, lấy ra một chiếc nhẫn đồng nhỏ. Bố tự uốn cho mẹ trước ngày hai người cưới. Bây giờ không ngón nào còn đeo vừa.|Mẹ định đem nấu lại cho thành đôi khuyên tai. Con thấy sao?|Xin giữ lại hình dáng cũ trên một mặt dây~pendant,family+7~Bố tìm ngay sợi dây da. Vậy là buổi hẹn của hai người tối đó diễn ra ở tiệm sửa giày.|Tặng thêm mẹ một đôi khuyên để mẹ tự chọn~earrings,money-1,family+9~Mẹ đem cả hai thứ ra thử đi thử lại. Bố ngồi chờ, lần này không bỏ đi trước nữa.
 @8.2
-* 12 N firstpay Tôi mở ứng dụng ngân hàng, nhìn tiền lương mới về rồi chuyển hẳn một khoản sang sổ tiết kiệm. Nếu gặp lại mình ngày lĩnh lương đầu tiên, tôi vẫn muốn bảo cứ mua quà đi. Hôm ấy cả nhà vui lắm.
-* 12 9 changejob Bố nhắn vỏn vẹn một dòng. “Con đã thử cái nghề nói hôm trước chưa?” Tin nhắn gõ không dấu, sai vài chữ. Bố phải nhờ Lù cài bàn phím. Tôi nhìn nó lâu hơn cả bảng lương.
-* 13 N footfall Từ hôm đứng bán ô, tôi giữ trong túi một xấp bản đồ vẽ tay. Có khách đi lạc quay lại đưa tôi một tờ, thêm vào đó địa chỉ nơi bán bữa sáng ngon nhất phố.
-* 13 N workroom Tôi nhận ra lúc nào mình cũng tìm một chiếc bàn giống chiếc bàn trong căn nhà khuất ấy. Chỗ ngồi lâu được, có người đến xin chơi cờ, không ai giục trả tiền.
-* 20 N petal Lù gửi đoạn phim bốn giây, cánh hoa khô trong tay tôi bỗng đỏ lên rồi trở lại trên cành. Tôi xem đi xem lại. Giá mà có thể tua ngược một buổi chiều dễ dàng như thế.
-* 20 N diary Trang giấy kẹp cánh đào đã ố một vệt nhỏ. Tôi đọc lại dòng chữ cũ, nhận ra điều mình từng ước đã xảy ra từ lâu mà chẳng kịp viết một dòng cảm ơn.
-* 1 11 boundary Dì Súa gọi điện báo hôm qua dì gặp người muốn hỏi số của tôi. Dì đã từ chối. Tới cuối cuộc gọi dì mới nói thêm, hơi ngượng. “Dì nhớ rồi đấy nhé.”
-* 16 8 trip Ảnh mẹ và dì Súa đứng ở bến xe tới trước cả tin nhắn báo đã lên đường. Cả hai cùng mặc áo mới. Bố tôi được phân công tưới rau và không được gọi hỏi bao giờ về.
-* 4 N pendant Trong bức ảnh bố vừa gửi, sợi dây da ló ra khỏi cổ áo mẹ. Bố chụp đúng lúc bà đang cười, nhìn trẻ hơn cả ngày tôi còn bé.
-* 4 N earrings Mẹ gửi ảnh chụp một bên tai. Tôi phải gọi lại hỏi mới biết hôm nay là lần đầu bà đeo đôi khuyên mới đi chợ. Bà muốn tôi là người đầu tiên trông thấy.
+* 12 N firstpay Lương về. Tôi vẫn nhớ lần tiêu hết tháng lương đầu mua quà.
+* 12 9 changejob Bố nhắn “Thử nghề mới chưa con?”
+* 13 N footfall Một vị khách vẽ thêm quán ăn sáng lên bản đồ tôi tặng.
+* 13 N workroom Tôi vẫn tìm chiếc bàn khuất, nơi chẳng ai giục mình về.
+* 20 N petal Lù gửi bốn giây phim. Cánh đào trong tay tôi đỏ lên.
+* 20 N diary Trang ép cánh đào đã ố vàng. Tôi vẫn nhớ hôm ấy trời nắng.
+* 1 11 boundary Dì Súa gọi. “Có người xin số cháu. Dì bảo tự đi mà hỏi.”
+* 16 8 trip Mẹ và dì Súa gửi ảnh ở bến xe. Cuối cùng hai người đã đi.
+* 4 N pendant Trong ảnh bố chụp, mẹ đeo mặt dây làm từ chiếc nhẫn cũ.
+* 4 N earrings Mẹ gửi ảnh đôi khuyên mới, mỗi lần một bên tai.
 
 @4.4
 * 4 N bus Mẹ lôi từ sổ chi tiêu ra tờ báo đóng cửa xưởng. Mặt sau là hình bố vẽ hai người ngồi trên một chiếc va li. {busmemory}
 * 1 N vow Lù chỉ cho tôi đường chỉ bên hông quả pao. “Tay áo của cả hai đứa đấy. Mỗi năm ở nhà em khâu thêm một miếng.” {paomemory}
 * 13 N craft Chị Thu trải tấm lanh lên bàn. Chị đã nhuộm chàm, đun cho tan sáp rồi phơi khô. Giữa nền xanh, hàng nét nghiêng của tôi hiện lên trắng ngà. {waxmemory}
-* 12 N envelope Trong thư, mẹ vẽ cách nối hai đầu sợi lanh. Dưới hình vẽ chỉ có một dòng. “Hôm con đi, mẹ giận nên chưa kịp chỉ nốt. Bao giờ về, mẹ chờ con làm thử.” {inkmemory}
+* 12 N envelope Mẹ vẽ cách nối sợi lanh. “Hôm con đi, mẹ giận nên chưa chỉ nốt. Về làm thử nhé.” {inkmemory}
 @15.4
 * 4 N bus Trên vách bếp, bức vẽ hai người ngồi trên va li đã ngả vàng. Bố vừa vẽ thêm hai cặp kính. “Giờ đến lượt con phải đeo rồi.”
 * 1 N vow Lù tung quả pao cũ sang cho tôi. Lần này em khâu thêm một miếng vải bé xíu từ tay áo của bố. Ông đứng ở giữa, dang tay đòi đến lượt mình.

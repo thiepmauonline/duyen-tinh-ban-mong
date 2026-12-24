@@ -1,15 +1,8 @@
 import { Component, useState, useEffect, useRef, type ReactNode } from 'react'
 import { Journal } from './Journal'
 import { createRoot } from 'react-dom/client'
-import { motion } from 'motion/react'
 import {
-  BookOpen,
-  Settings,
-  Volume2,
-  VolumeX,
   Play,
-  Images,
-  HelpCircle,
   X,
   ChevronRight,
   Menu,
@@ -29,6 +22,7 @@ import '@fontsource/be-vietnam-pro/600.css'
 import '@fontsource/dancing-script/700.css'
 import '@fontsource/playfair-display/700.css'
 import './style.css'
+import { Library } from './shorts/Library'
 import {
   actor,
   limit,
@@ -315,7 +309,7 @@ function App() {
   })
   useEffect(() => {
     function key(e: KeyboardEvent) {
-      if (e.repeat) return
+      if (e.repeat || (!playing && !modal)) return
       if (e.key === 'Escape') show(modal ? '' : playing ? 'Tạm dừng' : 'Cài đặt')
       if (modal || !playing || (e.target instanceof HTMLButtonElement && e.key === 'Enter')) return
       if (e.key === ' ') e.preventDefault()
@@ -739,6 +733,10 @@ function App() {
       case 'Sao lưu và khôi phục':
         return (
           <>
+            <small>
+              Các ô và tệp bên dưới dành cho truyện dài. Truyện ngắn được tự lưu riêng trong trình duyệt
+              này.
+            </small>
             {[1, 2, 3].map((i) => {
               let a = load('slot' + i)
               return (
@@ -799,9 +797,10 @@ function App() {
       case 'Trợ giúp':
         return (
           <p>
-            Chạm vào lời thoại hoặc bấm Tiếp theo để hiện cả câu. Bấm lần nữa để đọc câu kế tiếp. Dùng
-            phím cách hoặc Enter và phím số khi chọn. Tự động dừng khi bạn cần lựa chọn. Điện thoại nhận
-            thư trong truyện. Quan hệ, tiền và ký ức ảnh hưởng đến tương lai. Chương chuyển tự động. Chạm
+            Trong truyện ngắn, chọn câu trả lời để đi tiếp. Mỗi truyện tự lưu riêng. Với truyện dài, chạm
+            vào lời thoại hoặc bấm Tiếp theo để hiện cả câu. Bấm lần nữa để đọc câu kế tiếp. Dùng phím
+            cách hoặc Enter và phím số khi chọn. Tự động dừng khi bạn cần lựa chọn. Điện thoại nhận thư
+            trong truyện. Quan hệ, tiền và ký ức ảnh hưởng đến tương lai. Chương chuyển tự động. Chạm
             tiêu đề để đọc tiếp ngay. Nhật ký có phần tóm tắt và toàn văn theo chương. Game tự nhớ lần
             chơi gần nhất trên trình duyệt này. Chọn mở đầu mới sẽ thay phiên cũ. Mở ☰ để quay lại
             chương cũ.
@@ -904,75 +903,7 @@ function App() {
     <main className={prefs.reduce ? 'reduce' : ''} onClickCapture={() => ping()}>
       <div className="land" />
       {!playing ? (
-        <>
-          <div className="petals">
-            {Array.from({ length: 17 }, (_, i) => (
-              <i
-                key={i}
-                style={{
-                  left: ((i * 37) % 99) + '%',
-                  animationDelay: -i * 2.7 + 's',
-                  animationDuration: 9 + (i % 7) + 's',
-                }}
-              />
-            ))}
-          </div>
-          <div className="utils">
-            <button aria-label="Âm thanh" onClick={() => configure({ on: !prefs.on })}>
-              {prefs.on ? <Volume2 /> : <VolumeX />}
-            </button>
-            <button aria-label="Trợ giúp" onClick={() => show('Trợ giúp')}>
-              <HelpCircle />
-            </button>
-          </div>
-          <div className="home">
-            <div className="brand">
-              <div className="orn">
-                <Mountain />
-              </div>
-              <h1>
-                Duyên Tình
-                <br />
-                <span>Bản Mông</span>
-              </h1>
-              <div className="orn">◆</div>
-              <p>
-                Mỗi lựa chọn là một ngã rẽ.
-                <br />
-                Mỗi ngã rẽ là một cuộc đời.
-              </p>
-            </div>
-            <nav>
-              {save && (
-                <button className="gold" onClick={() => resume(save)}>
-                  <Play />
-                  <span className="resume-label">
-                    Tiếp tục
-                    <small>
-                      {g.name} · {end ? 'Đã hoàn thành' : 'Chương ' + (g.ch + 1)}
-                    </small>
-                  </span>
-                  <ChevronRight />
-                </button>
-              )}
-              <button className={save ? undefined : 'gold'} onClick={() => show('Hành trình mới')}>
-                <BookOpen />
-                {save ? 'Chơi mới' : 'Bắt đầu câu chuyện'}
-                <ChevronRight />
-              </button>
-              <div className="mini">
-                <button onClick={() => show(pages[7])}>
-                  <Images />
-                  Bộ sưu tập kết thúc
-                </button>
-                <button onClick={() => show('Cài đặt')}>
-                  <Settings />
-                  Cài đặt
-                </button>
-              </div>
-            </nav>
-          </div>
-        </>
+        <Library blocked={!!modal} panel={show} resume={() => save && resume(save)} />
       ) : (
         <article
           style={{
@@ -1006,12 +937,12 @@ function App() {
           </header>
           {done && !end ? (
             <button className="interlude" aria-label="Tiếp tục đọc" onClick={turnPage}>
-              <motion.div initial={{ opacity: prefs.reduce ? 1 : 0 }} animate={{ opacity: 1 }}>
+              <div>
                 <small>{g.ch === 14 ? 'LỜI KẾT' : 'CHƯƠNG ' + (g.ch + 2)}</small>
                 <h2>{g.ch === 14 ? 'Sau mười mùa hoa' : title({ ...g, ch: g.ch + 1 })}</h2>
                 <span>❦</span>
                 <p>{bridges[g.ch]}</p>
-              </motion.div>
+              </div>
             </button>
           ) : end ? (
             <div className="finish">
@@ -1050,15 +981,10 @@ function App() {
                   />
                 </div>
               )}
-              <motion.div
-                className={narrator ? 'dialog narration' : 'dialog'}
-                key={g.ch + '-' + g.at}
-                initial={{ opacity: prefs.reduce ? 1 : 0.65 }}
-                animate={{ opacity: 1 }}
-              >
+              <div className={narrator ? 'dialog narration' : 'dialog'} key={g.ch + '-' + g.at}>
                 {choice ? (
                   <>
-                    <small>{cast[who][0]}</small>
+                    <small className="choice-speaker"><Portrait id={who} />{cast[who][0]}</small>
                     <p>{format(g, s.speech)}</p>
                     {s.choices.map(
                       (c, i) =>
@@ -1109,7 +1035,7 @@ function App() {
                     Tiếp theo <ChevronRight />
                   </button>
                 </footer>
-              </motion.div>
+              </div>
             </>
           ) : (
             <p>Đang mở chương…</p>
@@ -1123,13 +1049,11 @@ function App() {
             if (e.target === e.currentTarget) show()
           }}
         >
-          <motion.aside
+          <aside
             className={modal === 'Tạo nhân vật' ? 'creation' : undefined}
             role="dialog"
             aria-label={modal}
             key={modal}
-            initial={prefs.reduce ? false : { opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
           >
             <div className="top">
               <h2>{modal}</h2>
@@ -1139,7 +1063,7 @@ function App() {
             </div>
             {notice && <p role="status">{notice}</p>}
             {panel()}
-          </motion.aside>
+          </aside>
         </div>
       )}
       {error && (

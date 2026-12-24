@@ -2,7 +2,7 @@
   {
     "bg": 24,
     "who": "N",
-    "text": "Ngày cuối năm, Bản Mây chìm trong sương. Từ khúc cua cuối cùng chỉ nhìn thấy mấy ngọn khói bếp, mảnh như những đường chỉ ai vừa rút khỏi nền trời.",
+    "text": "Chiều cuối năm ở Bản Mây. Một cánh đào vướng trên tóc tôi.",
     "speech": "",
     "choices": []
   },
@@ -10,7 +10,7 @@
     "bg": 9,
     "who": "N",
     "when": "poor&!journey",
-    "text": "Tôi vừa từ nương xuống. Vụ ngô này chẳng được giá, tiền công làm thêm vẫn nằm nguyên trong túi áo. Mẹ dặn phải để dành cho mình một ít. Tôi biết mẹ vừa bán đôi gà định giữ ăn Tết.",
+    "text": "Ngô rớt giá. Mẹ bán đôi gà định giữ ăn Tết.",
     "speech": "",
     "choices": []
   },
@@ -18,7 +18,7 @@
     "bg": 13,
     "who": "N",
     "when": "stable&!journey",
-    "text": "Tôi khóa cửa quán nhà mình ở thị trấn, treo lên tấm biển nghỉ Tết. Mẹ đã tính xong chuyện sang năm tôi đứng quầy. Còn tôi, tôi cứ lần lữa chưa dám nói mình muốn học một nghề khác.",
+    "text": "Tôi khóa cửa hàng. Mẹ muốn giao quán cho tôi. Tôi lại muốn học nghề.",
     "speech": "",
     "choices": []
   },
@@ -26,7 +26,7 @@
     "bg": 16,
     "who": "N",
     "when": "away&!journey",
-    "text": "Ba năm đi học rồi đi làm xa, lần nào về tôi cũng chọn ghế cuối. Từ đây có thể nhìn thấy con đường vừa đi qua cho tới khi xe khuất hẳn sau núi.",
+    "text": "Ba năm xa nhà, lần nào tôi cũng chọn ghế cuối.",
     "speech": "",
     "choices": []
   },
@@ -34,7 +34,7 @@
     "bg": 16,
     "who": "N",
     "when": "away&!journey",
-    "text": "Bác tài thả tôi xuống cạnh tấm biển gỗ cũ. Nền đất dưới chân bỗng yên quá. Tôi còn chao người theo nhịp chiếc xe đã đi rồi.",
+    "text": "Xe khuất rồi, tôi còn đứng bên biển gỗ.",
     "speech": "",
     "choices": []
   },
@@ -42,7 +42,7 @@
     "bg": 6,
     "who": "9",
     "when": "bus",
-    "text": "Vừa xuống xe, tôi thấy bố đang ngồi trên va li của mình. Tờ giấy báo xưởng đóng cửa thò ra ngoài khóa kéo. Ba năm xa nhà, tôi chưa bao giờ thấy bố đeo kính để đọc thứ gì ngoài sách thuốc.",
+    "text": "Bố đón tôi ở bến. Trên tay ông là tờ báo đóng cửa xưởng tôi giấu trong va li.",
     "speech": "Bố đọc đến tên con thì dừng. Con muốn bố kể với mẹ thế nào?",
     "choices": [
       {
@@ -83,7 +83,7 @@
     "bg": 2,
     "who": "10",
     "when": "vow",
-    "text": "Hai mùa đào trước, tôi hẹn về ném pao với Lù. Cả hai lần tôi đều lỡ hội. Hôm nay em đón tôi ở đầu dốc, tung sang một quả pao khâu bằng những mảnh vải quen mắt.",
+    "text": "Hai mùa hoa tôi lỡ hẹn. Lù đón tôi bằng một quả pao khâu từ tay áo cũ.",
     "speech": "Nhận ra tay áo của ai không? Đừng bảo năm nay lại bận đấy.",
     "choices": [
       {
@@ -124,7 +124,7 @@
     "bg": 13,
     "who": "13",
     "when": "craft",
-    "text": "Tôi vừa mua vé rời bản sau Tết thì chị Thu gọi với theo. Trên tay chị là mảnh lanh tôi tập vẽ sáp ong, một hàng hoa văn xiên dần về phía mép.",
+    "text": "Tôi vừa mua vé đi xa. Chị Thu đuổi theo, tay cầm mảnh lanh tôi tập vẽ sáp ong.",
     "speech": "Tổ dệt muốn giữ em lại học nghề. Em có muốn xem mảnh này sau khi nhuộm chàm không?",
     "choices": [
       {
@@ -165,7 +165,7 @@
     "bg": 3,
     "who": "9",
     "when": "envelope",
-    "text": "Dừng chân ở quán đầu bản, tôi khoác áo cho đỡ rét. Trong túi áo chàm cũ, tôi chạm phải một phong thư đề tên mình. Dấu bưu điện đã nhòe, chỉ còn đọc được năm gửi. Hai năm trước. Nét chữ của mẹ.",
+    "text": "Ở quán đầu bản, bố đưa tôi lá thư của mẹ. Nó mắc trong lớp lót áo chàm suốt hai năm.",
     "speech": "Bố vá túi mới thấy nó lọt vào giữa hai lớp áo. Muốn bố ngồi đây không?",
     "choices": [
       {
@@ -205,91 +205,136 @@
   {
     "bg": 0,
     "who": "8",
-    "text": "Điện thoại rung bên ngực trái. Mẹ gọi từ nhà. Lần này tôi nghe thấy cả tiếng bố nhắc mẹ đừng giục con nữa.",
-    "speech": "{name} đấy à? Về thẳng nhà hay con còn ghé đâu để mẹ biết đường chờ cơm?",
+    "text": "Mẹ gọi. Cùng lúc, {first} nhắn “Về rồi à?”",
+    "speech": "Mẹ chờ cơm nhé?",
     "choices": [
       {
-        "label": "Con về ăn với bố mẹ, để con phụ bếp",
+        "label": "Con về ăn với bố mẹ",
         "effects": [
           "supper",
           "family+6"
         ],
-        "result": "“Ừ, thế mẹ mới nhóm lửa.” Tiếng dầu đang sôi lách tách ở đầu dây bên kia làm tôi bật cười."
+        "result": "“Ừ, mẹ nhóm lửa đây.” Tôi vội mở tin nhắn."
       },
       {
-        "label": "Con muốn đi vòng qua suối một lát",
+        "label": "Con muốn đi vòng qua suối",
         "effects": [
           "detour",
           "mood+4"
         ],
-        "result": "Mẹ im mấy giây rồi dặn tôi tránh tảng đá đầu cầu. Sau đợt lũ vừa rồi, nó đã lung lay."
+        "result": "Mẹ im mấy giây. “Nhớ tránh tảng đá đầu cầu nhé.”"
+      },
+      {
+        "label": "Con ghé gặp một người đã",
+        "effects": [
+          "supper",
+          "mood+3"
+        ],
+        "result": "“Mẹ có hỏi ai đâu mà con cười?”"
       }
     ]
   },
   {
     "bg": 5,
-    "who": "N",
+    "who": "F",
     "when": "detour",
-    "text": "Dưới chân cầu có một cái lon sữa bò cũ đựng đầy đá cuội. Hồi bé, mỗi lần qua đây chúng tôi bỏ vào một viên. Tôi nhặt viên trắng nhất, bỏ vào túi. Hóa ra mình vẫn nhớ luật chơi.",
-    "speech": "",
-    "choices": []
-  },
-  {
-    "bg": 4,
-    "who": "9",
-    "when": "supper",
-    "text": "Bố nhận lấy túi của tôi, treo lên cột nhà. Ông hỏi cái khóa kéo đã hỏng lâu chưa, rồi lôi kim chỉ ra. Bố tôi vẫn thế, thương ai là tìm xem người ấy có gì cần sửa.",
-    "speech": "Còn nhớ hồi bé con cứ đòi bố may thêm một túi con bên trong áo không?",
+    "text": "Dưới chân cầu, tôi nhặt viên cuội trắng. {first} gọi.",
+    "speech": "Còn nhớ hồi bé mình giấu đá ở đâu không?",
     "choices": [
       {
-        "label": "Để giấu thư chứ gì ạ?",
+        "label": "Nhớ cả người giấu cùng mình",
         "effects": [
-          "pocket",
-          "family+3"
+          "flirt",
+          "affection+4"
         ],
-        "result": "Bố hạ kính. “Thế à? Bố cứ tưởng con giấu tiền.” Hai bố con ngồi cười với nhau mãi."
+        "result": "Bên kia im bặt. Rồi một tiếng cười thật khẽ."
       },
       {
-        "label": "Xin bố chỉ cho cách khâu",
+        "label": "Để lần tới cùng tìm nhé",
         "effects": [
-          "skill+3"
+          "wishstone",
+          "mood+3"
         ],
-        "result": "Bố lấy một mẩu xà phòng kẻ lên vải. Tôi làm chậm, ông cũng chờ, không giành lấy như hồi tôi bé nữa."
+        "result": "“Lần tới là bao giờ? Mình ở ngay đầu cầu đây.”"
+      },
+      {
+        "label": "Tôi chỉ muốn ngồi một mình",
+        "effects": [
+          "space",
+          "respect+3"
+        ],
+        "result": "“Ừ. Hôm nào muốn có bạn thì gọi nhé.”"
+      }
+    ]
+  },
+  {
+    "bg": 0,
+    "who": "F",
+    "when": "supper",
+    "text": "{first} gửi ảnh con dốc trước nhà.",
+    "speech": "Đoán xem ai đang đứng đợi ở đây?",
+    "choices": [
+      {
+        "label": "Người tôi nhớ nhất bản?",
+        "effects": [
+          "flirt",
+          "affection+4"
+        ],
+        "result": "“Thế thì phải chạy lên đây ngay. Kẻo người ta đổi ý.”"
+      },
+      {
+        "label": "Có ai đi cùng nữa không?",
+        "effects": [
+          "probing",
+          "jealousy+3"
+        ],
+        "result": "“Có. Cái bóng của mình. Ghen cả với nó à?”"
+      },
+      {
+        "label": "Gửi ảnh mình đang đi tới",
+        "effects": [
+          "mood+4"
+        ],
+        "result": "Hai đứa chụp trúng cùng một cành đào từ hai phía."
       }
     ]
   },
   {
     "bg": 2,
     "who": "N",
-    "text": "Lúc đi ngang hàng rào nhà bên, tôi nhận ra mùi lá chàm. My ở sát nhà tôi từ hồi hai đứa còn phải kê ghế mới với tới then cổng. Năm tôi hai mươi, tình bạn ấy đổi khác.",
+    "when": "flirt",
+    "text": "Hàng rào nhà My vẫn thơm mùi lá chàm.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 2,
     "who": "N",
-    "text": "Hai năm trước, cũng dưới gốc đào này, My dúi vào tay tôi một cây kim. Em muốn mỗi đứa khâu một nửa chiếc khăn để sau này, dù ai giữ, cũng có cái mà nhớ.",
+    "when": "flirt",
+    "text": "Tôi đã định nói nhớ em từ hai năm trước, lúc hai đứa khâu chung một chiếc khăn.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 2,
     "who": "0",
-    "text": "“Anh có chắc là anh sẽ về đúng ngày cây này nở không?” My hỏi. Tôi bảo chắc. Hôm đó tôi còn trẻ đến mức tưởng chỉ cần nói thật lòng thì sau này nhất định sẽ làm được.",
+    "when": "!flirt",
+    "text": "“Anh có về đúng ngày đào nở không?”",
     "speech": "",
     "choices": []
   },
   {
     "bg": 2,
     "who": "N",
-    "text": "Một mùa hoa trôi qua. Tôi lỡ hẹn. Rồi những cuộc gọi thưa dần. Đến khi tôi tìm được một lời xin lỗi vừa ý thì đã tám tháng chẳng ai hỏi ai lấy một câu.",
+    "when": "!flirt",
+    "text": "Tôi lỡ hẹn với My. Tám tháng rồi, chẳng ai gọi cho ai.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 0,
     "who": "0",
-    "text": "Ngay bên cổng, tôi nhận ra chiếc khăn chàm phơi trên hàng rào. Một góc khăn vẫn còn đường chỉ xiên xẹo tôi khâu năm hai mươi tuổi.",
+    "text": "Trên hàng rào, chiếc khăn chàm vẫn còn đường chỉ xiên tôi khâu năm hai mươi.",
     "speech": "Anh về muộn một ngày. Em suýt đem bán cả phần khăn của anh rồi.",
     "choices": [
       {
@@ -307,6 +352,23 @@
           "mood+4"
         ],
         "result": "“Xấu nên em mới nhận ra.” My gấp khăn lại, để xuống đáy sọt."
+      },
+      {
+        "label": "Anh xin lỗi. Em đã đợi bao lâu?",
+        "effects": [
+          "promise",
+          "trust+5"
+        ],
+        "result": "“Đến khi hết giận. Lâu lắm.” Em nhích sang chừa chỗ cho tôi."
+      },
+      {
+        "label": "Em đã có người thương chưa?",
+        "effects": [
+          "free",
+          "probing",
+          "jealousy+4"
+        ],
+        "result": "“Có một người cứ hứa về rồi thất hẹn.”"
       }
     ]
   },
@@ -314,7 +376,7 @@
     "bg": 0,
     "who": "0",
     "when": "promise",
-    "text": "My rút trong túi ra một cuộn chỉ vàng. “Cho anh một cơ hội sửa lại đường khâu. Mai đừng đến sau khi sương tan nhé.” Em nói nhẹ đến mức tôi phải cúi gần mới nghe rõ.",
+    "text": "My chìa cuộn chỉ vàng. “Mai anh đến trước khi tan sương nhé.”",
     "speech": "",
     "choices": []
   },
@@ -322,14 +384,14 @@
     "bg": 0,
     "who": "N",
     "when": "free",
-    "text": "Tôi định gọi em lại, hỏi xem có phải mình vừa nói sai điều gì. Nhưng con chó con nhà em đã luồn qua khe cổng. Cánh cổng khép theo.",
+    "text": "My khép cổng. Tôi đứng đó, tiếc câu vừa nói.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 6,
     "who": "N",
-    "text": "Tôi ra bến nhận thùng hàng mẹ gửi nhờ từ dưới phố. Người đứng chắn trước thùng hàng là Paj. Tôi nhận ra cô bạn cùng lớp trên qua cái cách cô cắn bút mỗi khi tính nhẩm.",
+    "text": "Ở bến xe, Paj đứng chắn trước thùng hàng. Cô vẫn cắn bút mỗi khi tính tiền.",
     "speech": "",
     "choices": []
   },
@@ -353,6 +415,15 @@
           "rep+2"
         ],
         "result": "Cô ấy chụp lại biển tiệm, cười. “Khỏi đền. Đôi giày này cũng của chị ấy.”"
+      },
+      {
+        "label": "Nếu chỉ có hai đứa thì tôi nhận lời",
+        "effects": [
+          "stall",
+          "flirt",
+          "affection+3"
+        ],
+        "result": "“Được. Hai đứa với bốn chục khách.”"
       }
     ]
   },
@@ -360,7 +431,7 @@
     "bg": 6,
     "who": "1",
     "when": "stall",
-    "text": "Paj đọc một lèo lịch ngày mai. Đúng giờ tôi định ra đồi, cô cần người bày sạp. Thấy tôi ngẩn ra, cô gõ đầu bút vào thùng hàng.",
+    "text": "Paj cần tôi bày sạp đúng lúc trời vừa sáng.",
     "speech": "Anh có hẹn rồi à? Nói thật để tôi còn xoay xở.",
     "choices": [
       {
@@ -384,23 +455,23 @@
   {
     "bg": 4,
     "who": "N",
-    "text": "Mẹ gắp miếng bánh dày vừa nướng phồng trên than, xé đôi cho tôi và Lù. Phần của tôi có một vết lõm. “Dấu ngón tay em đấy. Sáng nay em nặn riêng cho đấy.” Lù đang dựng điện thoại trên chồng bát để quay cảnh cả nhà ngồi xuống.",
+    "text": "Bên bếp, Lù kê điện thoại lên chồng bát. Bánh dày nướng đã thơm lừng.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 4,
     "who": "10",
-    "text": "Lù muốn năm sau đem một bộ phim đi thi để xin học nghề. Bài dự thi chỉ được dài mười phút. Em bảo phải nghĩ rất lâu mới biết quay cái gì.",
-    "speech": "Nếu sau này phải đi xa, mọi người nhớ âm thanh nào ở nhà nhất?",
+    "text": "Lù định quay phim dự thi. Máy vừa bật, {first} gửi tin thoại.",
+    "speech": "Đoạn mở đầu nên thu tiếng gì nhỉ?",
     "choices": [
       {
-        "label": "Tiếng chày giã bánh dày ngày giáp Tết",
+        "label": "Tiếng chày giã bánh dày",
         "effects": [
           "wood",
           "family+4"
         ],
-        "result": "Lù reo lên. “Sáng nay em có quay! Nhưng bố cứ bảo xóa đi.”"
+        "result": "“Có rồi. Cả tiếng bố hụt nhịp nữa!”"
       },
       {
         "label": "Tiếng mẹ gọi về ăn cơm",
@@ -408,23 +479,23 @@
           "voice",
           "mood+4"
         ],
-        "result": "Mẹ quay lưng đi, bảo khói cay mắt. Bếp đã tắt từ lâu."
+        "result": "“Mẹ đồng ý thì em thu.”"
       },
       {
-        "label": "Để một phút im lặng xem sao",
+        "label": "Im lặng một chút cho tôi nghe tin",
         "effects": [
           "silence",
-          "skill+4"
+          "mood+3"
         ],
-        "result": "Mới mười giây, cả nhà đã nghe được tiếng con mèo lục nồi cá. Chúng tôi mất luôn cảnh quay vì cười."
+        "result": "Tôi áp máy vào tai. “Mai nhớ để dành cho mình một lượt pao.”"
       }
     ]
   },
   {
     "bg": 4,
     "who": "8",
-    "text": "Gian bếp ấm đến cay mắt. Mẹ đẩy về phía tôi cái bát sứt miệng quen thuộc.",
-    "speech": "{name}, năm nay mẹ để dành được ít tiền. Con cầm đi đường hay mua hạt giống cùng mẹ?",
+    "text": "Mẹ đẩy sang một phong bì.",
+    "speech": "Góp mua giống hay để dành đi đường?",
     "choices": [
       {
         "label": "Góp thêm một triệu mua giống",
@@ -447,7 +518,7 @@
   {
     "bg": 12,
     "who": "N",
-    "text": "Sau bữa cơm, người trong xóm lần lượt ghé chơi. Dì Súa nhà đối diện đến cuối cùng. Dì là người biết cả bản đang thích ai, trừ những đôi cố ý để dì biết.",
+    "text": "Dì Súa ghé chơi. Dì vừa nhìn tôi vừa cười.",
     "speech": "",
     "choices": []
   },
@@ -477,14 +548,14 @@
   {
     "bg": 12,
     "who": "N",
-    "text": "Tôi nằm nhìn đường sáng mỏng dưới chân cửa. Nếu My đã có người mình thích, lời hứa năm ấy còn có nghĩa gì? Tôi mở cuộc trò chuyện cũ. Dòng cuối cùng vẫn là lời chúc ngủ ngon tôi chưa trả lời.",
+    "text": "My đang nhập tin nhắn… rồi thôi.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 12,
     "who": "0",
-    "text": "23 giờ 47. Tên My hiện lên trước khi tôi kịp gõ chữ đầu tiên.",
+    "text": "23 giờ 47. Cuối cùng My cũng nhắn.",
     "speech": "Anh còn thức không? Sáng mai cho em gặp một lát. Có chuyện em muốn chính miệng nói với anh.",
     "choices": [
       {
@@ -502,6 +573,22 @@
           "health+3"
         ],
         "result": "Tin nhắn được đọc ngay. Rất lâu sau em mới gửi lại một bông hoa nhỏ."
+      },
+      {
+        "label": "Anh ghen với A Vàng đấy",
+        "effects": [
+          "rawjealous",
+          "jealousy+5"
+        ],
+        "result": "“Anh có biết em chờ anh nói câu này lâu thế nào không?”"
+      },
+      {
+        "label": "Cho anh hỏi, em còn thích anh không?",
+        "effects": [
+          "boldask",
+          "affection+4"
+        ],
+        "result": "“Mai hỏi lại đi. Em muốn nhìn mặt anh lúc trả lời.”"
       }
     ]
   },
@@ -509,7 +596,7 @@
     "bg": 12,
     "who": "0",
     "when": "nightcall",
-    "text": "“Anh đừng đi hỏi A Vàng thay em. Từ hôm bố mời anh ấy đến nhà, ai cũng có câu trả lời hộ em cả rồi.”",
+    "text": "“Chuyện A Vàng, anh hỏi em đi.”",
     "speech": "",
     "choices": []
   },
@@ -517,14 +604,14 @@
     "bg": 12,
     "who": "N",
     "when": "nightcall",
-    "text": "Tôi kéo chăn lên vai, ngồi tựa sát vách. “Thế em muốn gì?” Ngoài hàng rào, giọng em và giọng trong điện thoại chồng lên nhau. “Muốn ngày mai được vui một buổi đã.”",
+    "text": "Giọng My vọng qua hàng rào, sớm hơn trong máy một nhịp.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 12,
     "who": "N",
-    "text": "Tôi ngủ quên khi đèn ngoài sân vẫn sáng. Trong giấc ngủ chập chờn, có người gọi tên tôi từ bên kia một đám đông. Tôi cứ đi mãi mà không nhìn rõ được mặt.",
+    "text": "Tôi đặt máy xuống. Lại cầm lên.",
     "speech": "",
     "choices": []
   }

@@ -2,7 +2,7 @@
   {
     "bg": 24,
     "who": "N",
-    "text": "Sáng mồng Một, tôi tỉnh giấc vì tiếng chân chạy thình thịch trên sàn. Lù đã mặc xong áo mới, tay cầm máy, miệng vẫn còn ngậm bàn chải.",
+    "text": "Sáng mồng Một. Tiếng khèn gọi hội đã vang ngoài dốc.",
     "speech": "",
     "choices": []
   },
@@ -10,7 +10,7 @@
     "bg": 9,
     "who": "9",
     "when": "wood",
-    "text": "Lù mở đoạn phim hôm qua. Hai chiếc chày gỗ thay nhau giã xôi trong máng. Đến lúc bố hụt nhịp, cả sân cười ầm. Bố xem lại hai lần rồi bảo Lù cứ giữ cả tiếng cười.",
+    "text": "Trong phim Lù quay, bố giã bánh dày hụt một nhịp. Cả sân cười ầm.",
     "speech": "",
     "choices": []
   },
@@ -18,7 +18,7 @@
     "bg": 4,
     "who": "8",
     "when": "voice",
-    "text": "Mẹ tự thu một đoạn gọi cả nhà về ăn cơm rồi nhờ tôi nghe thử. Cả đời tôi chưa từng nghe mẹ gọi nhẹ nhàng đến thế. Lù bảo lát nữa cứ để máy chạy lén trong túi. Tôi nhắc em hỏi mẹ trước.",
+    "text": "Nghe lại tiếng mình gọi cả nhà ăn cơm, mẹ bật cười.",
     "speech": "",
     "choices": []
   },
@@ -26,7 +26,7 @@
     "bg": 5,
     "who": "10",
     "when": "silence",
-    "text": "Lù kéo tôi ra suối nghe thử một phút im lặng khác. Lần này có tiếng nước luồn qua đá, tiếng cánh chim và cả tiếng hai đứa cùng hít vào khi mặt trời vừa lên.",
+    "text": "Trong một phút im lặng Lù thu được, tiếng suối lấn cả tiếng chim.",
     "speech": "",
     "choices": []
   },
@@ -59,14 +59,14 @@
     "bg": 1,
     "who": "N",
     "when": "!cinema",
-    "text": "Tấm màn của Tủa phập phồng sau hàng quýt. Trên màn hình, con đường quen đến mức tôi nhắm mắt cũng đi được bỗng hiện ra dưới một góc thật lạ, nhìn từ vai một em bé.",
+    "text": "Trên màn vải của Tủa hiện ra con đường về nhà.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 1,
     "who": "N",
-    "text": "Giữa sân, một anh vừa thổi khèn vừa nhún chân xoay một vòng. Lù kéo tay tôi nép sang bên cho mấy đứa nhỏ chen lên xem. Qua một khoảng hở giữa hai hàng áo, tôi thoáng thấy người mình đợi từ tối qua.",
+    "text": "Tiếng khèn vừa dứt, tôi thấy có người nhìn mình.",
     "speech": "",
     "choices": []
   },
@@ -97,7 +97,7 @@
     "bg": 1,
     "who": "5",
     "when": "poem",
-    "text": "Tôi ngồi hàng thứ ba đúng như lời dặn. Hai câu đầu A Vàng đọc trơn tru. Đến câu thơ về người lái xe cứ chạy qua nhà mình mà không dám dừng, anh vấp. Một người đàn ông trung niên đứng ngoài cổng lặng lẽ vỗ tay.",
+    "text": "A Vàng vấp đúng câu thơ về người lái xe chẳng dám dừng trước nhà người thương.",
     "speech": "",
     "choices": []
   },
@@ -126,14 +126,14 @@
   {
     "bg": 1,
     "who": "N",
-    "text": "Lù chạy ra khoe đã rủ được cả nhóm chụp ảnh. Mỗi người chỉ có một buổi chiều thảnh thơi trước khi những cuộc hẹn gia đình bắt đầu. Tôi nhìn quanh sân, bỗng tiếc vì không thể chia buổi chiều ra làm ba.",
+    "text": "Lù gọi cả nhóm lại chụp ảnh. Tôi nên đứng cạnh ai đây?",
     "speech": "",
     "choices": []
   },
   {
     "bg": 1,
     "who": "10",
-    "text": "Trong lúc cả nhóm đợi đến lượt ném pao, Lù kéo tôi ra sau gian hàng. Phim dự thi của em chỉ được kể về một chuyện. Trên tay em là bốn tấm ảnh chụp bằng chiếc điện thoại mượn của mẹ.",
+    "text": "Lù chìa bốn tấm ảnh. Phim dự thi chỉ đủ chỗ cho một câu chuyện.",
     "speech": "Nếu chỉ còn đủ pin quay một cảnh, mình quay gì bây giờ?",
     "choices": [
       {
@@ -173,7 +173,7 @@
   {
     "bg": 1,
     "who": "F",
-    "text": "Hai hàng người ném pao đã thưa dần. Mấy đứa nhỏ vẫn chạy loanh quanh, nhặt hộ những quả rơi xuống cỏ.",
+    "text": "Sân ném pao đã thưa người.",
     "speech": "Còn một lượt trước khi trời tối. Cậu định đi với ai?",
     "choices": [
       {
@@ -355,15 +355,55 @@
           "jealousy+8"
         ],
         "result": "Mãi đến khi về đến nhà tôi mới thấy một dấu hỏi lẻ loi."
+      },
+      {
+        "label": "Cậu ghen à?",
+        "effects": [
+          "tease",
+          "jealousy+4"
+        ],
+        "result": "“Một chút. Có được không?”"
+      },
+      {
+        "label": "Lần sau mình chụp riêng nhé",
+        "effects": [
+          "photocrush",
+          "affection+5"
+        ],
+        "result": "“Hứa rồi đấy.” Tin nhắn được ghim ngay lập tức."
       }
     ],
     "mail": true
   },
   {
     "bg": 12,
-    "who": "N",
-    "text": "Trước khi đi ngủ tôi kéo tấm ảnh tập thể ra xem lần nữa. Giữa mấy chục người nhìn vào ống kính, có hai người nhìn nhau. Tôi phóng to đến khi hai khuôn mặt chỉ còn là những ô vuông màu.",
-    "speech": "",
-    "choices": []
+    "who": "F",
+    "text": "Trong ảnh hội xuân, ai cũng nhìn vào máy. Trừ tôi và {focus}.",
+    "speech": "Lúc ấy cậu nhìn ai thế?",
+    "choices": [
+      {
+        "label": "Cậu. Còn phải hỏi à?",
+        "effects": [
+          "photocrush",
+          "affection+5"
+        ],
+        "result": "Một tấm ảnh khác gửi tới. Lần này chính {focus} đang nhìn tôi."
+      },
+      {
+        "label": "Nói tên {other} để trêu",
+        "effects": [
+          "tease",
+          "jealousy+5"
+        ],
+        "result": "“À.” Một chữ thôi mà tôi phải đọc lại ba lần."
+      },
+      {
+        "label": "Còn cậu thì sao?",
+        "effects": [
+          "mood+3"
+        ],
+        "result": "“Nếu cậu chịu quay lại sớm hơn một chút thì đã biết.”"
+      }
+    ]
   }
 ]

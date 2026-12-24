@@ -2,7 +2,7 @@
   {
     "bg": 24,
     "who": "N",
-    "text": "Năm năm sau, tôi trở lại con dốc cũ vào một buổi sáng còn sương. Hôm nay là ngày hẹn mở phim. Trên đường, có đứa trẻ gọi tôi bằng {adult}, rồi cười chạy mất.",
+    "text": "Năm năm sau, tôi về xem phim của Lù. Đám trẻ đã gọi tôi bằng {adult}.",
     "speech": "",
     "choices": []
   },
@@ -10,7 +10,7 @@
     "bg": 21,
     "who": "9",
     "when": "orchard",
-    "text": "Sợi chỉ đỏ không còn ôm vừa thân cây. Bố đã nối thêm mấy đoạn chỉ màu khác, mỗi mùa quả một đoạn. Ông để riêng quả chín đầu cành cho mẹ, như đã hứa từ ngày chúng tôi mới đào hố.",
+    "text": "Cây đầu tiên lớn đến mức bố phải nối dài sợi chỉ đỏ.",
     "speech": "",
     "choices": []
   },
@@ -34,7 +34,7 @@
     "bg": 13,
     "who": "N",
     "when": "fleet",
-    "text": "Tôi đứng nhìn hai chuyến hàng chạy qua, nhận ra tên tiệm mình sơn bên hông thùng xe. Người lái chiếc thứ hai vẫn về kịp bốn giờ chiều. Con chị bây giờ tự đi học được rồi.",
+    "text": "Hai chuyến hàng qua dốc. Lần này tôi nhớ tên từng người cầm lái.",
     "speech": "",
     "choices": []
   },
@@ -42,7 +42,7 @@
     "bg": 23,
     "who": "N",
     "when": "director",
-    "text": "Tên tôi chạy trên màn ảnh cạnh tên Lù. Đoạn phim từng bị chê buồn được một cô gái trẻ xin chiếu trong ngày đầu mở tiệm riêng của cô. Tôi mang tấm thiệp mời ấy về khoe mẹ trước cả giải thưởng.",
+    "text": "Tên tôi hiện cuối phim. Lù huýt sáo ở hàng ghế sau.",
     "speech": "",
     "choices": []
   },
@@ -89,7 +89,7 @@
     "bg": 17,
     "who": "N",
     "when": "library&stamp",
-    "text": "Tấm thẻ mượn sách của mẹ được ép kính cạnh cửa lớp. Trẻ con đếm số năm quá hạn rồi rủ nhau tìm một cuốn có thể phá kỷ lục ấy. Cô giáo vội nhắc cho rõ là phải trả sách đúng ngày.",
+    "text": "Bọn trẻ thi tìm cuốn sách quá hạn lâu hơn cuốn của mẹ. Cô giáo hốt hoảng.",
     "speech": "",
     "choices": []
   },
@@ -97,7 +97,7 @@
     "bg": 17,
     "who": "N",
     "when": "library&penpal",
-    "text": "Chiếc xe chở sách đầu tiên đến bản bên khi tôi vừa bước xuống sân. Cô bé viết cho tôi ba trang thư ngày ấy giờ đã cao hơn tôi. Em chìa tay đòi thư, đúng như đã hẹn.",
+    "text": "Xe sách vừa đến, cô bé viết cho tôi ba trang thư đã chìa tay đòi thư trả lời.",
     "speech": "",
     "choices": []
   },
@@ -121,7 +121,7 @@
     "bg": 14,
     "who": "N",
     "when": "tape&post",
-    "text": "Bà bán hàng mang đến ba lá thư. Một bức gửi từ rất xa, chữ viết nghiêng xuống vì người gửi tì lên đầu gối trên chuyến tàu về quê. Bà đọc chậm từng dòng để máy thu kịp.",
+    "text": "Bà bán hàng đọc ba lá thư. Từng chữ một, để máy thu kịp.",
     "speech": "",
     "choices": []
   },
@@ -160,7 +160,7 @@
     "bg": 19,
     "who": "4",
     "when": "first&date",
-    "text": "A Sùng đo lại chiều cao khung cửa. Từ ngày ở bên tôi, anh vẫn nhận sửa cửa cho những người chẳng có lấy một đồng. Tới mùa nhà tôi sửa mái, người đến giúp đông đến mức không đủ thang.",
+    "text": "A Sùng khắc thêm một cành đào lên khung cửa. “Để mùa nào em cũng thấy hoa.”",
     "speech": "",
     "choices": []
   },
@@ -168,7 +168,7 @@
     "bg": 16,
     "who": "5",
     "when": "second&date",
-    "text": "A Vàng vừa in tập thơ đầu. Người đặt mua nhiều nhất là bố anh. Mỗi xe một cuốn, ông dặn để ở túi ghế cuối cho người đi một mình có cái đọc đỡ buồn.",
+    "text": "A Vàng để tập thơ đầu tay ở ghế cuối mỗi xe. Trang đầu là tên tôi.",
     "speech": "",
     "choices": []
   },
@@ -176,7 +176,7 @@
     "bg": 23,
     "who": "6",
     "when": "third&date",
-    "text": "Tủa gõ lên lưng hai chiếc ghế. Chúng tôi đã có những ngày kéo chúng ra xa đến tận hai đầu rạp. Nhưng chưa một lần nào cậu tháo mất con ốc giữ hai ghế trên cùng một thanh gỗ.",
+    "text": "Có lúc hai đứa ngồi hai đầu rạp. Tủa vẫn giữ cặp ghế đôi cho chúng tôi.",
     "speech": "",
     "choices": []
   },
@@ -184,7 +184,7 @@
     "bg": 14,
     "who": "7",
     "when": "ex&date",
-    "text": "A Dế lắp xong chiếc đài từ những linh kiện cũ. Sáng nào đài cũng chạy nhanh năm phút. Tôi định chỉnh lại thì anh ngăn. “Cứ để thế, nhà mình từng lỡ hẹn hơi nhiều rồi.”",
+    "text": "A Dế chỉnh đài nhanh năm phút. “Nhà mình lỡ hẹn đủ rồi.”",
     "speech": "",
     "choices": []
   },
@@ -192,7 +192,7 @@
     "bg": 5,
     "who": "N",
     "when": "!date",
-    "text": "Tôi đi dọc con suối một mình. Đến đoạn cầu cũ thì điện thoại reo liên tục. Hóa ra cả nhóm đã đến trước, đứa hỏi chìa khóa, đứa hỏi dây loa. Tôi đứng yên thêm một lát rồi mới gọi lại.",
+    "text": "Đi một mình đến cầu, tôi đã nhận ba cuộc gọi hỏi sao chưa tới.",
     "speech": "",
     "choices": []
   },
@@ -224,14 +224,14 @@
     "bg": 2,
     "who": "F",
     "when": "wish",
-    "text": "Đứa trẻ đầu tiên tìm thấy cái lon năm xưa giờ đã đi học xa. Hôm nay nó về, mang theo một hòn đá trắng nhặt ở biển. Điều ước cho người đi xa có ngày trở về bỗng thành sự thật theo cách ấy.",
+    "text": "Đứa trẻ tìm thấy lon đá năm xưa vừa trở về. Trong tay là viên cuội trắng từ biển.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 23,
     "who": "10",
-    "text": "Phim chạy tới cảnh bữa cơm cuối năm. Tôi nhìn mình ở tuổi hai mươi hai, thấy một người cứ quay ra cửa như sợ bỏ lỡ ai. Bỗng tôi muốn bước vào trong khung hình, kéo ghế ngồi cạnh người ấy.",
+    "text": "Trên màn ảnh, tôi của tuổi hai mươi hai cứ ngoảnh ra cửa đợi ai.",
     "speech": "Còn một đoạn trống cuối cuộn phim. Mình để lại gì cho mười năm nữa?",
     "choices": [
       {
@@ -288,7 +288,7 @@
   {
     "bg": 24,
     "who": "N",
-    "text": "Tan buổi chiếu, tôi đi qua gốc đào lần cuối trước khi về nhà. Trên vỏ cây, vết khắc năm nào đã liền da. Tôi chạm nhẹ lên đó, rồi rút tay về khi nghe tiếng ai gọi xuống ăn cơm.",
+    "text": "Vết khắc trên gốc đào đã liền da. Từ phía bếp, có tiếng gọi tôi về ăn cơm.",
     "speech": "",
     "choices": []
   },

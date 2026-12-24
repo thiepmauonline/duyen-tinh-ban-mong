@@ -2,7 +2,7 @@
   {
     "bg": 19,
     "who": "N",
-    "text": "Thêm một mùa gặt nữa. Một buổi sáng tôi tìm thấy thiệp cưới năm ngoái dùng để kê chân bàn cho khỏi cập kênh. Suốt một năm qua tôi bận kiếm sống đến mức quên mất mình từng cất nó cẩn thận thế nào.",
+    "text": "Một năm sau, tôi thấy thiệp cưới cũ kê dưới chân bàn.",
     "speech": "",
     "choices": []
   },
@@ -10,7 +10,7 @@
     "bg": 4,
     "who": "F",
     "when": "married&table",
-    "text": "Mâm cơm nguội từ lúc bảy giờ. Điện thoại tôi úp trên mặt bàn. {focus} đã ngồi đợi gần một tiếng, chốc chốc lại liếc mẩu giấy dán trên tủ.",
+    "text": "Cơm nguội rồi. {focus} nhìn tôi trả lời nốt tin nhắn công việc.",
     "speech": "Cậu có nhận ra mình thực hiện lời hứa bằng cách ngồi đây mà đầu óc vẫn để ở chỗ làm không?",
     "choices": [
       {
@@ -36,7 +36,7 @@
     "bg": 19,
     "who": "F",
     "when": "married&ownnight",
-    "text": "Buổi tối dành riêng đầu tiên của tôi bắt đầu bằng một chậu quần áo. Tôi nhìn sang bàn bên. {focus} cũng đang bóc tỏi cho bữa sáng mai.",
+    "text": "Tối hẹn hò. Tôi giặt đồ, {focus} bóc tỏi.",
     "speech": "Mình thuê người phụ một buổi hay bỏ bớt việc đi nhỉ?",
     "choices": [
       {
@@ -86,30 +86,38 @@
     "bg": 16,
     "who": "N",
     "when": "!married&soloaway",
-    "text": "Tôi đi chuyến tàu xuyên đêm, tới biển vào đúng lúc người ta kéo lưới. Suốt buổi sáng tôi chỉ ngồi nhìn mặt nước đổi màu. Đến trưa tôi mới nhớ ra chưa chụp tấm ảnh nào.",
+    "text": "Lần đầu thấy biển, tôi ngồi đến trưa chỉ để nghe sóng.",
     "speech": "",
     "choices": []
   },
   {
-    "bg": 19,
-    "who": "8",
-    "text": "Mẹ mang tới chiếc áo đầu tiên tự may.",
-    "speech": "Đường vai hơi chật. Hay tại con cứ gồng lên thế?",
+    "bg": 12,
+    "who": "F",
+    "text": "Đã nửa đêm. Tôi lỡ bấm gọi {focus} khi đọc lại tin cũ.",
+    "speech": "Bấm nhầm hay nhớ mình?",
     "choices": [
       {
-        "label": "Xin nghỉ hai hôm",
+        "label": "Cả hai",
         "effects": [
           "health+10"
         ],
-        "result": "Áo vừa hẳn sau một giấc ngủ dài."
+        "result": "“Vậy kể mình nghe chuyện hôm nay đi.” Nói được nửa câu tôi đã ngủ quên."
       },
       {
-        "label": "Nhận thêm việc",
+        "label": "Mình còn làm việc",
         "effects": [
           "money+3",
           "health-4"
         ],
-        "result": "Mẹ tháo chỉ, chừa thêm một phân."
+        "result": "“Ừ. Lúc nào rảnh, gọi nhầm lần nữa nhé.”"
+      },
+      {
+        "label": "Mình nhớ hai đứa ngày xưa",
+        "effects": [
+          "lonely",
+          "mood-2"
+        ],
+        "result": "“Ngày ấy mình có ít thứ hơn. Trừ thời gian.”"
       }
     ]
   },
@@ -172,7 +180,7 @@
     "bg": 19,
     "who": "N",
     "when": "married",
-    "text": "Mẹ và bố đều đã có tuổi. Một bên muốn chúng tôi dọn về gần, một bên cần người đưa đi khám mỗi tháng. Tôi ghi hết lên lịch rồi chợt thấy chỉ có tên mình bên cạnh từng việc.",
+    "text": "Lịch chăm bố mẹ hai bên kín cả tháng. Ô nào cũng chỉ có tên tôi.",
     "speech": "",
     "choices": []
   },
@@ -180,14 +188,14 @@
     "bg": 19,
     "who": "N",
     "when": "!married",
-    "text": "Tôi nhận giúp nhóm bạn trông nhà sinh hoạt cuối tuần. Người nhận dọn dẹp cùng tôi là {focus}. Mấy tuần nay, công việc của hai đứa cứ đùn sang cho nhau.",
+    "text": "Tôi và {focus} cùng trông nhà sinh hoạt. Việc cứ đùn qua đẩy lại.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 19,
     "who": "F",
-    "text": "Tờ lịch phân việc bị gió thổi rơi lần thứ ba.",
+    "text": "{schedule}",
     "speech": "Ai cũng mệt. Mình nói chuyện được chưa?",
     "choices": [
       {
@@ -199,13 +207,14 @@
         "result": "Lần đầu chúng tôi viết cả giờ nghỉ lên lịch."
       },
       {
-        "label": "Cứ ôm hết rồi trách nhau",
+        "label": "Hỏi vì sao dạo này cứ giấu điện thoại",
         "effects": [
           "strain",
           "health-12",
           "trust-15"
         ],
-        "result": "Tôi rửa bát rất to để khỏi phải nghe tiếng thở dài."
+        "when": "married",
+        "result": "“Có chuyện mình chưa kể.” Điện thoại lại rung."
       },
       {
         "label": "Cùng đồng ý ly hôn",
@@ -215,6 +224,14 @@
         ],
         "when": "married",
         "result": "Chúng tôi chia đồ dùng, trả chìa khóa và hẹn ngày làm thủ tục."
+      },
+      {
+        "label": "Xin một cuối tuần cho riêng mình",
+        "effects": [
+          "space",
+          "health+4"
+        ],
+        "result": "Lần này tôi nói trước khi biến mất. “Ừ. Hẹn tuần sau.”"
       }
     ]
   },
@@ -222,24 +239,45 @@
     "bg": 19,
     "who": "F",
     "when": "married&strain",
-    "text": "Đêm đầu tiên chúng tôi không ngủ chung phòng, tôi ngồi ngoài hiên đến tê chân. Gần sáng, một cốc nước ấm được đặt bên cạnh.",
-    "speech": "Chúng ta còn muốn thử sửa chuyện này không?",
+    "text": "Một tin nhắn sáng lên. “Nụ hôn hôm ấy, mình quên đi nhé?”",
+    "speech": "Mình đã hôn người ấy. Cả hai đều muốn. Mình xin lỗi vì đã giấu cậu.",
     "choices": [
       {
-        "label": "Xin cùng đi tư vấn và chia lại việc",
+        "label": "Mình tha thứ, nhưng cần cùng đi tư vấn",
         "effects": [
           "heal",
+          "partnerkiss",
           "trust+8"
         ],
-        "result": "Ba tháng đầu, chúng tôi học cách để người kia nói hết câu. Đến tháng thứ tư mới có một bữa tối không ai nhắc chuyện cũ."
+        "result": "Ba tháng sau, lần đầu tôi ngủ yên khi điện thoại bên kia gối sáng lên."
       },
       {
-        "label": "Xin một thời gian ở riêng",
+        "label": "Chưa thể tha thứ. Mình ở riêng một thời gian",
         "effects": [
           "separate",
-          "mood+3"
+          "partnerkiss",
+          "mood-3"
         ],
-        "result": "Đồ của tôi vừa một chiếc vali. Đứng ngoài ngõ, tôi nghe tiếng chìa khóa khẽ chạm nhau trong túi."
+        "result": "Tôi cầm chìa khóa phòng mới. Tay kia vẫn quen chờ một bàn tay."
+      },
+      {
+        "label": "Mình không tha thứ. Mình muốn ly hôn",
+        "effects": [
+          "divorce",
+          "single",
+          "partnerkiss"
+        ],
+        "result": "“Mình hiểu.” Hai đứa hẹn ngày làm thủ tục. Tôi gọi xe về một mình."
+      },
+      {
+        "label": "Mình tha thứ, nhưng không thể ở lại",
+        "effects": [
+          "divorce",
+          "single",
+          "peace",
+          "partnerkiss"
+        ],
+        "result": "Tôi trả nhẫn. Lần đầu sau nhiều đêm, tôi không còn muốn đọc lại tin nhắn ấy."
       }
     ]
   },
@@ -247,7 +285,7 @@
     "bg": 5,
     "who": "N",
     "when": "divorce",
-    "text": "Ngày nhận giấy, trời nắng đến chói mắt. Chúng tôi đi cùng nhau tới ngã ba rồi chia tay. Tôi ghé mua hai cái bát men xanh. Cô bán hàng hỏi sao mua hai. “Để hôm nào có bạn tới chơi.”",
+    "text": "Ngày nhận giấy ly hôn, tôi mua hai cái bát. {bowls}",
     "speech": "",
     "choices": []
   },
@@ -255,7 +293,7 @@
     "bg": 19,
     "who": "F",
     "when": "married&balance",
-    "text": "Trên tờ lịch mới có cả những khoảng trắng không ai được ghi thêm việc. {focus} dùng bút chì vẽ vào đó một bông hoa bé bằng đầu móng tay. Chúng tôi đổi phiên đưa bố mẹ đi khám từ tuần sau.",
+    "text": "{focus} vẽ một bông hoa lên ngày nghỉ đầu tiên của hai đứa.",
     "speech": "",
     "choices": []
   },
@@ -285,7 +323,7 @@
   {
     "bg": 12,
     "who": "10",
-    "text": "Lù hẹn cả nhà đúng năm năm nữa cùng mở lại bộ phim. Nghe thì lâu, nhưng nếu đếm bằng số lần cùng ngồi hết một bữa cơm, có lẽ chỉ vài chục lần.",
+    "text": "Lù hẹn năm năm nữa cùng xem lại phim.",
     "speech": "",
     "choices": []
   }

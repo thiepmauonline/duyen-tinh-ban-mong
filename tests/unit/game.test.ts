@@ -254,3 +254,55 @@ describe('Mở đầu và ký ức', () => {
     expect(test(g, 'bold')).toBe(true)
   })
 })
+
+import fog from '../../src/story/0-8.json'
+import rain from '../../src/story/1-8.json'
+import home from '../../src/story/0-13.json'
+import { line, cast } from '../../src/engine'
+
+describe('Tình cảm và lựa chọn', () => {
+  it('đưa câu hỏi thẳng đến đáp án và giữ đúng một tin nhắn, kể cả mốc thoại cũ', () => {
+    const at = scenes.findIndex((s) => s.mail) * 4
+    const g = { ...start('Mai'), at }
+    const prompt = step(g, scenes)
+    expect(prompt.at).toBe(at + 2)
+    expect(prompt.messages).toHaveLength(1)
+    expect(prompt.log).toHaveLength(2)
+    const restored = step({ ...g, at: at + 1, log: [prompt.log[0]] }, scenes)
+    expect(restored).toEqual(prompt)
+  })
+  it.each([0, 1])('nghi ngờ không phải phản bội, hôn người khác được nhớ trên tuyến %i', (route) => {
+    const scenes = chapter.parse(route ? rain : fog)
+    const g = { ...start('An', route), ch: 8, flags: { date: true } }
+    const suspicion = step(step(g, scenes), scenes, 0)
+    expect(suspicion.flags.cheat).toBeFalsy()
+    expect(format(suspicion, '{mist}')).toContain(cast[g.focus][0])
+    const at = scenes.findIndex((s) => s.choices.some((c) => c.effects.includes('cheat'))) * 4
+    const affair = step(step({ ...suspicion, at }, scenes), scenes, 2)
+    const meeting = step(affair, scenes)
+    const answer = step(step(meeting, scenes), scenes, 2)
+    expect(answer.flags.stolenkiss).toBe(true)
+    expect(line(answer, scenes[meeting.at / 4])).toContain(cast[g.focus][0])
+    const caught = step(answer, scenes)
+    expect(line(caught, scenes[caught.at / 4])).toContain('hôn nhau')
+    expect(format(caught, '{confront}')).toContain('định kể')
+    expect(format(caught, '{recall}')).toContain('nhắm mắt')
+    expect(format(caught, '{reveal}')).not.toContain('{')
+    expect(allowed({ ...g, flags: {} }, scenes[at / 4].choices[2])).toBe(false)
+  })
+  it('tha thứ và tiếp tục hôn nhân là hai quyết định riêng', () => {
+    const book = chapter.parse(home)
+    const at = book.findIndex((s) => s.when === 'married&strain') * 4
+    const g = step(
+      { ...start('An'), ch: 13, at, flags: { married: true, date: true, strain: true } },
+      book,
+    )
+    const results = [0, 1, 2, 3].map((i) => step(g, book, i))
+    expect(results.map(ending)).toEqual([20, 12, 13, 13])
+    expect(results[3].flags.peace).toBe(true)
+    expect(results[2].flags.peace).toBeFalsy()
+    expect(results[3].flags.date).toBe(false)
+    expect(results[3].flags.married).toBe(false)
+    expect(format(results[3], '{bowls}')).not.toBe(format(results[2], '{bowls}'))
+  })
+})

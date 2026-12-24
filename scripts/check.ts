@@ -50,7 +50,7 @@ for (const [r, book] of books.entries()) {
   for (const [ch, scenes] of book.entries()) {
     assert.equal(scenes.length * 4, limit({ ...start('Đào', r), ch }))
     for (const s of scenes) {
-      for (const str of [s.text, s.speech, ...s.choices.map((c) => c.label)])
+      for (const str of [s.text, s.speech, ...s.choices.flatMap((c) => [c.label, c.result])])
         for (const tag of str.matchAll(/\{\w+\}/g))
           assert.notEqual(format(start('A', r), tag[0]), '?', tag[0])
     }

@@ -2,31 +2,38 @@
   {
     "bg": 8,
     "who": "N",
-    "text": "Buổi sáng dựng rạp, cả bản mất điện. Mấy người bê loa đứng nhìn nhau. Từ sau bếp, ai đó bắt đầu hát, lạc giọng ngay từ câu thứ hai. Chẳng mấy chốc cả sân hát theo.",
+    "text": "Sáng dựng rạp, cả bản mất điện. Ai đó hát lệch tông. Cả sân hát theo.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 4,
-    "who": "8",
+    "who": "F",
     "when": "engaged",
-    "text": "Mẹ dúi vào tay tôi một chiếc khăn tay rồi đi ra đi vào không biết bao nhiêu lần. Đến lần thứ tư bà mới chịu ngồi cạnh tôi.",
-    "speech": "Mẹ hỏi lúc này chắc hơi muộn. Con có điều gì vẫn còn lo không?",
+    "text": "Trước giờ làm lễ, {focus} kéo tôi ra chỗ vắng.",
+    "speech": "Còn điều gì cậu chưa dám nói với mình không?",
     "choices": [
       {
-        "label": "Con sợ mình không biết làm một người bạn đời tốt",
+        "label": "Mình sợ làm cậu thất vọng",
         "effects": [
           "vulnerable",
-          "family+8"
+          "trust+5"
         ],
-        "result": "“Mẹ mất mấy năm mới học được cách xin lỗi bố con. Con cứ học từ hôm nay.”"
+        "result": "“Sáng nay mình cũng tập nói đúng câu đó.”"
       },
       {
-        "label": "Con sợ sau này nhà mình vắng",
+        "label": "Mình muốn được hôn cậu",
         "effects": [
-          "family+6"
+          "affection+5"
         ],
-        "result": "Mẹ chỉ sang Lù đang gõ nồi gọi người. “Nhà này ấy à? Mẹ chỉ ước được vắng nửa ngày.”"
+        "result": "“Mình cũng thế.” Hai đứa vừa chạm môi thì loa ngoài sân ré lên."
+      },
+      {
+        "label": "Nếu đổi ý, hãy nói với mình nhé",
+        "effects": [
+          "respect+6"
+        ],
+        "result": "“Ừ. Cả hai đứa nhé.”"
       }
     ]
   },
@@ -112,7 +119,7 @@
     "bg": 8,
     "who": "F",
     "when": "engaged&lie",
-    "text": "Từ lâu tôi vẫn nghĩ chuyện cũ đã được tha thứ. Đến khi nghe {focus} hỏi lại ngày tháng, tôi mới hiểu có những chỗ mình kể thiếu, người kia phải đoán suốt mấy năm.",
+    "text": "Ngay trước lễ cưới, {focus} hỏi lại ngày tôi nói dối.",
     "speech": "Lần này cậu có thể kể hết, kể cả điều khiến tôi muốn dừng lễ hôm nay không?",
     "choices": [
       {
@@ -137,7 +144,7 @@
     "bg": 8,
     "who": "N",
     "when": "!engaged&!date",
-    "text": "Tôi bắt gặp {focus} đang xếp ghế cạnh rạp. Chúng tôi cùng nhấc một chiếc bàn dài mà không cần hỏi nhau phải đi lối nào. Có những việc cơ thể vẫn nhớ rất rõ.",
+    "text": "Tôi và {focus} khiêng bàn. Chân vẫn bước cùng nhịp như ngày nào.",
     "speech": "",
     "choices": []
   },
@@ -145,7 +152,7 @@
     "bg": 8,
     "who": "14",
     "when": "!engaged",
-    "text": "Minh đứng dưới cổng hoa, môi mấp máy câu mở đầu. Cô dâu ghé sát tai người bạn đời, nói gì đó khiến cậu cười sặc. Tôi chưa bao giờ thấy Minh thoải mái thế trước chừng ấy người.",
+    "text": "Minh đứng dưới cổng hoa, ghé tai cô dâu nói gì đó khiến cô bật cười. Tôi suýt quên bấm máy.",
     "speech": "Chụp cho bọn tớ tấm ảnh với cả nhóm nhé. Cậu định về luôn à?",
     "choices": [
       {
@@ -267,17 +274,41 @@
   },
   {
     "bg": 12,
-    "who": "N",
+    "who": "F",
     "when": "married",
-    "text": "Đêm tân hôn, tôi mất gần một tiếng tìm chiếc chìa khóa trong đống quà. Người ấy đã ngủ gục bên cửa. Tôi ngồi xuống cạnh, bỗng thấy từ nay mình có người cùng chịu những chuyện ngớ ngẩn như thế.",
-    "speech": "",
-    "choices": []
+    "text": "Đêm tân hôn, tôi tìm thấy chìa khóa thì {focus} đã lim dim bên cửa.",
+    "speech": "Mình còn thức đấy. Cậu vừa định nói gì thế?",
+    "choices": [
+      {
+        "label": "Cho mình hôn cậu nhé?",
+        "effects": [
+          "weddingkiss",
+          "affection+5"
+        ],
+        "result": "“Ừ.” Chúng tôi chạm môi, chùm chìa khóa lại rơi xuống đất."
+      },
+      {
+        "label": "Mình hạnh phúc quá, tự nhiên lại sợ",
+        "effects": [
+          "vulnerable",
+          "trust+4"
+        ],
+        "result": "“Mình cũng sợ. Mai dậy cùng học cách làm vợ chồng nhé.”"
+      },
+      {
+        "label": "Mình buồn ngủ quá",
+        "effects": [
+          "mood+4"
+        ],
+        "result": "“May thật. Mình tưởng phải ngồi ngắm trăng đến sáng.”"
+      }
+    ]
   },
   {
     "bg": 12,
     "who": "N",
     "when": "!married&!cancel",
-    "text": "Tôi về qua đoạn đường căng đèn từ hôm trước. Từng bóng một tắt dần sau lưng. Đến nhà thì Lù gọi, nhờ sáng mai cùng đi trả ghế. Đời thường bao giờ cũng trở lại sớm hơn mình tưởng.",
+    "text": "Đèn cưới tắt dần sau lưng. Lù nhắn “Mai đi trả ghế nhé”.",
     "speech": "",
     "choices": []
   },
@@ -285,7 +316,7 @@
     "bg": 12,
     "who": "N",
     "when": "cancel",
-    "text": "Khuya, tôi vặn nhỏ điện thoại. Người ấy nhắn đã về đến nhà. Tôi gõ “Ngủ ngon”, không thêm biểu tượng trái tim vẫn thường dùng. Đêm dài, nhưng cuối cùng cũng tới sáng.",
+    "text": "Tôi gõ “Ngủ ngon”. Lần đầu tiên không thêm trái tim.",
     "speech": "",
     "choices": []
   }

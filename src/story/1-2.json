@@ -2,7 +2,7 @@
   {
     "bg": 20,
     "who": "N",
-    "text": "Qua mấy ngày Tết, bánh trong nhà thưa dần. Những người làm xa đã xách túi xuống bến. Tôi xin ở lại tới hết tháng Giêng, tự nhủ còn nhiều việc phải làm ở nhà.",
+    "text": "Tết đã qua. Tôi viện cớ bận để ở lại thêm một tháng.",
     "speech": "",
     "choices": []
   },
@@ -10,7 +10,7 @@
     "bg": 14,
     "who": "6",
     "when": "live",
-    "text": "Đoạn lồng tiếng của hai đứa được phát lại trong buổi sinh hoạt ở trường. Tiếng cười vang ra tận đường. Tủa đứng ngoài cổng hỏi tôi có nghe tiếng ai cười to nhất không. Là bố cậu, người vẫn bảo làm phim chẳng ra nghề.",
+    "text": "Nghe đoạn lồng tiếng của chúng tôi, bố Tủa cười to nhất.",
     "speech": "",
     "choices": []
   },
@@ -174,7 +174,7 @@
     "bg": 5,
     "who": "N",
     "when": "sincere",
-    "text": "Từ bé tôi đã có một tật. Cứ nói dối là tôi phải nhìn đi nơi khác. Thế nên khi Lù hỏi tôi có thích {focus} không, tôi đã nhìn thẳng vào mắt em và nói điều thật nhất lúc ấy. Tôi sợ mất một người bạn.",
+    "text": "Lù hỏi tôi có thích {focus} không. Tôi nhìn thẳng vào mắt em. “Sợ mất một người bạn lắm.”",
     "speech": "",
     "choices": []
   },
@@ -182,7 +182,7 @@
     "bg": 5,
     "who": "N",
     "when": "driven",
-    "text": "Trong cuốn sổ mang về bản, tôi dành hẳn ba trang để tính xem muốn mở một cửa hàng thì mỗi tháng phải để dành bao nhiêu. Không có trang nào tính đến chuyện tôi lại muốn ở gần một người.",
+    "text": "Tôi dành ba trang sổ để tính vốn mở tiệm. Chưa trang nào tính đến chuyện muốn ở gần {focus}.",
     "speech": "",
     "choices": []
   },
@@ -190,7 +190,7 @@
     "bg": 5,
     "who": "N",
     "when": "romantic",
-    "text": "Trong túi áo tôi vẫn còn mẩu giấy gói bánh hôm đi hội. Bên trong là một cánh đào tôi nhặt được khi đứng cạnh {focus}. Tôi bật cười khi nghĩ nếu ai lục túi mình, họ sẽ chỉ thấy rác.",
+    "text": "Trong giấy gói bánh là cánh đào tôi nhặt bên {focus}. Ai lục túi chắc tưởng rác.",
     "speech": "",
     "choices": []
   },
@@ -198,7 +198,7 @@
     "bg": 5,
     "who": "N",
     "when": "bold",
-    "text": "Tôi có thể một mình bắt xe đi xa, có thể đứng giữa chợ mặc cả cả buổi. Vậy mà muốn hỏi {focus} một câu, tôi phải đi tới đi lui hết cây cầu này ba lượt.",
+    "text": "Tôi dám bắt xe đi xa một mình. Muốn hỏi {focus} một câu lại đi đi về về ba lượt cầu.",
     "speech": "",
     "choices": []
   },
@@ -206,7 +206,7 @@
     "bg": 5,
     "who": "N",
     "when": "homely",
-    "text": "Lúc gọi về, tôi chỉ định hỏi mẹ cần mua gì. Rốt cuộc tôi đứng bên bờ suối nghe mẹ kể chuyện lần đầu bố dắt mẹ về nhà. Bố đã đi nhanh quá, đến cổng rồi mới biết mẹ còn ở tận đầu ngõ.",
+    "text": "Mẹ kể lần đầu bố đưa mẹ về ra mắt. Đến cổng bố mới biết mẹ vẫn ở tận đầu ngõ.",
     "speech": "",
     "choices": []
   },
@@ -237,7 +237,7 @@
     "bg": 2,
     "who": "N",
     "when": "solo",
-    "text": "Đã mấy tuần tôi tránh những cuộc hẹn riêng. Chiều ấy tôi nhận lời lên đồi vì {first} nói chỉ cần mười phút để nói hết những điều hai đứa bỏ lửng.",
+    "text": "Tránh nhau mấy tuần, tôi đồng ý cho {first} mười phút.",
     "speech": "",
     "choices": []
   },
@@ -245,7 +245,7 @@
     "bg": 2,
     "who": "N",
     "when": "!solo",
-    "text": "Sau buổi hội, tôi và {focus} cứ viện đủ lý do để gặp. Lúc thì trả chiếc khăn, lúc lại mượn cái ô. Hôm nay trời nắng, chẳng ai cầm theo thứ gì. Lần đầu tiên chúng tôi đến chỉ để gặp nhau.",
+    "text": "Hết cớ trả khăn, mượn ô. Hôm nay hai đứa đến chỉ để gặp nhau.",
     "speech": "",
     "choices": []
   },
@@ -253,7 +253,7 @@
     "bg": 2,
     "who": "5",
     "when": "second",
-    "text": "A Vàng vừa trả chìa khóa xe cho người chạy thay. “Anh chỉ có một buổi tự do mỗi tuần. Anh muốn biết em có thấy như thế là quá ít không.”",
+    "text": "A Vàng trả chìa khóa xe. “Anh chỉ được nghỉ một buổi mỗi tuần. Với em, có ít quá không?”",
     "speech": "",
     "choices": []
   },
@@ -261,7 +261,7 @@
     "bg": 2,
     "who": "6",
     "when": "third",
-    "text": "Tủa hít vào một hơi thật sâu. “Tớ có thể nói đùa để cậu đỡ ngại. Nhưng tớ sợ cậu sẽ tưởng những gì tớ sắp nói cũng là đùa.”",
+    "text": "Tủa hít sâu. “Lần này tớ nói thật đấy. Đừng cười nhé.”",
     "speech": "",
     "choices": []
   },
@@ -269,7 +269,7 @@
     "bg": 2,
     "who": "4",
     "when": "first",
-    "text": "A Sùng rút khỏi túi một chiếc then cửa nhỏ. Tôi nhận ra mặt sau miếng giấy nhám mình từng viết. Bên dưới dòng chữ của tôi, anh đã vẽ thêm một con đường dẫn sang nhà anh.",
+    "text": "A Sùng mở mảnh giấy nhám. Anh vẽ thêm lối sang nhà mình.",
     "speech": "",
     "choices": []
   },
@@ -277,14 +277,14 @@
     "bg": 2,
     "who": "4",
     "when": "first",
-    "text": "“Anh muốn hỏi em điều này từ ngày nhận được mảnh giấy. Nhưng anh sợ nếu em không gật đầu, sau này đi qua nhà em anh sẽ phải đi vòng.”",
+    "text": "“Anh sợ em từ chối rồi, mai phải đi đường vòng.”",
     "speech": "",
     "choices": []
   },
   {
     "bg": 2,
     "who": "F",
-    "text": "Nắng cuối ngày rơi trên hai đôi giày. {focus} đứng sát bên tôi, đủ gần để nghe một hơi thở ngập ngừng.",
+    "text": "Dưới gốc đào, vai tôi chạm vai {focus}.",
     "speech": "Mình có đang hiểu hai chữ “chúng mình” giống nhau không?",
     "choices": [
       {
@@ -326,7 +326,7 @@
     "bg": 2,
     "who": "F",
     "when": "date&!lie",
-    "text": "Chúng tôi thử gọi nhau là người yêu. Hai tiếng ấy nghe long trọng quá, đến mức khi có người đi qua hỏi hai đứa đang làm gì, cả hai cùng đáp là đang trông cây.",
+    "text": "Vừa thử gọi nhau là người yêu, cả hai đã đỏ mặt.",
     "speech": "Có điều gì mình nên hứa với nhau ngay từ hôm nay không?",
     "choices": [
       {
@@ -344,16 +344,49 @@
           "affection+8"
         ],
         "result": "Tôi khoanh ngày vào lịch. Người ấy cẩn thận đặt thêm lời nhắc trước đó một tuần."
+      },
+      {
+        "label": "Trước một nụ hôn, mình hỏi nhau nhé?",
+        "effects": [
+          "firstkiss",
+          "affection+6"
+        ],
+        "result": "“Vậy mình hôn cậu được không?” Tôi gật đầu. Mũi hai đứa chạm nhau trước cả môi."
       }
     ]
   },
   {
     "bg": 12,
-    "who": "N",
+    "who": "F",
     "when": "lie",
-    "text": "Tôi đã nói một câu khiến người trước mặt mỉm cười. Cái giá của nó nằm trong túi áo tôi, rung lên lần thứ ba. Tôi xóa tên người gửi khỏi màn hình khóa.",
-    "speech": "",
-    "choices": []
+    "text": "Tôi úp điện thoại. Quá muộn. {focus} nhìn thấy hai chữ “nhớ cậu”.",
+    "speech": "Cậu đang hẹn cả hai người à?",
+    "choices": [
+      {
+        "label": "Thú nhận mình đã nói dối",
+        "effects": [
+          "earlytruth",
+          "trust+4"
+        ],
+        "result": "“Đừng hứa thêm. Khi nào biết mình muốn gì, hãy gọi.”"
+      },
+      {
+        "label": "Bảo chỉ là bạn",
+        "effects": [
+          "evade",
+          "trust-6"
+        ],
+        "result": "“Bạn mà cũng hẹn nhau đúng chỗ này à?”"
+      },
+      {
+        "label": "Xin thời gian để nói rõ với cả hai",
+        "effects": [
+          "torn",
+          "respect+3"
+        ],
+        "result": "“Cả hai đều có quyền biết. Kể cả khi cậu chưa chọn được ai.”"
+      }
+    ]
   },
   {
     "bg": 5,
@@ -384,7 +417,7 @@
     "bg": 5,
     "who": "N",
     "when": "wait",
-    "text": "Tôi sợ chữ “đợi” sẽ thành món nợ. Chúng tôi thống nhất đến cuối mùa xuân sẽ hỏi lại nhau một lần, dù câu trả lời có thể chẳng như hôm nay.",
+    "text": "Chúng tôi hẹn cuối xuân sẽ hỏi lại nhau lần nữa.",
     "speech": "",
     "choices": []
   },
@@ -415,14 +448,14 @@
   {
     "bg": 12,
     "who": "N",
-    "text": "Trước khi nhận ra mình thích A Sùng, tôi từng yêu A Dế, bạn học nghề hơn tôi hai tuổi. Tôi đã không gặp anh kể từ kỳ thực tập năm ấy.",
+    "text": "Trước A Sùng, tôi từng yêu A Dế.",
     "speech": "",
     "choices": []
   },
   {
     "bg": 12,
     "who": "N",
-    "text": "Lần cuối chúng tôi hẹn nhau ở bến, tôi đã đứng dưới mưa suốt ba chuyến xe. Trên đường về tôi xóa số anh, từng con số một.",
+    "text": "Hôm ấy, tôi đợi anh dưới mưa suốt ba chuyến xe. Rồi xóa số.",
     "speech": "",
     "choices": []
   }

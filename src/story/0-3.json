@@ -2,7 +2,7 @@
   {
     "bg": 6,
     "who": "N",
-    "text": "Cuối tháng Giêng, tôi bắt chuyến xe sớm xuống thị trấn. Tất cả những câu đã tập nói từ tối hôm qua bỗng nghe rất trẻ con khi tôi nhìn thấy {ex} ngồi sau ô cửa kính mờ hơi nước.",
+    "text": "Qua cửa kính mờ hơi nước, tôi nhận ra {ex}.",
     "speech": "",
     "choices": []
   },
@@ -10,25 +10,34 @@
     "bg": 3,
     "who": "F",
     "when": "date",
-    "text": "Trước khi bước vào quán, tôi nhận được tin của {focus}. Một bức ảnh bữa sáng, dưới ảnh ghi “Hôm nay đi đâu vậy?”. Tôi đã đứng ngoài mưa đủ lâu để nước chảy vào cổ áo.",
-    "speech": "Tôi sẽ trả lời thế nào?",
+    "text": "Tay tôi vừa chạm cửa quán nơi {ex} đang đợi. {focus} nhắn.",
+    "speech": "Hôm nay cậu đi đâu thế?",
     "choices": [
       {
-        "label": "Nói rõ mình đi gặp {ex}",
+        "label": "Mình đi gặp {ex}",
         "effects": [
           "told",
           "trust+8"
         ],
-        "result": "“Ừ, cảm ơn vì đã nói. Mình sẽ nói chuyện sau nhé.” Tôi đọc lại câu ấy trước khi cất máy."
+        "result": "“Cảm ơn vì đã nói. Về gọi nhé.”"
       },
       {
-        "label": "Nói mình đi mua đồ",
+        "label": "Đi mua chút đồ thôi",
         "effects": [
           "cover",
           "lie",
           "trust-12"
         ],
-        "result": "Tôi bước vào tiệm bên cạnh mua một cuộn băng dính. Một món đồ tôi chẳng có việc gì dùng đến."
+        "result": "Tôi ghé mua cuộn băng dính chẳng cần dùng."
+      },
+      {
+        "label": "Mình sợ vẫn còn rung động với người cũ",
+        "effects": [
+          "told",
+          "torn",
+          "respect+4"
+        ],
+        "result": "“Mình sợ hơn cậu đấy. Nhưng cứ gặp đi. Rồi cho mình câu trả lời.”"
       }
     ]
   },
@@ -36,7 +45,7 @@
     "bg": 3,
     "who": "N",
     "when": "!date",
-    "text": "Tôi chọn ngồi quay mặt ra cửa. Như thế, nếu lát nữa một trong hai muốn ra về, người ấy sẽ không phải xin người kia nhích ghế.",
+    "text": "Tôi chọn bàn gần cửa. Ai muốn về trước cũng dễ.",
     "speech": "",
     "choices": []
   },
@@ -190,15 +199,39 @@
     "bg": 6,
     "who": "F",
     "when": "told&!reunion",
-    "text": "Tôi gọi lại cho {focus} ngay khi rời quán. Người ấy hỏi có chuyện gì tôi muốn giữ riêng không. Câu hỏi tử tế đến nỗi tôi kể cả phần mình vừa định bỏ qua.",
-    "speech": "",
-    "choices": []
+    "text": "Rời quán, tôi gọi cho {focus}.",
+    "speech": "Cậu còn muốn gặp lại người ấy không?",
+    "choices": [
+      {
+        "label": "Có lúc mình vẫn nhớ",
+        "effects": [
+          "torn",
+          "trust+3"
+        ],
+        "result": "“Đau đấy. Nhưng cảm ơn cậu đã nói thật.”"
+      },
+      {
+        "label": "Mình muốn gặp cậu hơn",
+        "effects": [
+          "affection+4"
+        ],
+        "result": "“Quay ra bến đi.” Người ấy đang vẫy tay bên kia đường."
+      },
+      {
+        "label": "Cho mình một tối để nghĩ",
+        "effects": [
+          "space",
+          "respect+3"
+        ],
+        "result": "“Ừ. Sáng mai đến lượt mình trả lời nhé.”"
+      }
+    ]
   },
   {
     "bg": 6,
     "who": "N",
     "when": "cover",
-    "text": "Tôi nhìn cuộn băng dính trong túi. Trên hóa đơn có in giờ thanh toán. Tôi vò tờ giấy, rồi thấy xấu hổ vì mình đã nghĩ xa đến thế.",
+    "text": "Tôi vò hóa đơn. Giờ mua in ngay trên đó.",
     "speech": "",
     "choices": []
   },
@@ -229,7 +262,7 @@
   {
     "bg": 16,
     "who": "N",
-    "text": "Trên xe về, tôi nhận ra những người từng thương nhau có thể nhớ cùng một ngày theo hai cách rất khác. Lúc xe dừng, mẹ đã chờ dưới mái che. Mẹ bảo chủ nhật này nhà có khách.",
+    "text": "Tôi và {ex} nhớ cùng một ngày theo hai cách khác nhau.",
     "speech": "",
     "choices": []
   },
@@ -237,7 +270,7 @@
     "bg": 12,
     "who": "8",
     "when": "empty&sit",
-    "text": "Tôi bắt gặp mẹ trên chiếc ghế thấp. Bà ngồi sát sàn, hai bàn chân giữ căng một miếng vải. Mẹ khâu được một đoạn dài mới ngẩng lên. “Không ai mất đâu con. Hôm nhận việc, mẹ mải chụp cho mọi người nên quên ngồi vào. Từ đấy cứ chụp ảnh Tết là ông lại bê ghế ra trêu mẹ.”",
+    "text": "Mẹ ngồi xuống ghế. “Hôm ấy mẹ mải chụp ảnh nên quên ngồi. Ông cứ giữ ghế trống để trêu mẹ.”",
     "speech": "",
     "choices": []
   },
@@ -245,7 +278,7 @@
     "bg": 12,
     "who": "8",
     "when": "empty&dates",
-    "text": "Mẹ bảo ngày nhận việc ấy, bà vừa được chọn đi học nghề ở huyện. Nhà chụp ảnh mừng. Tối đó người chụp mới nhận ra ghế mẫu vẫn để trống vì mẹ nhất quyết tự bấm máy.",
+    "text": "Ảnh mừng mẹ được đi học nghề. Ghế trống vì mẹ nhất quyết tự bấm máy.",
     "speech": "",
     "choices": []
   },
@@ -278,7 +311,7 @@
     "bg": 17,
     "who": "8",
     "when": "library&names",
-    "text": "Mẹ nhận ra dấu hỏi. Ngày ấy mẹ mượn một cuốn truyện đem theo lúc xuống huyện học nghề. Mẹ đã gửi trả qua xe khách, nhưng từ đó chẳng ai thấy cuốn sách đâu nữa.",
+    "text": "Mẹ đã trả sách qua xe khách. Từ đó chẳng ai thấy nó nữa.",
     "speech": "",
     "choices": []
   },
@@ -345,7 +378,7 @@
     "bg": 10,
     "who": "4",
     "when": "tape",
-    "text": "A Sùng, thợ mộc cùng bản, nghe mô tả rồi đi tìm bố. Bác thợ mộc đang mài đục ngoài sân. Bác bảo hồi trẻ từng cùng bà bán hàng góp tiền mua máy ghi âm để thu tiếng những người đi làm xa gửi về.",
+    "text": "Bố A Sùng và bà bán hàng từng mua chung máy ghi âm để người đi xa gửi lời về bản.",
     "speech": "Bố tớ bảo cuộn đó là thư chung. Nhiều giọng lắm, muốn cho ai nghe phải hỏi từng nhà.",
     "choices": [
       {
@@ -394,7 +427,7 @@
     "bg": 12,
     "who": "N",
     "when": "envelope",
-    "text": "Trong thư, mẹ vẽ cách nối hai đầu sợi lanh. Dưới hình vẽ chỉ có một dòng. “Hôm con đi, mẹ giận nên chưa kịp chỉ nốt. Bao giờ về, mẹ chờ con làm thử.” {inkmemory}",
+    "text": "Mẹ vẽ cách nối sợi lanh. “Hôm con đi, mẹ giận nên chưa chỉ nốt. Về làm thử nhé.” {inkmemory}",
     "speech": "",
     "choices": []
   }
